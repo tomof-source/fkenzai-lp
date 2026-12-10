@@ -228,6 +228,190 @@ footer a{color:#fff}
   .faq{max-width:860px}
   section{padding:72px 0}
 }
+/* 写真と罫線を主役にした誌面構成 */
+:root{--navy:#20354b;--wood:#895735;--ink:#292d30;--ink-2:#4c5359;--ink-3:#60666a;--line:#d6d2cb;--bg:#f4f1eb;--wood-soft:#eee5d9;--line-green:#07883d}
+body{font-size:16px;line-height:1.9;padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+html{scroll-padding-top:30px}
+.wrap{max-width:1160px;padding:0 22px;min-width:0}
+section{padding:64px 0}
+h1,h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-weight:600;letter-spacing:.035em}
+h2{font-size:clamp(26px,5.8vw,38px);line-height:1.6;margin-bottom:24px}
+h3{line-height:1.65}
+p,li,dd{overflow-wrap:anywhere}
+.small,.lead,.note-box,.spec,.fit ul,.keybox p,.feat p,.steps p,.offices div,.area .map,.faq details p{font-size:16px;line-height:1.9}
+.lead{margin-bottom:30px}
+.hd{position:relative}
+.hd .wrap{height:auto;min-height:82px}
+.logo{font-size:19px;line-height:1.5}
+.hd-line{min-height:48px;display:flex;align-items:center}
+.btn,.hd-line,.ba-hero figure,.ba-hero .lbl,.review,.forms a,.colors img,.rcard,.rcard img,.rno,.tags span,.note-box,.pair,.pair .ng b,.pair .ok b.t::before,.reason,.fit>div,.feat,.keybox,.keybox img,.case,.case .lbl,.labo img,.steps li,.steps li::before,.steps .tag,.area .map,.offices div,.faq details,.faq summary::before,.fixbar a{border-radius:0;box-shadow:none}
+.btn{min-height:64px;font-size:17px;padding:18px 14px;line-height:1.6}
+.btn small{font-size:16px}
+a{ text-underline-offset:5px }
+a:focus-visible,summary:focus-visible{outline:3px solid var(--wood);outline-offset:4px}
+.hero{background:var(--bg);padding:38px 0 48px;border-bottom:1px solid var(--line)}
+.hero .wrap{gap:32px}
+.hero h1{font-size:clamp(32px,8vw,52px);line-height:1.55}
+.hero .sub{margin:20px 0}
+.badges{display:block;margin:24px 0;border-top:1px solid var(--line)}
+.badges span{display:block;border:0;border-bottom:1px solid var(--line);background:none;border-radius:0;font-size:16px;padding:8px 0}
+.ba-hero{gap:8px}
+.lbl,.ba-hero .lbl,.case .lbl{left:0;top:0;font-size:16px;padding:5px 10px}
+.review{display:flex;background:none;border:0;border-top:1px solid var(--line);padding:16px 0 0;margin-top:24px;font-size:16px}
+.review b{font-size:34px}
+.review small{font-size:14px;line-height:1.7}
+.worry{grid-template-columns:1fr;gap:0}
+.worry li{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:15px 0;font-size:17px;background:none;gap:14px}
+.worry li::before{width:16px;height:2px;flex:0 0 16px;border:0;border-radius:0;background:var(--wood);margin-top:15px}
+.find-tabs{gap:36px}
+.find-h{display:block;margin-bottom:20px}
+.find-h h3{font-size:22px}
+.find-h span{font-size:16px}
+.forms{gap:24px 12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.forms a{border:0;background:none;padding:0;gap:8px;font-size:16px;line-height:1.6}
+.forms a img{width:100%;height:125px}
+.forms a small{font-size:16px}
+.colors{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 10px}
+.colors a{font-size:13px;line-height:1.5;text-align:left}
+.colors img{border:0;margin-bottom:8px}
+.find-more{margin-top:24px}
+.rank{grid-template-columns:1fr;gap:40px}
+.rcard{grid-template-columns:minmax(0,1fr);border:0;border-top:1px solid var(--line);padding:22px 0 0;background:none;gap:0}
+.rcard img{width:100%;height:300px;background:none;margin:40px 0 24px}
+.rno,.rno.n1{width:auto;height:auto;left:0;top:15px;background:none;color:var(--wood);font-size:20px!important}
+.rcard .mk{font-size:16px}
+.rcard h3{font-size:27px;margin:4px 0 12px}
+.tags{gap:0;margin-bottom:12px}
+.tags span{font-size:16px;background:none;padding:0 12px;border-left:1px solid var(--line)}
+.tags span:first-child{padding-left:0;border:0}
+.rcard p{font-size:16px;line-height:1.9}
+.price{font-size:16px;margin-top:16px}
+.price b{font-size:38px;line-height:1.4}
+.price small{font-size:16px;line-height:1.8}
+.note-box{background:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin-top:32px}
+.cta-band{padding:40px 0}
+.cta-band .ttl{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:26px;line-height:1.6;text-align:left;margin-bottom:12px}
+.cta-band .txt{font-size:16px;text-align:left;margin-bottom:24px}
+.cta-band .tel-note{font-size:16px;margin-top:16px}
+.pairs{display:block;border-top:2px solid var(--navy)}
+.pair{display:grid;border:0;border-bottom:1px solid #bdb8af;background:none}
+.pair .ng{background:none;padding:22px 0 16px;font-size:16px}
+.pair .ng b{display:block;background:none;color:var(--ink-3);font-size:16px;padding:0;margin:0 0 8px}
+.pair .ok{padding:0 0 24px;font-size:16px}
+.pair .ok b.t{font-size:20px;margin-bottom:8px}
+.pair .ok b.t::before{display:block;background:none;color:var(--wood);font-size:16px;padding:0;margin-bottom:6px}
+.reasons{gap:0;border-top:1px solid var(--line)}
+.reason{background:none;border:0;border-bottom:1px solid var(--line);text-align:left;padding:28px 12px 28px 0}
+.reason:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+.reason svg{display:none}
+.reason .n{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:30px;color:var(--wood);line-height:1.5}
+.reason .n small{font-size:16px}
+.reason .t{font-size:17px;margin-top:12px;line-height:1.7}
+.reason .d{font-size:16px;margin-top:8px;line-height:1.8}
+.fit{gap:32px}
+.fit>div,.fit .yes,.fit .no{background:none;border:0;border-top:3px solid var(--navy);padding:20px 0 0}
+.fit .no{border-color:#99968e}
+.fit h3{font-size:24px;margin-bottom:18px}
+.fit li{margin-bottom:12px}
+.feats{grid-template-columns:1fr;gap:36px}
+.feat{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:start;border:0}
+.feat div{padding:0}
+.feat h3{font-size:21px;margin-bottom:10px}
+.keybox{background:none;padding:24px 0;border-top:1px solid var(--line);margin-top:36px;align-items:start;grid-template-columns:64px minmax(0,1fr)}
+.cases{grid-template-columns:1fr;gap:48px}
+.case{border:0;background:none}
+.case .ba{gap:6px;background:none}
+.case .body{padding:22px 0 0}
+.case h3{font-size:23px;margin-bottom:18px}
+.spec{grid-template-columns:auto minmax(0,1fr);gap:8px 18px}
+.labo{gap:28px}
+.labo>img{width:100%}
+.steps{gap:0;grid-template-columns:1fr}
+.steps li{background:none;border:0;border-left:1px solid var(--wood);margin-left:16px;padding:0 0 30px 46px}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:-17px;top:0;background:var(--bg);padding:0 4px;color:var(--wood);font:23px/1.4 Georgia,serif}
+.steps h3{font-size:20px;margin-bottom:8px}
+.steps .tag{font-size:16px;background:none;padding:0;margin-left:12px;font-weight:500}
+.area{gap:32px}
+.area .map{background:none;border:0;border-top:2px solid var(--navy);padding:22px 0}
+.offices{gap:0;align-content:start}
+.offices div{background:none;border:0;border-top:1px solid var(--line);padding:22px 0}
+.offices b{font-size:18px;margin-bottom:8px}
+.faq{border-top:2px solid var(--navy)}
+.faq details{background:none;border:0;border-bottom:1px solid var(--line);margin:0}
+.faq summary{font-size:18px;padding:22px 34px;line-height:1.7}
+.faq summary::before{left:0;top:22px;background:none;color:var(--wood);font:24px Georgia,serif;width:auto;height:auto;display:block}
+.faq summary::after{right:0;top:22px;color:var(--wood)}
+.faq details p{padding:0 0 24px 34px}
+.closing{background:var(--wood-soft);text-align:left;border-top:1px solid var(--line)}
+.closing h2{font-size:clamp(30px,6vw,46px)}
+.closing p{margin-bottom:30px}
+.closing .btn-row{max-width:640px}
+footer{font-size:16px;padding:36px 0 48px}
+footer b{font-size:20px}
+.fixbar{box-shadow:none;padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+.fixbar a{min-height:58px;font-size:16px;line-height:1.5;padding:4px}
+.fixbar small{font-size:12px}
+@media(min-width:760px){
+body{padding-bottom:0}
+.wrap{padding:0 40px}
+section{padding:90px 0}
+.hd .wrap{min-height:94px}
+.logo{font-size:25px}
+.logo small{font-size:14px}
+.hd-line{font-size:16px;padding:12px 22px}
+.hero{padding:56px 0 64px}
+.hero .wrap{grid-template-columns:1fr 1fr;gap:40px}
+.hero h1{font-size:44px}
+.hero .btn-row.two{grid-template-columns:1fr}
+.worry{grid-template-columns:1fr 1fr;column-gap:48px}
+.find-tabs{grid-template-columns:1.15fr 1fr;gap:64px}
+.forms{grid-template-columns:repeat(3,minmax(0,1fr))}
+.forms a img{height:150px}
+.colors{grid-template-columns:repeat(4,minmax(0,1fr))}
+.rank{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.rcard img{height:320px}
+.rank:has(.rcard:nth-child(2):last-child){grid-template-columns:1fr 1fr}
+.rank:has(.rcard:nth-child(2):last-child) .rcard{grid-template-columns:42% minmax(0,1fr);gap:24px;align-items:center}
+.rank:has(.rcard:nth-child(2):last-child) .rcard img{height:290px}
+.rank:has(.rcard:nth-child(2):last-child) .rcard img{margin-top:48px}
+.pair{grid-template-columns:1fr 1.4fr}
+.pair .ng{padding:28px 32px 28px 0}
+.pair .ok{padding:28px 0 28px 32px;border-left:1px solid #bdb8af}
+.reasons{grid-template-columns:repeat(3,1fr)}
+.reason,.reason:nth-child(even){padding:32px 24px;border-left:1px solid var(--line)}
+.reason:nth-child(3n+1){border-left:0;padding-left:0}
+.reason .n{font-size:40px}
+.fit{grid-template-columns:1fr 1fr;gap:64px}
+.feats{grid-template-columns:1fr 1fr;gap:40px 48px}
+.feat{grid-template-columns:160px minmax(0,1fr);gap:24px}
+.keybox{max-width:850px}
+.cases{gap:64px}
+.case{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center}
+.case .body{padding:0}
+.labo{grid-template-columns:1.2fr 1fr;gap:48px}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 0}
+.steps li,.steps li:last-child{border-left:0;border-top:1px solid var(--wood);margin:16px 0 0;padding:32px 28px 0 0}
+.steps li::before{top:-19px;left:0;padding:0 12px 0 0;font-size:28px}
+.area{grid-template-columns:1.1fr 1fr;gap:64px}
+.faq{max-width:920px;margin:auto}
+.closing{text-align:center}
+.closing .btn-row{margin:auto}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 2026-12-10 検品の指摘で足した（文字を大きく濃く・スマホの人気の型を横並び・PCの写真を上端に） */
+:root{--ink-2:#363b40;--ink-3:#4f555a}
+.rcard p,.steps p,.feat p,.note-box,.small,.price,.lead,.hero .sub,.closing p{font-size:15px}
+.rcard .mk,.price small,.reason .d,.forms a small,.find-h span,.review small,.ba-hero figcaption,.colors a,.tel-note,.cta-band .tel-note{font-size:13px}
+.logo small,.hd-tel small,.fixbar small{font-size:12px}
+@media(max-width:759px){
+  .rank .rcard{grid-template-columns:38% minmax(0,1fr);gap:14px;align-items:start;padding-top:44px}
+  .rank .rcard img{height:190px;margin:0}
+  .rank .rcard .rno{top:12px}
+}
+@media(min-width:760px){
+  .hero .wrap{align-items:start}
+}
 </style>
 </head>
 <body>
@@ -276,7 +460,6 @@ footer a{color:#fff}
 <!-- 悩み -->
 <section>
   <div class="wrap">
-    <span class="eyebrow">TROUBLE</span>
     <h2>玄関で、こんなことが気になっていませんか</h2>
     <ul class="worry">
       <li>冬の玄関が冷えて、足元が寒い</li>
@@ -293,7 +476,6 @@ footer a{color:#fff}
 <!-- 形と色から探す -->
 <section class="alt" id="find">
   <div class="wrap">
-    <span class="eyebrow">FIND</span>
     <h2>形と色から、玄関を探す</h2>
     <p class="lead">まずは今の玄関の形と、好みの色の見当をつけてみてください。押すと、かんたん見積のページに移ります。そこで形・デザイン・色を選ぶと、工事費込みの金額がその場で出ます。</p>
     <div class="find-tabs">
@@ -328,7 +510,6 @@ footer a{color:#fff}
 <!-- 人気ランキング -->
 <section id="rank">
   <div class="wrap">
-    <span class="eyebrow">RANKING</span>
     <h2>フクシマ建材で人気の玄関</h2>
     <p class="lead">2025年10月から2026年9月に、私たちが実際に取り付けたリシェント（LIXIL）の台数の多い順です。金額は工事費込み・税込の目安です。</p>
     <div class="rank">
@@ -427,7 +608,6 @@ footer a{color:#fff}
 <!-- よくある失敗とポイント -->
 <section class="alt" id="point">
   <div class="wrap">
-    <span class="eyebrow">POINT</span>
     <h2>玄関ドアの交換で、よく聞く「しまった」</h2>
     <p class="lead">玄関の交換は、何度もする工事ではありません。よそで工事をされた方から聞く「しまった」と、フクシマ建材のやり方を並べました。</p>
     <div class="pairs">
@@ -462,7 +642,6 @@ footer a{color:#fff}
 <!-- 選ばれる理由 -->
 <section id="reason">
   <div class="wrap">
-    <span class="eyebrow">REASON</span>
     <h2>フクシマ建材が選ばれる理由</h2>
     <div class="reasons">
       <div class="reason">
@@ -508,7 +687,6 @@ footer a{color:#fff}
 <!-- 向いている方・向いていない方 -->
 <section class="alt">
   <div class="wrap">
-    <span class="eyebrow">FOR YOU</span>
     <h2>このやり方が合う方、合わない方</h2>
     <div class="fit">
       <div class="yes">
@@ -535,7 +713,6 @@ footer a{color:#fff}
 <!-- 新しい玄関でできること -->
 <section id="feature">
   <div class="wrap">
-    <span class="eyebrow">FEATURE</span>
     <h2>新しい玄関で、できること</h2>
     <p class="lead">今の玄関ドアは、20年前のものとは別物です。替えると、毎日の出入りがこう変わります。</p>
     <div class="feats">
@@ -554,7 +731,6 @@ footer a{color:#fff}
 <!-- 施工事例 -->
 <section class="alt" id="case">
   <div class="wrap">
-    <span class="eyebrow">CASE STUDY</span>
     <h2>施工事例</h2>
     <p class="lead">フクシマ建材がカバー工法で交換した玄関です。</p>
     <div class="cases">
@@ -612,7 +788,6 @@ footer a{color:#fff}
   <div class="wrap labo">
     <img src="images/madolabo.jpg" width="900" height="719" alt="体験型ショールーム マドラボ（熊本県菊池市）" loading="lazy">
     <div>
-      <span class="eyebrow">SHOWROOM</span>
       <h2>実物を見て、触って決められます</h2>
       <p>菊池市泗水町の体験型ショールーム「マドラボ」では、玄関ドアや窓の実物を見て、触っていただけます。写真では分かりにくい色や手ざわり、鍵の使い心地も、その場で確かめられます。</p>
       <p style="margin-top:10px">お越しの前に 0120-914-180 へご連絡いただくと、ご案内がスムーズです。遠方の方には、色見本の貸し出しもしています。</p>
@@ -624,7 +799,6 @@ footer a{color:#fff}
 <!-- 流れ -->
 <section class="alt" id="flow">
   <div class="wrap">
-    <span class="eyebrow">FLOW</span>
     <h2>ご相談から工事までの流れ</h2>
     <p class="lead">ご契約までにお伺いするのは、現地調査の1回だけです。現地調査とお見積りは無料です。</p>
     <ol class="steps">
@@ -641,7 +815,6 @@ footer a{color:#fff}
 <!-- 対応エリア -->
 <section id="area">
   <div class="wrap">
-    <span class="eyebrow">AREA</span>
     <h2>対応エリア</h2>
     <div class="area">
       <div class="map">
@@ -659,7 +832,6 @@ footer a{color:#fff}
 <!-- FAQ -->
 <section class="alt" id="faq">
   <div class="wrap">
-    <span class="eyebrow">Q&amp;A</span>
     <h2>よくあるご質問</h2>
     <div class="faq">
       <details><summary>本当に1日で工事は終わりますか</summary><p>カバー工法なら、多くのお宅でその日のうちに終わります。玄関の状態によって前後することがあるので、現地調査のときに所要時間をお伝えします。</p></details>
