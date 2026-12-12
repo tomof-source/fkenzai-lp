@@ -1401,6 +1401,7 @@ function applyChoice(choice){
   });
 }
 function saveChoices(){
+  if (URL_PICK && URL_PICK.fresh) return;
   productChoices[PRODUCT] = choiceSnapshot();
   try { localStorage.setItem(CHOICE_KEY, JSON.stringify({product:PRODUCT, choices:productChoices})); }
   catch(e){ document.getElementById('save-note').textContent = 'この端末では自動保存できません。ご家族との相談にはPDFを保存してください。'; }
@@ -1415,6 +1416,36 @@ function restoreChoices(){
   setProduct(saved.product);
   applyChoice(productChoices[saved.product]);
   document.getElementById('save-note').textContent = '前回選んだ内容を表示しています。金額は今の価格で計算し直しました。';
+}
+// 2026-12-12 智和さん：玄関LP（genkan-door）の人気の札から、押した型を選んだ状態で開く。
+// URLの例 ?p=door&g=k4&b=片開き&d=M83&c=CC#quick。前回の保存より優先する。
+// どれか1つでもデータに無ければ、何も変えずにふだんどおり開く（金額の計算は変えない）
+// fresh の間（札から来て、お客様がまだ何も選び直していない間）は端末に保存しない。前回の選択を黙って消さないため
+var URL_PICK = null;
+function applyUrlChoice(){
+  try { applyUrlChoiceInner(); } catch(err){ URL_PICK = null; }
+}
+function applyUrlChoiceInner(){
+  var q = new URLSearchParams(location.search);
+  var p = q.get('p'), d = q.get('d');
+  // p は4つの名前だけ通す（constructor などで DEF の継承の値に当たらないように）
+  if (!d || ['door','hikido','ydoor','yhk'].indexOf(p) < 0) return;
+  var g = q.get('g') || DEF[p].grade, b = q.get('b') || DEF[p].base, c = q.get('c');
+  var grades = {door:GRADES_DOOR, hikido:GRADES_HK, ydoor:GRADES_YD, yhk:GRADES_YHK}[p];
+  var bases = {door:BASES_DOOR, hikido:BASES_HK, ydoor:BASES_YD, yhk:BASES_YHK}[p];
+  if (!grades || !bases || !grades.some(function(x){ return x.id === g; }) || !bases.some(function(x){ return x[0] === b; })) return;
+  var part = p === 'door' ? D : D[p];
+  var src = part && part.grades;
+  var e = src && Object.prototype.hasOwnProperty.call(src, g) && Object.prototype.hasOwnProperty.call(src[g], d) ? src[g][d] : null;
+  if (!e || !e.kinds || !e.kinds[kindKey(b, false)] || !e.colors) return;
+  setProduct(p);
+  st.grade = g; st.base = b; st.ranma = false; st.design = d;
+  if (c && e.colors.some(function(x){ return x.code === c; })) st.color = c;
+  else if (!e.colors.some(function(x){ return x.code === st.color; }) && e.colors[0]) st.color = e.colors[0].code;
+  URL_PICK = {p:p, d:d, fresh:true};
+  document.getElementById('save-note').textContent = '玄関のページで選んだ型の金額を出しています。ほかの型や色にも、ここで選び直せます。';
+  // お客様が何か1つでも選び直したら、そこからはふだんどおり保存する（選ぶ処理より先に印を外す）
+  document.addEventListener('change', function(){ if (URL_PICK) URL_PICK.fresh = false; }, true);
 }
 function mappedGrade(from, to, grade){
   if (from === 'door' && to === 'ydoor') return {k4:'d4', k2:'d2', hi:'d50', al:'yal'}[grade];
@@ -1852,7 +1883,10 @@ function summary(){
   document.getElementById('bar-spec').textContent = makerName()+'・'+(SO_PLAIN[st.grade] ? SO_PLAIN[st.grade].replace(/（.*$/, '') : gname(st.grade))+'・'+kindLabel();
   document.getElementById('bar-price').textContent = yen(t);
   // 2026-11-10 提案7：最初の画面のすぐ下の金額。同じ断熱と開き方で、いちばんお手ごろなデザインの金額も添える
-  document.getElementById('qk-h').textContent = (PRODUCT === 'door' && popRank(st.design) === 1 ? '人気1位のデザインで' : 'いま選んでいる内容で') + '、工事費込みの金額は';
+  var qkRank = PRODUCT === 'door' ? popRank(st.design) : 0;
+  var qkPick = URL_PICK && URL_PICK.p === PRODUCT && URL_PICK.d === st.design ? (e.label || st.design)+'型' : '';
+  document.getElementById('qk-h').textContent = (qkPick ? (qkRank ? '人気'+qkRank+'位の'+qkPick+'で' : qkPick+'で')
+    : qkRank === 1 ? '人気1位のデザインで' : 'いま選んでいる内容で') + '、工事費込みの金額は';
   document.getElementById('qk-spec').textContent = (SO_PLAIN[st.grade] ? title.replace(gname(st.grade), SO_PLAIN[st.grade].replace(/（.*$/, '')) : title)+'・'+kindLabel()+(c ? '・'+colorDisplayName(e, st.kind, c) : '')+'・'+lock.name+(glassLabel ? '（'+glassLabel+'は別途）' : '');
   document.getElementById('qk-price').textContent = yen(t);
   var dsAll = designs(), qkMin = Infinity;
@@ -2211,11 +2245,31 @@ function start(data){
     var e = D.grades[p[0]] && D.grades[p[0]][p[1]]; return e && e.kinds['片開き'] ? '<img src="'+img(e.kinds['片開き'].img)+'" alt="">' : '';
   }).join('');
   restoreChoices();
+  applyUrlChoice();
   render();
+  if (URL_PICK) showUrlPick();
+}
+// 札から来たときは、先頭の写真も選んだ型にし、#quick なら金額の欄まで送る。
+// 先頭の写真が読み込まれると欄の位置がずれるので、お客様がまだ動かしていなければもう一度送る
+function showUrlPick(){
+  var hero = document.getElementById('hero-img'), e = cur();
+  // 先頭の写真は、その型の大きな写真（hero）があるときだけ差し替える。小さなカタログ写真を引き伸ばすとぼやけるため
+  if (e && e.hero){
+    var name = productName()+' '+(e.label || st.design)+'型'+(PRODUCT === 'hikido' && e.sub ? '（'+e.sub+'）' : '');
+    hero.src = img(e.hero); hero.alt = name;
+    document.getElementById('hero-cap').textContent = name+'（写真の色はカタログの見本の色です）';
+  }
+  if (location.hash !== '#quick') return;
+  var moved = false, box = document.getElementById('quick');
+  function go(){ if (!moved && box.scrollIntoView) box.scrollIntoView(); }
+  ['wheel','touchstart','touchmove','mousedown','keydown'].forEach(function(t){ window.addEventListener(t, function(){ moved = true; }, {once:true, passive:true}); });
+  go();
+  if (!hero.complete) hero.addEventListener('load', go, {once:true});
 }
 document.getElementById('reset-choice').addEventListener('click', function(){
   try { localStorage.removeItem(CHOICE_KEY); } catch(e) {}
-  location.reload();
+  // 札から来たとき（URLに型が付いている）は、URLの型を外して開き直す。付けたままだと札の型にまた戻るため
+  if (URL_PICK) location.replace(location.pathname); else location.reload();
 });
 // 台帳「【売値】工賃 掛率」の数字を受け口から読み、合っていればページに書いた値と差し替えて描き直す（2026-11-04 智和さん）。
 // 読めない・遅い・ありえない値のときは、上に書いた値のまま計算する。受け口が台帳を10分覚えるので、台帳を直すと最大10分ほどで効く
