@@ -11,6 +11,8 @@ on:
     branches: [main]
     paths:
       - 'genkan-mitsumori/**'
+      # 点検の台本だけの直しでは送らない（サーバーへ送るのは index.html と画像だけで、中身が変わらないため）
+      - '!genkan-mitsumori/tests/**'
       - 'tools/company-deploy/**'
       - '.github/workflows/deploy-genkan-company.yml'
   workflow_dispatch:
