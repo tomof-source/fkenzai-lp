@@ -92,6 +92,7 @@
       // 2026-11-10 どのボタンから押されたか（最初の画面のすぐ下＝quick、開き方の下＝kind、デザインの下＝design）
       var pos = a.getAttribute('data-cta') || '';
       // 最初の画面の「工事費込みの金額を見る」は、すぐ下の金額の欄（#quick）へ飛ぶ。これも見積の開始として数える
+      if (a.hasAttribute('data-shape')) return send('genkan_start', { link_text: a.getAttribute('data-shape'), cta_pos: 'shapes' });
       if (href === '#sim' || href === '#quick') return send('genkan_start', { link_text: (a.textContent || '').trim().slice(0, 40), cta_pos: pos || 'page' });
       // 下の帯の class は pricebar（前は '.bar' を見ていて、帯から押しても page と数えていた）
       if (href === '#apply') return send('genkan_apply_open', quote({ from: pos || (closest(a, '.result') ? 'result' : (closest(a, '.pricebar') ? 'bar' : 'page')) }));

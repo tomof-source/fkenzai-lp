@@ -951,7 +951,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 <h1>うちの玄関、<br>交換すると<span>いくら？</span></h1>
 <p>工事費・古い玄関の処分費まで含めた税込の目安です。</p>
 <div class="vchecks"><b>採寸不要</b><b>連絡先の入力不要</b><b>最短1日で工事</b></div>
-</div><figure class="vscene"><img src="entrance.webp" alt="木目の玄関ドアと横のガラス窓のイメージ" fetchpriority="high"><figcaption>イメージ</figcaption></figure>
+</div><figure class="vscene"><img src="img/entrance.webp" alt="木目の玄関ドアと横のガラス窓のイメージ" fetchpriority="high"><figcaption>イメージ</figcaption></figure>
 </div></div>
 <div id="shapes" class="wrap">
 <div class="vtitle"><h2>今の玄関に近い形はどれですか？</h2><p>形を選ぶと、商品例と工事費込みの金額が分かります。</p></div>
@@ -2560,7 +2560,8 @@ function applyRates(){
     price.parentNode.insertBefore(n, price.nextSibling);
   }
 }
-fetch('data.json',window.AbortSignal && AbortSignal.timeout ? {signal:AbortSignal.timeout(12000)} : {}).then(r=>r.json()).then(start).catch(err=>{console.error(err);loadFailed()});
+if (window.__DATA) start(window.__DATA);
+else fetch('data.json',window.AbortSignal && AbortSignal.timeout ? {signal:AbortSignal.timeout(12000)} : {}).then(r=>r.json()).then(start).catch(err=>{console.error(err);loadFailed()});
 loadRates();
 })();
 </script>

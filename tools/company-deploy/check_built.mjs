@@ -45,7 +45,8 @@ async function checkAnalytics(page, width) {
     }, true);
     const click = sel => { const el = document.querySelector(sel); if (el) el.click(); return !!el; };
     window.scrollTo(0, 0); await wait(200);
-    click('a[href="#sim"]'); await wait(300);
+    click('button[data-shape="片開き"]'); await wait(300);
+    if (document.getElementById('sim').hidden) click('#vtune');
     const radio = [...document.querySelectorAll('#sim input[type=radio]')].find(x => !x.checked && !x.disabled);
     if (radio) { radio.click(); await wait(300); }
     document.getElementById('r-price').scrollIntoView({ block: 'center' }); await wait(800);
@@ -105,7 +106,7 @@ async function checkStaff(browser) {
     await page.goto(base, { waitUntil: 'load' });
     const again = await cfg();
     const evType = await page.evaluate(() => {
-      document.querySelector('a[href="#sim"]').click();
+      document.querySelector('button[data-shape="片開き"]').click();
       const e = (window.dataLayer || []).filter(x => x && x[0] === 'event' && x[1] === 'genkan_start')[0];
       return e ? String((e[2] || {}).traffic_type || '') : null;
     });
@@ -138,6 +139,8 @@ try {
     await page.waitForTimeout(1500);
     const result = await page.evaluate(async () => {
       // 2026-11-10 たたんだ欄（デザインの残り・色・ハンドル・サイズ）を全部開いてから見る。隠れた写真は読み込まれないので、開かないと全部の画像を確かめられない
+      document.querySelector('button[data-shape="片開き"]').click();
+      document.getElementById('vtune').click();
       document.querySelectorAll('button[data-fold][aria-expanded="false"]').forEach(b => b.click());
       await new Promise(r => setTimeout(r, 300));
       for (let y = 0; y <= document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); }

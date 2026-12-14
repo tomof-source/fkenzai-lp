@@ -20,6 +20,8 @@ OUT = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else 'dist/genkan-mitsumori'
 MARKER = 'if (window.__DATA) start(window.__DATA);'
 
 html = (SRC / 'index.html').read_text(encoding='utf-8')
+# 会社サーバーには HTML と img/ のみ転送する。
+html = html.replace('<link rel="stylesheet" href="v2.css">', '<style>\n' + (SRC / 'v2.css').read_text(encoding='utf-8') + '\n</style>')
 data = json.loads((SRC / 'data.json').read_text(encoding='utf-8'))
 
 if html.count(MARKER) != 1:
