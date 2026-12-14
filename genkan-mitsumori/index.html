@@ -14,7 +14,7 @@
   --bg:#FFFFFF; --ink:#222222; --ink-2:#454A50; --ink-3:#6B7178;
   --line:#E2E6EA; --line-2:#CDD4DA;
   --blue:#0071BB; --blue-d:#005588; --sky:#739EC1; --sky-2:#E5F7FF; --sky-3:#F4FAFD;
-  --green:#06C755; --warn:#8A5A00; --warn-bg:#FFF6E0;
+   --warn:#8A5A00; --warn-bg:#FFF6E0;
   --sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
 }
 *{box-sizing:border-box}
@@ -84,7 +84,7 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .btn-main{background:var(--blue);color:#fff}
 .btn-main:hover{background:var(--blue-d)}
 .btn-sub{background:#fff;color:var(--blue);border:1px solid var(--blue)}
-.btn-line{background:var(--green);color:#fff}
+.btn-line{background:var(--blue);color:#fff}
 .btn-block{width:100%}
 
 section{padding-block:44px}
@@ -158,7 +158,7 @@ section{padding-block:44px}
 .measure input{font:inherit;font-size:18px;padding:8px 10px;border:1px solid var(--line-2);border-radius:4px;width:100%;font-variant-numeric:tabular-nums}
 .measure input:focus{border-color:var(--blue);outline:2px solid var(--sky-2)}
 .fit{margin-top:12px;font-size:13.5px;padding:10px 12px;border-radius:4px;background:var(--sky-3);border-left:3px solid var(--sky)}
-.fit.ok{border-left-color:#2E7D32}
+.fit.ok{border-left-color:#00689e}
 .fit.ng{border-left-color:#C77700;background:#FFF8EC}
 .kinds{grid-template-columns:repeat(4,1fr);max-width:560px}
 .kinds .tile .in img{height:104px}
@@ -217,7 +217,7 @@ section{padding-block:44px}
 @media (min-width:980px){#fkenzai-ai-launcher,#fkenzai-ai-banner,#fkenzai-ai-teaser,#fkenzai-ai-panel{right:auto!important;left:20px!important}}
 
 .promise{display:grid;gap:0;border-top:1px solid var(--line)}
-@media (min-width:760px){.promise{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:760px){.promise{grid-template-columns:repeat(2,1fr)}}
 .promise div{padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}
 @media (min-width:760px){.promise div{border-bottom:0;padding-right:24px}.promise div + div{border-left:1px solid var(--line);padding-left:24px}}
 .promise h3{font-size:16px;font-weight:700;margin-bottom:6px}
@@ -330,7 +330,7 @@ footer .wrap{display:grid;gap:4px}
 .tags i{font-style:normal;font-size:10.5px;font-weight:700;border-radius:3px;padding:0 5px;line-height:1.6}
 .tags .s-simple{background:#EEF0F2;color:#4A5057}
 .tags .s-modern{background:#E6E9F5;color:#34407A}
-.tags .s-natural{background:#EEF5E4;color:#3E6420}
+.tags .s-natural{background:#e0f2ff;color:#005c91}
 .tags .s-western{background:#F7ECE3;color:#7A4524}
 .tags .wind{background:#E0F4FA;color:#006A8E}
 .wind-note{display:block;margin-top:4px;font-size:12.5px;font-weight:700;color:#006A8E}
@@ -387,7 +387,7 @@ dialog.info::backdrop{background:rgba(20,30,40,.55)}
 .kit.ykit img{height:34px;width:auto}
 /* 見積書のPDF保存 */
 .pdf-note{font-size:12px;color:var(--ink-3);text-align:center;margin-top:-4px}
-.pdf-note.ok{color:#2E7D32;font-weight:700}
+.pdf-note.ok{color:#00689e;font-weight:700}
 .pdf-note.ng{color:#B3261E}
 .pdfq-wrap{position:fixed;left:-12000px;top:0}
 .pdfq{width:760px;background:#fff;color:#222;font-family:var(--sans);font-size:13px;line-height:1.65;padding:28px 30px}
@@ -468,7 +468,7 @@ dialog.info::backdrop{background:rgba(20,30,40,.55)}
 .prod .tile .in span{font-size:12.5px}
 /* ===== 品質レイヤー（2026-10-04）見た目と動きの仕上げ。機能・金額の計算は触らない ===== */
 :root{
-  --paper:#F6F3EE; --deep:#0B1826; --deep-2:#122437; --gold:#C8A15B; --wood:#8A5A36;
+  --paper:#F6F3EE; --deep:#0B1826; --deep-2:#122437; --gold:#C8A15B; --wood:#006595;
   --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif; --num:var(--sans);
   /* 端末にある日本語フォントを使う（iPhone・Mac＝ヒラギノ、Android＝Noto、Windows＝游ゴシック）。Webフォントは読まない */
   --sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans CJK JP","Noto Sans JP","Yu Gothic Medium","Yu Gothic",Meiryo,sans-serif;
@@ -477,7 +477,7 @@ dialog.info::backdrop{background:rgba(20,30,40,.55)}
 body{background:var(--paper);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 ::selection{background:var(--blue);color:#fff}
 .notice{background:var(--deep);color:rgba(255,255,255,.78);font-size:11.5px;letter-spacing:.02em}
-header.site{position:sticky;top:0;z-index:50;background:rgba(246,243,238,.95);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(11,24,38,.08)}
+header.site{position:sticky;top:0;z-index:50;background:rgba(234,246,252,.95);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(11,24,38,.08)}
 .tel b{font-family:var(--num);font-weight:700;letter-spacing:.01em}
 #fx-progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--blue),var(--gold));z-index:100;pointer-events:none}
 
@@ -513,7 +513,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(246,243,238,.95);ba
 .btn:hover{transform:translateY(-2px)}
 .btn:active{transform:translateY(0) scale(.98)}
 .btn-main{box-shadow:0 8px 22px rgba(0,113,187,.28)}
-.btn-line{box-shadow:0 8px 22px rgba(6,199,85,.25)}
+.btn-line{box-shadow:0 8px 22px rgba(0,106,168,.25)}
 
 /* 見出し */
 section{padding-block:72px}
@@ -522,11 +522,11 @@ section{padding-block:72px}
 .sec-title .en{display:flex;align-items:center;gap:12px;color:var(--wood);font-family:var(--num);font-weight:700;letter-spacing:.24em;font-size:11.5px}
 .sec-title .en::before{content:"";width:28px;height:1px;background:var(--wood)}
 .sec-title h2,.rv-band h2{font-family:var(--serif);font-weight:900;font-size:clamp(24px,4.6vw,38px);line-height:1.45;letter-spacing:.01em}
-.band{background:#EDE8DF;border-block:0}
+.band{background:#ecf6fb;border-block:0}
 
 /* シミュレーター */
 #sim{background:var(--paper)}
-.sim-intro .doors{background:linear-gradient(180deg,transparent,rgba(138,90,54,.12));border-radius:18px;padding-top:22px}
+.sim-intro .doors{background:linear-gradient(180deg,transparent,rgba(66,141,186,.12));border-radius:18px;padding-top:22px}
 .steps li{background:#fff;color:var(--deep);border:1px solid rgba(11,24,38,.1);box-shadow:var(--shadow-1)}
 .steps li i{color:var(--wood);font-family:var(--num);font-weight:900}
 .q{background:#fff;border:1px solid rgba(11,24,38,.07);border-radius:20px;padding:26px 24px 24px;box-shadow:var(--shadow-1)}
@@ -551,7 +551,7 @@ section{padding-block:72px}
 
 /* 結果パネル */
 .result{border:0;border-radius:24px;background:#fff;box-shadow:var(--shadow-2);overflow:hidden}
-.stage{background:radial-gradient(90% 70% at 50% 100%,rgba(138,90,54,.14),transparent 70%),linear-gradient(180deg,#faf8f4,#f1ece3);border-bottom:0}
+.stage{background:radial-gradient(90% 70% at 50% 100%,rgba(66,141,186,.14),transparent 70%),linear-gradient(180deg,#f6fbfe,#e3f1fb);border-bottom:0}
 .stage .main img{filter:drop-shadow(0 18px 22px rgba(11,24,38,.28));transition:transform .5s var(--ease)}
 .stage .main img:hover{transform:scale(1.03)}
 .r-name b{font-family:var(--serif);font-size:18px}
@@ -575,7 +575,7 @@ table.bd td:last-child{font-family:var(--num);font-variant-numeric:tabular-nums}
 
 /* 中盤 */
 .promise{border-top:0;gap:16px}
-@media (min-width:860px){.promise{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:860px){.promise{grid-template-columns:repeat(2,1fr)}}
 .promise div{background:#fff;border:0;border-radius:18px;padding:26px 22px;box-shadow:var(--shadow-1)}
 .promise h3{font-family:var(--serif);font-weight:900;font-size:17px}
 .flow li{border:0;border-radius:20px;box-shadow:var(--shadow-1);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
@@ -585,8 +585,8 @@ table.bd td:last-child{font-family:var(--num);font-variant-numeric:tabular-nums}
 #apply{background:var(--paper)}
 input[type=text],input[type=tel],input[type=email],textarea{border-radius:12px;transition:border-color .2s,box-shadow .2s}
 input[type=text]:focus,input[type=tel]:focus,input[type=email]:focus,textarea:focus{outline:0;border-color:var(--blue)!important;box-shadow:0 0 0 4px rgba(0,113,187,.16)}
-footer{background:var(--deep);color:rgba(255,255,255,.7);border-top:0;padding-block:44px}
-footer b{color:#fff;font-family:var(--serif);font-size:16px}
+footer{background:#cce8f8;color:var(--ink);border-top:1px solid #a4cfe7;padding-block:44px}
+footer b{color:var(--deep);font-family:var(--serif);font-size:16px}
 
 /* ステップの道しるべ（広い画面のみ） */
 #fx-rail{position:fixed;left:max(14px,calc((100vw - 1160px)/2 - 56px));top:50%;transform:translateY(-50%);z-index:40;display:none;gap:4px;padding:10px 6px;border-radius:999px;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);box-shadow:var(--shadow-1);flex-direction:column;opacity:0;pointer-events:none;transition:opacity .4s}
@@ -648,14 +648,14 @@ details p{padding:0 22px 22px;margin:0;animation:fadeIn .5s var(--ease)}
 
 /* フッター */
 footer .wrap{gap:6px}
-footer span{color:rgba(255,255,255,.62)}
+footer span{color:#214963;font-size:14px}
 /* 口コミの帯 */
 #reviews .review-big{border-radius:16px;box-shadow:var(--shadow-1);background:#fff}
 
 h1,h2,h3{word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}
 .fx-pick{display:none}
 @media (min-width:980px){
-  .fx-pick{display:grid;justify-items:center;margin-top:30px;padding:30px 24px 20px;border-radius:24px;background:radial-gradient(90% 70% at 50% 100%,rgba(138,90,54,.16),transparent 70%),linear-gradient(180deg,#faf8f4,#efe9de);box-shadow:var(--shadow-1)}
+  .fx-pick{display:grid;justify-items:center;margin-top:30px;padding:30px 24px 20px;border-radius:24px;background:radial-gradient(90% 70% at 50% 100%,rgba(66,141,186,.16),transparent 70%),linear-gradient(180deg,#f6fbfe,#daeff9);box-shadow:var(--shadow-1)}
   .fx-pick img{height:280px;width:auto;mix-blend-mode:multiply;filter:drop-shadow(0 16px 16px rgba(11,24,38,.22))}
   .fx-pick small{margin-top:10px;font-size:12px;color:var(--ink-3)}
 }
@@ -672,9 +672,9 @@ h1,h2,h3{word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}
 .r-body > .pdf-note{order:7}.r-body > .save-note{order:8}.r-body > .reset-choice{order:9}.r-body > .btn-line{order:10}
 /* 2026-10-19 金額のすぐ下に軽い一歩（写真をLINEで送る・電話）。要件 docs/requirements/20261019-genkan-mitsumori-next-step.md */
 .r-body > .r-next{order:3}
-.r-next{border:1px solid #cfe9d8;background:#f3fbf6;border-radius:12px;padding:12px 14px;margin:2px 0 4px}
-.r-next-h{font-weight:800;font-size:15px;color:#1f3a2b;margin:0 0 4px}
-.r-next-p{font-size:13px;line-height:1.6;color:#4a5a52;margin:0 0 10px}
+.r-next{border:1px solid #c6e2f2;background:#eff8fd;border-radius:12px;padding:12px 14px;margin:2px 0 4px}
+.r-next-h{font-weight:800;font-size:15px;color:#15405e;margin:0 0 4px}
+.r-next-p{font-size:13px;line-height:1.6;color:#415b6f;margin:0 0 10px}
 .r-next .btn-line{margin:0}
 .r-next-tel{display:block;text-align:center;margin-top:10px;font-size:14px;font-weight:700;color:var(--blue);text-decoration:underline}
 .r-next-tel span{display:block;font-weight:400;font-size:12px;color:#666;text-decoration:none}
@@ -690,7 +690,7 @@ h1,h2,h3{word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}
 .sim>*{min-width:0}
 
 /* 選んだ内容の道しるべ（シミュレーターの間、上に固定） */
-#ui-trail{position:sticky;top:67px;z-index:30;margin:0 0 18px;background:rgba(246,243,238,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,24,38,.08)}
+#ui-trail{position:sticky;top:67px;z-index:30;margin:0 0 18px;background:rgba(234,246,252,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,24,38,.08)}
 #ui-trail ol{list-style:none;margin:0;padding:10px 0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
 #ui-trail ol::-webkit-scrollbar{display:none}
 #ui-trail li{flex:none;scroll-snap-align:start}
@@ -741,8 +741,8 @@ h1,h2,h3{word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}
 
 /* 申し込みフォーム：入力できた印・残りの数 */
 .field{position:relative}
-.field.ok > input,.field.ok > textarea{border-color:#2E7D32!important;background:#fbfffb}
-.field > label .ui-ok{display:none;margin-left:8px;font-size:11.5px;color:#2E7D32;font-weight:700}
+.field.ok > input,.field.ok > textarea{border-color:#00689e!important;background:#f5fbff}
+.field > label .ui-ok{display:none;margin-left:8px;font-size:11.5px;color:#00689e;font-weight:700}
 .field.ok > label .ui-ok{display:inline}
 .field.ng > input{border-color:#C62828!important;background:#fffafa}
 .field .ui-err{display:none;font-size:12px;color:#C62828;font-weight:700}
@@ -750,8 +750,8 @@ h1,h2,h3{word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}
 .opts label:has(input:checked){border-color:var(--blue);background:var(--sky-2);font-weight:700}
 #ui-left{display:flex;align-items:center;justify-content:center;gap:8px;margin:18px 0 10px;font-size:13.5px;font-weight:700;color:var(--ink-2)}
 #ui-left b{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:999px;background:var(--deep);color:#fff;font-family:var(--num)}
-#ui-left.done{color:#2E7D32}
-#ui-left.done b{background:#2E7D32}
+#ui-left.done{color:#00689e}
+#ui-left.done b{background:#00689e}
 
 /* 任意の項目のたたみ */
 .ui-more{max-width:none;background:var(--sky-3);border:1px dashed rgba(0,113,187,.3);border-radius:14px;box-shadow:none;margin:6px 0 4px;padding:0}
@@ -763,8 +763,8 @@ h1,h2,h3{word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}
 /* 不安を消す一言 */
 .ui-assure{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center}
 .ui-assure li{font-size:12.5px;color:var(--ink-2);display:flex;align-items:center;gap:6px}
-.ui-assure li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:#2E7D32 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.5 2.5 5.3-5.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center no-repeat}
-.ui-free{order:3;margin:-4px 0 0;text-align:center;font-size:12.5px;color:#2E7D32;font-weight:700}
+.ui-assure li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:#00689e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.5 2.5 5.3-5.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center no-repeat}
+.ui-free{order:3;margin:-4px 0 0;text-align:center;font-size:12.5px;color:#00689e;font-weight:700}
 /* 下の帯の電話ボタン */
 .ui-tel{display:none}
 @media (max-width:979px){
@@ -890,23 +890,23 @@ h1,h2,h3{word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}
 .qk-from small{display:block;font-size:14px;font-weight:700;color:var(--ink-2)}
 .qk-from[hidden]{display:none}
 .qk-ok{list-style:none;margin:10px 0 14px;padding:0;display:grid;gap:4px}
-.qk-ok li{font-size:15px;font-weight:700;color:#2E7D32}
+.qk-ok li{font-size:15px;font-weight:700;color:#00689e}
 .qk-ok li::before{content:"✓ "}
 .qk-btns{display:grid;gap:8px}
 .qk-btns .btn{margin:0}
 .qk-line-s{margin:-2px 0 4px;font-size:13px;color:var(--ink-2);text-align:center}
 /* 提案1：申し込みの前の心配に、その場で答える */
-.so-assure{list-style:none;margin:10px 0 12px;padding:12px 14px;display:grid;gap:6px;background:#f3fbf6;border:1px solid #cfe9d8;border-radius:12px}
-.so-assure li{font-size:15px;line-height:1.55;color:#1f3a2b;padding-left:22px;position:relative}
-.so-assure li::before{content:"✓";position:absolute;left:2px;top:0;color:#2E7D32;font-weight:900}
+.so-assure{list-style:none;margin:10px 0 12px;padding:12px 14px;display:grid;gap:6px;background:#eff8fd;border:1px solid #c6e2f2;border-radius:12px}
+.so-assure li{font-size:15px;line-height:1.55;color:#15405e;padding-left:22px;position:relative}
+.so-assure li::before{content:"✓";position:absolute;left:2px;top:0;color:#00689e;font-weight:900}
 .r-body > .so-assure{order:3;margin:0}
 .so-assure[hidden]{display:none}
 /* 提案2：分からなければ、そのままで大丈夫 */
-.so-ok{display:block;margin-top:6px;font-weight:700;color:#2E7D32}
+.so-ok{display:block;margin-top:6px;font-weight:700;color:#00689e}
 .ranma .so-ok{display:block;width:100%;margin-top:4px;font-size:13px}
 /* 提案3：選ぶ途中にもLINEの出口 */
-.so-line{margin-top:14px;padding:12px 14px;border:1px solid #cfe9d8;background:#f3fbf6;border-radius:12px}
-.so-line p{margin:0 0 8px;font-size:13.5px;line-height:1.6;color:#1f3a2b}
+.so-line{margin-top:14px;padding:12px 14px;border:1px solid #c6e2f2;background:#eff8fd;border-radius:12px}
+.so-line p{margin:0 0 8px;font-size:13.5px;line-height:1.6;color:#15405e}
 .so-line .btn{display:flex;justify-content:center;margin:0;padding:10px 14px;font-size:15px!important;min-height:44px}
 html.so-hk .so-line{padding:16px}
 html.so-hk .so-line p{font-size:15px;font-weight:700}
@@ -934,58 +934,93 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 .hero-line{margin:10px 0 0;font-size:14px;line-height:1.7;color:#3f4650}.hero-line p{margin:0}.hero .hero-line a.btn.btn-line{display:flex;justify-content:center;margin:0 0 6px;padding:8px 14px;font-size:16px;line-height:1.3;min-height:46px;align-items:center;border-radius:12px}.hero-line .s{font-size:12.5px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://f-kenzai.com/genkan-mitsumori/#service", "name": "玄関ドア・玄関引戸の交換（カバー工法・1日工事）", "serviceType": "玄関ドアリフォーム", "url": "https://f-kenzai.com/genkan-mitsumori/", "provider": {"@id": "https://f-kenzai.com/#localbusiness-kumamoto"}, "areaServed": [{"@type": "AdministrativeArea", "name": "熊本県"}, {"@type": "City", "name": "熊本市"}, {"@type": "City", "name": "菊池市"}, {"@type": "AdministrativeArea", "name": "福岡県"}], "brand": [{"@type": "Brand", "name": "LIXIL リシェント"}, {"@type": "Brand", "name": "YKK AP ドアリモ"}], "offers": {"@type": "AggregateOffer", "priceCurrency": "JPY", "lowPrice": 322000, "highPrice": 872000, "description": "工事費・消費税込み、ランマなし・手動キーの場合（2026年11月の定価）。LIXILリシェント（玄関ドア 断熱k4・引戸 PG仕様）とYKK APドアリモ（D30 D4仕様）の範囲。断熱の片開きドアで32.5万〜46.1万円（リシェント）"}}, {"@type": "FAQPage", "@id": "https://f-kenzai.com/genkan-mitsumori/#faq", "mainEntity": [{"@type": "Question", "name": "表示金額と正式なお見積もりはどう違いますか", "acceptedAnswer": {"@type": "Answer", "text": "表示金額はメーカーの定価をもとにした目安です。通常の工事であれば、大幅に変わることはありません。寸法による価格区分の違いや追加工事がある場合は、理由と費用をご説明します。現地調査後、その日のうちに正式なお見積もりをご連絡し、ご確認いただいたうえで進めます。"}}, {"@type": "Question", "name": "補助金は使えますか", "acceptedAnswer": {"@type": "Answer", "text": "断熱の性能によっては、国の補助金の対象になる場合があります。対象かどうかと金額は、時期や条件により異なります。現地調査のときに確認してお伝えします。"}}, {"@type": "Question", "name": "工事の日は家にいないといけませんか", "acceptedAnswer": {"@type": "Answer", "text": "工事の始めと終わりの確認のために、いていただきます。工事は1日で終わります。"}}, {"@type": "Question", "name": "どの地域まで来てもらえますか", "acceptedAnswer": {"@type": "Answer", "text": "熊本市を中心に、熊本県内と福岡県で工事をしています。熊本市内の工事は、2021年10月から2026年9月までの5年間で約1,300件です（下請工事を含みます。当社の工事記録より）。本社とショールーム「マドラボ」は菊池市泗水町、福岡オフィスは福岡市中央区天神にあります。そのほかの地域も、まずはご相談ください。"}}, {"@type": "Question", "name": "実物を見てから決めたいです", "acceptedAnswer": {"@type": "Answer", "text": "菊池市泗水町の体験型ショールーム「マドラボ」で、玄関ドアの実物を見て触っていただけます。色見本の貸出もしています。"}}]}]}</script>
-</head>
+<link rel="stylesheet" href="v2.css"></head>
 <body>
 <div class="notice"><div class="wrap">金額はメーカーの定価をもとにした目安です（LIXILは2026年10月の値上げ後の定価、YKK APは2026年11月の値上げ後のカタログの価格）。</div></div>
 
-<header class="site"><div class="wrap">
-  <a class="logo" href="https://f-kenzai.com/" target="_blank" rel="noopener"><img src="img/logo.svg" alt=""><span class="co"><b>フクシマ建材株式会社</b><small>熊本 窓と玄関のリフォーム専門店</small></span></a>
-  <div class="tel">無料相談 平日 8:00〜17:00<b>0120-914-180</b></div>
+<div id="home"></div><header class="vhead"><div class="wrap">
+<a class="vbrand" href="#home"><img alt="" src="img/logo.svg"><b>フクシマ建材株式会社</b></a>
+<nav><a href="#shapes">費用の目安</a><a href="#flow">工事の流れ</a><a href="#faq-v2">よくある質問</a></nav>
+<div class="tel"><b>0120-914-180</b><span>平日 8:00〜17:00</span></div>
+<a class="vcall" href="tel:0120914180" aria-label="電話で相談する"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 3-4 2Q5 18 3 7Q2 3 5 3Z"/></svg></a><a class="line-v" href="#photo"><svg viewBox="0 0 24 24"><path d="M3 4h18v13H10l-5 4v-4H3Z"/><path d="M7 9h10M7 12h7"/></svg>写真で相談</a>
 </div></header>
-
 <main>
-<section class="hero" style="padding-block:0"><div class="wrap">
-  <div>
-    <div class="kicker">玄関ドア・引戸 かんたん見積</div>
-    <h1>玄関を選ぶと、<br><span class="hl">工事費込みの目安</span>が<br>すぐわかります。</h1>
-    <a class="review-big" href="https://www.google.com/search?q=%E3%83%95%E3%82%AF%E3%82%B7%E3%83%9E%E5%BB%BA%E6%9D%90+%E8%8F%8A%E6%B1%A0%E5%B8%82" target="_blank" rel="noopener"><span class="g">Google<br>クチコミ<b>4.8</b></span><span class="stars" aria-label="5点中4.8">★★★★★</span><span class="cnt">207件の口コミ（2026年11月時点）<u>口コミを読む ›</u></span></a>
-    <p class="lead">工事・古いドアの処分まで含めた概算です。<br>サイズは、あとで私たちが測ります。</p>
-    <div class="cta"><a class="btn btn-main" href="#quick" data-cta="hero">工事費込みの金額を見る</a><a class="btn btn-sub" href="#flow">申し込みの流れ</a></div>
-    <div class="hero-line"><a class="btn btn-line" href="https://lin.ee/UmuaYxJ" target="_blank" rel="noopener">写真をLINEで送るだけでも大丈夫</a><p class="s">選ぶのが面倒な方へ。写真から、こちらで概算のお見積りをお作りします（無料）。<br>電話が苦手な方は、お名前とメールだけでも申し込めます。</p></div>
-    <div class="facts">
-      <div><b class="num">5,000件以上</b>窓と玄関の工事実績</div>
-      <div><b>1日で交換</b>今の枠の上から取り付け</div>
-      <div><b>マドラボ</b>菊池のショールームで実物を確認</div>
-    </div>
-  </div>
-  <figure class="photo" style="margin:0"><img id="hero-img" src="" alt="リシェント玄関ドア"><figcaption id="hero-cap"></figcaption></figure>
-</div></section>
+<div class="vhero"><div class="wrap">
+<div class="vcopy">
+<div class="vlocal"><svg viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 0 1 16 0q0 5-8 13Z"/><circle cx="12" cy="9" r="3"/></svg>熊本・福岡の玄関リフォーム</div>
+<h1>うちの玄関、<br>交換すると<span>いくら？</span></h1>
+<p>工事費・古い玄関の処分費まで含めた税込の目安です。</p>
+<div class="vchecks"><b>採寸不要</b><b>連絡先の入力不要</b><b>最短1日で工事</b></div>
+</div><figure class="vscene"><img src="entrance.webp" alt="木目の玄関ドアと横のガラス窓のイメージ" fetchpriority="high"><figcaption>イメージ</figcaption></figure>
+</div></div>
+<div id="shapes" class="wrap">
+<div class="vtitle"><h2>今の玄関に近い形はどれですか？</h2><p>形を選ぶと、商品例と工事費込みの金額が分かります。</p></div>
+<div class="vgrid">
+<button type="button" disabled data-shape="片開き"><img src="img/rechent/k-M83/katabiraki.jpg" alt="片開きドアの形状イメージ"><span><b>片開きドア</b><small>扉1枚・横の窓なし</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
+<button type="button" disabled data-shape="親子"><img src="img/rechent/k-S14/oyako.jpg" alt="親子ドアの形状イメージ"><span><b>親子ドア</b><small>横の扉も開く</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
+<button type="button" disabled data-shape="2枚建"><img src="img/hikido/pg-P20/2.jpg" alt="引戸（2枚建）の形状イメージ"><span><b>引戸（2枚建）</b><small>横にスライドして開く</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
 
-<!-- 2026-11-10 提案7：1問も答えずに、金額と出口にたどり着ける。金額は下の選ぶ欄と同じ計算（summary）から写す -->
-<section id="quick"><div class="wrap"><div class="qk">
-  <p class="qk-h" id="qk-h">人気1位のデザインで、工事費込みの金額は</p>
-  <p class="qk-spec" id="qk-spec"></p>
-  <p class="qk-price"><b id="qk-price">―</b><small>工事費込み・税込</small></p>
-  <p class="qk-from" id="qk-from" hidden><small>同じ断熱と開き方で、デザインと色しだいで</small><span id="qk-from-v"></span></p>
-  <ul class="qk-ok"><li>今日は金額を見るだけで大丈夫です</li><li>サイズは、あとで私たちが測ります</li></ul>
-  <div class="qk-btns">
-    <a class="btn btn-main btn-block" href="#apply" data-cta="quick">このまま無料の現地調査を申し込む</a>
-    <a class="btn btn-line btn-block" href="https://lin.ee/UmuaYxJ" target="_blank" rel="noopener" data-cta="quick">玄関の写真をLINEで送る</a>
-    <p class="qk-line-s">写真から、こちらで概算のお見積りをお作りします（無料）</p>
-    <a class="btn btn-sub btn-block" href="#sim" data-cta="quick">細かく選んで金額を変える</a>
-  </div>
-</div></div></section>
-
-<section id="sim"><div class="wrap">
+</div>
+<div id="vmore" class="vgrid">
+<button type="button" disabled data-shape="片袖"><img src="img/rechent/k-M83/katasode.jpg" alt="片袖ドアの形状イメージ"><span><b>片袖ドア</b><small>片側に固定ガラスがある</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
+<button type="button" disabled data-shape="両袖"><img src="img/rechent/k-M83/ryousode.jpg" alt="両袖ドアの形状イメージ"><span><b>両袖ドア</b><small>両側に固定ガラスがある</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
+<button type="button" disabled data-shape="両開き"><img src="img/rechent/k-M28/ryobiraki.jpg" alt="両開きドアの形状イメージ"><span><b>両開きドア</b><small>左右の扉が両方開く</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
+<button type="button" disabled data-shape="4枚建"><img src="img/hikido/pg-P11/4.jpg" alt="引戸（4枚建）の形状イメージ"><span><b>引戸（4枚建）</b><small>戸が4枚並ぶ引戸</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
+</div>
+<div id="vload" role="status">見積もりを準備しています…</div>
+<div id="photo" tabindex="-1" role="region" aria-labelledby="photo-title">
+<svg viewBox="0 0 112 107" aria-hidden="true">
+<rect x="7" y="5" width="98" height="96" rx="12" fill="#fff" stroke="none"/>
+<path d="M16 30V15h15m50 0h15v15M16 76v15h15m50 0h15V76" stroke-width="3"/>
+<path d="M33 82V23h46v59" fill="#e4f2fa" stroke="#225578"/>
+<path d="M38 82V34h25v48Z" fill="#ce915b" stroke="#604e37"/>
+<path d="M68 34h6v43h-6zM38 27h36" fill="#bee4f7" stroke="#688ea6"/>
+<path d="M58 54v12M25 82h62" stroke="#225578" stroke-width="2.5"/>
+</svg>
+<div class="photo-text"><h3 id="photo-title">玄関の写真1枚で、費用の目安を聞けます</h3>
+<p>少し離れて、上と左右の枠まで入るように撮ってください。<br>LINEで写真と「玄関交換の見積もり希望」とお送りください。</p>
+<details id="line-example" hidden><summary>選んだ商品をLINEで伝えるには</summary>
+<p>選択内容は自動で送られません。下の文をコピーして、写真と一緒にお送りください。</p>
+<textarea id="line-text" aria-label="LINEで送る相談文" rows="6" readonly></textarea>
+<button type="button" id="line-copy">相談文をコピー</button><span role="status" id="copy-result"></span></details>
+</div>
+<div class="photo-actions"><a href="https://lin.ee/UmuaYxJ" target="_blank" rel="noopener" class="line-v">LINEで写真を送る（無料）<span aria-hidden="true">↗</span></a>
+<a class="photo-tel" href="tel:0120914180">電話でも相談できます　0120-914-180</a><small>平日 8:00〜17:00</small></div>
+</div>
+<div id="trust"><a href="#reviews">Google クチコミ　<strong>★ 4.8</strong>（207件・2026年11月時点）</a><span>窓・玄関の工事実績　<b>5,000件以上</b></span></div>
+</div>
+<div id="quick" class="wrap" tabindex="-1" hidden>
+<div class="vq">
+<div id="vpic"><img id="vproduct" alt="" data-zoom-current="1" tabindex="0" role="button" aria-label="商品の画像を拡大"><small id="photo-caption">商品イメージ</small></div>
+<div class="vsum">
+<a href="#shapes">形を変更する ↑</a><h2 id="qk-h"></h2>
+<p id="qk-range" hidden></p><p id="qk-spec"></p>
+<strong id="qk-price" aria-live="polite"></strong> <b>工事費込み・税込</b>
+<p id="qk-note" hidden></p>
+<button id="compare"></button>
+<p>本体・部材・工事・古い玄関の処分を含みます。寸法や追加工事で金額が変わる場合があります。出張費がかかる場合は訪問前にお知らせします。</p>
+</div>
+<div class="vact">
+<h3>正確な金額を知りたい方へ</h3>
+<p>ご自宅で玄関を測ります（約30分）。<br>お名前と連絡先を入力後、訪問日をご相談します。メールのみならお電話はしません。</p>
+<a class="vprimary" href="#apply">無料の訪問見積もりを申し込む</a>
+<a href="#photo">訪問の前に、写真で相談する</a>
+</div>
+</div>
+<div class="vtools"><button id="vtune" aria-expanded="false" aria-controls="sim">メーカー・色・鍵などを変更する ＋</button><button id="vpdf">見積書をPDFで保存 ↓</button></div>
+<p id="vstatus" role="status"></p>
+</div>
+<div hidden><img id="hero-img" alt=""><span id="hero-cap"></span></div>
+<section id="sim" tabindex="-1" hidden><div class="wrap">
   <div class="sim-intro">
-    <div class="sec-title" style="margin-bottom:0"><span class="en">SIMULATION</span><h2>上から順に、選ぶだけ。</h2><p>選び直しても大丈夫です。写真と金額がその場で変わります。</p>
+    <div class="sec-title" style="margin-bottom:0"><span class="en">SIMULATION</span><h2>お好みに合わせて変更できます</h2>
       <ol class="steps"><li><i>1</i>断熱</li><li><i>2</i>開き方</li><li><i>3</i>デザイン</li><li><i>4</i>色</li><li><i>5</i>鍵</li><li><i>6</i>ハンドル</li></ol></div>
     <div class="doors" id="intro-doors" aria-hidden="true"></div>
   </div>
   <div class="sim">
     <div>
       <div class="q" id="q-product" style="margin-bottom:28px">
-        <div class="q-head"><span class="step">はじめに</span><h3>玄関の種類</h3><small>今の玄関と同じ種類を選んでください</small></div>
+        <div class="q-head"><span class="step">はじめに</span><h3>玄関の種類</h3><small>変更したい場合だけお選びください</small></div>
         <div class="kinds prod" id="o-product"></div>
         <div class="q-head" style="margin-top:20px"><span class="step">つぎに</span><h3>メーカー</h3><small>どちらでも玄関の交換ができます。迷ったら、そのままで大丈夫です</small></div>
         <div class="kinds prod" id="o-maker"></div>
@@ -1000,11 +1035,11 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
       <div class="q">
         <div class="q-head"><span class="step">STEP 2</span><h3>開き方</h3></div>
         <div class="kind-guide" id="kind-guide-hk" hidden><span>今の玄関の<b>戸の枚数</b>で選びます。</span><span>・戸が2枚　→　<b>2枚建</b></span><span>・戸が4枚（間口の広い玄関）　→　<b>4枚建</b></span><span>・戸の上に明かり取りのガラスがあれば「ランマあり」です。</span></div>
-        <div class="kind-guide" id="kind-guide"><span>扉の横に細い部分があるときは、<b>そこが開くか</b>で見分けます。</span><span>・細い部分も扉で開く　→　<b>親子</b></span><span>・細い部分はガラスや格子で開かない　→　<b>片袖</b>（両側なら<b>両袖</b>）</span><span id="kind-guide-yso" hidden>・親子の横に、さらに開かないガラスがある　→　<b>袖付親子</b>（ガラスは子扉と反対の端。D30とアルミドアだけ）</span><span>・同じ幅の扉が2枚で、両方開く　→　<b>両開き</b></span><span class="so-ok">分からなければ、そのままで大丈夫です。現地で私たちが確かめます。</span></div>
+        <div class="kind-guide" id="kind-guide"><span>・横の扉も開く　→　<b>親子</b></span><span>・横の部分が開かない　→　<b>片袖</b>（両側なら<b>両袖</b>）</span><span id="kind-guide-yso" hidden>・親子の横に、さらに開かないガラスがある　→　<b>袖付親子</b>（ガラスは子扉と反対の端。D30とアルミドアだけ）</span><span>・同じ幅の扉が2枚で、両方開く　→　<b>両開き</b></span><span class="so-ok">分からなければ、そのままで大丈夫です。現地で私たちが確かめます。</span></div>
         <div class="kinds" id="o-kind"></div>
         <div class="ranma" id="o-ranma"></div>
         <p class="q-note" id="kind-note">袖とランマのガラスはドアとは別の料金ですが、金額には入れています。</p>
-        <div class="so-line"><p>選ぶのが大変な方は、玄関の写真をLINEで送るだけで大丈夫です。こちらで概算のお見積りをお作りします。</p><a class="btn btn-line" href="https://lin.ee/UmuaYxJ" target="_blank" rel="noopener" data-cta="kind">玄関の写真をLINEで送る</a></div>
+        <div class="so-line"><a href="#photo" data-cta="kind">迷ったら、写真で相談する（無料）</a></div>
       </div>
       <div class="q">
         <div class="q-head"><span class="step">STEP 3</span><h3>デザイン</h3><small id="design-count"></small></div>
@@ -1012,7 +1047,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
         <div class="designs" id="o-design"></div>
         <button type="button" class="so-dbtn" id="so-dbtn" data-fold="design" hidden></button>
         <p class="q-note" id="design-note">「風を通せる」ドアは、カギをかけたまま扉の中の小窓を開けて、風を入れられます。雰囲気の目印は、形から私たちが付けたものです。色でも印象が変わります。</p>
-        <div class="so-line"><p>デザインに迷ったら、玄関の写真をLINEで送るだけで大丈夫です。こちらで概算のお見積りをお作りします。</p><a class="btn btn-line" href="https://lin.ee/UmuaYxJ" target="_blank" rel="noopener" data-cta="design">玄関の写真をLINEで送る</a></div>
+        <div class="so-line"><a href="#photo" data-cta="design">迷ったら、写真で相談する（無料）</a></div>
       </div>
       <div class="q so-closed" data-so="color">
         <div class="q-head"><span class="step">STEP 4</span><h3>色</h3></div>
@@ -1089,7 +1124,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
         <div class="r-next">
           <p class="r-next-h">申し込む前に、写真で確認できます</p>
           <p class="r-next-p">無料です。今の玄関の写真をLINEで送るだけで、こちらで概算のお見積りをお作りします。正確な金額は、現地調査のあとにお伝えします。</p>
-          <a class="btn btn-line btn-block" href="https://lin.ee/UmuaYxJ" target="_blank" rel="noopener">玄関の写真をLINEで送る</a>
+          <a class="btn btn-line btn-block" href="#photo">写真で相談する（LINE）</a>
           <a class="r-next-tel" id="r-next-tel">電話で聞く　0120-914-180<span>（平日8:00〜17:00）</span></a>
         </div>
         <button type="button" class="btn btn-sub btn-block" id="pdfBtn">この見積書をPDFで保存する</button>
@@ -1103,14 +1138,14 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 </div></section>
 
 <!-- 2026-11-01 申し込み欄を金額欄のすぐ後ろへ移した（要件：01_案件/2026-10-31_玄関見積LPの計測と動線/01_要件/要件_申し込み欄を金額の後ろへ・割引を1か所に_20261101.md） -->
-<section id="apply"><div class="wrap">
-  <div class="sec-title"><span class="en">APPLY</span><h2>選んだ内容で、現地調査を申し込む</h2><p>入力は、お名前と、電話番号かメールアドレスのどちらか1つだけです。</p>
+<section id="apply" hidden><div class="wrap">
+  <div class="sec-title"><span class="en">APPLY</span><h2>無料の訪問見積もり</h2><p>入力は、お名前と、電話番号かメールアドレスのどちらか1つだけです。</p>
     <ul class="so-assure"><li>ご契約までの現地調査は、30分ほど、1回だけです。現地調査とお見積りは無料です</li><li>入れていただいた方法で、調査の日をご相談します。メールだけで申し込まれた方に、お電話はしません</li><li>工事のご契約は、最終のお見積りを見てからご検討いただけます</li></ul></div>
   <form class="form" id="applyForm" novalidate>
-    <div class="chosen" id="chosen"></div>
+    <div class="chosen" id="chosen"></div><a class="back-quote" href="#quick">↑ 見積もりの内容を確認・変更する</a>
     <div class="field"><label for="f-name">お名前<span class="req">必須</span></label><input type="text" id="f-name" name="name" autocomplete="name" placeholder="例 福嶋 太郎"></div>
     <div class="field"><label for="f-tel">電話番号<span class="req">どちらか1つ</span></label><input type="tel" id="f-tel" name="tel" autocomplete="tel" placeholder="例 090-0000-0000"></div>
-    <div class="field"><label for="f-mail">メールアドレス<span class="req">どちらか1つ</span></label><input type="email" id="f-mail" name="email" autocomplete="email" placeholder="例 name@example.com"><span class="help">電話番号かメールアドレスの、どちらか1つで申し込めます。LINEでのやりとりがよい方は、<a href="https://lin.ee/UmuaYxJ" target="_blank" rel="noopener">LINEで玄関の写真を送る</a>からどうぞ。</span></div>
+    <div class="field"><label for="f-mail">メールアドレス<span class="req">どちらか1つ</span></label><input type="email" id="f-mail" name="email" autocomplete="email" placeholder="例 name@example.com"><span class="help">電話番号かメールアドレスの、どちらか1つで申し込めます。メールのみの場合、お電話はしません。</span></div>
     <div class="field"><label for="f-city">ご住所<span class="any">任意</span></label><input type="text" id="f-city" name="address" autocomplete="street-address" placeholder="例 熊本県菊池市泗水町"><span class="help">市町村までで大丈夫です。</span></div>
     <div class="field">
       <span class="lbl" id="src-lbl">このページを知ったきっかけ<span class="any">任意</span></span>
@@ -1137,8 +1172,8 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
     </div>
     <div class="field"><label for="f-photo">今の玄関の写真<span class="any">任意</span></label><input type="file" id="f-photo" accept="image/*"><span class="help">スマホで1枚で大丈夫です。少し離れて、上や横のガラスまで入るように撮ってください。</span></div>
     <div class="field"><label for="f-memo">気になっていること<span class="any">任意</span></label><textarea id="f-memo" name="memo" placeholder="例 冬の玄関が寒い、鍵が回りにくい"></textarea></div>
-    <p class="err" id="err" hidden></p>
-    <p class="help" style="margin-bottom:12px">お預かりした情報は、現地調査のご連絡とお見積りのためだけに使います。</p>
+    <p class="err" id="err" role="alert" hidden></p>
+
     <button class="btn btn-main btn-block" type="submit" id="submitBtn">この内容で現地調査を申し込む</button>
   </form>
   <div class="done" id="done" hidden>
@@ -1151,7 +1186,6 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
   <div class="sec-title"><span class="en">PROMISE</span><h2>提示している金額について</h2></div>
   <div class="promise">
     <div><h3>金額は工事費込み・税込</h3><p>ドア本体、取り付け工事、取り付けに使う部材、古いドアの処分まで入れた金額です。通常の工事であれば、表示金額から大幅に変わることはありません。遠方の出張費など、画面の金額に加わるものがある場合は、現地調査の前にお伝えします。</p></div>
-    <div><h3>表示はメーカーの定価が元</h3><p>メーカーのカタログに載っている寸法での定価をもとにしています。背の低い玄関などは、実際の寸法で少し変わることがあります。</p></div>
     <div><h3>正式なお見積もりは調査当日に</h3><p>現地調査後、その日のうちに正式なお見積もりをご連絡します。寸法や玄関の状態を確認した内容をご案内し、ご納得いただいてから工事を進めます。</p></div>
   </div>
   <div class="extra">
@@ -1163,7 +1197,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
       <li>防火地域などで、防火戸が必要なとき</li>
       <li>ポストや手すりの付け替え</li>
       <li>今の枠の下の部分（下枠）を取り外す必要があるとき</li>
-      <li>遠方の方の出張費・諸経費（八代・阿蘇・人吉・天草、福岡県、佐賀・大分・宮崎・鹿児島など）</li>
+      <li>遠方の方の出張費・諸経費（八代・阿蘇・人吉・天草、福岡県など）</li>
     </ul>
   </div>
 </div></section>
@@ -1177,7 +1211,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 
 <section id="flow"><div class="wrap">
   <div class="sec-title"><span class="en">FLOW</span><h2>玄関ドアの交換は、こんな流れで進みます</h2></div>
-  <div class="flow-lead"><span>ご契約までにお伺いするのは、現地調査の1回だけ</span><span>工事は1日で終わります</span><span>現地調査・お見積りは無料です</span></div>
+  <div class="flow-lead"><span>工事は1日で終わります</span><span>現地調査・お見積りは無料です</span></div>
   <ol class="flow">
     <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4"/><path d="M9 8.5h6M9 11.5h6M9 14.5h3"/></svg></span><span class="no">STEP 1</span><h3>この画面で金額を確かめる</h3><p>気になるドアを選ぶと、工事費込みの金額がすぐに出ます。ご家族と相談するときは、見積書をPDFで保存しておくと便利です。</p></li>
     <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H8l-4 3.5z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><span class="no">STEP 2</span><h3>現地調査を申し込む</h3><p>選んだドアと金額は、そのまま私たちに届きます。今の玄関の写真を1枚付けていただけると、当日の確認がぐっと早くなります。</p></li>
@@ -1212,10 +1246,10 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
     <li>上に明かり取りのガラス（ランマ）がある玄関は、金額が変わります。ドアは上下3万円ほどまで、引戸は7万〜11万円ほど上がります。</li>
     <li>熊本市から離れた地域や県外は、出張費がかかることがあります。かかる場合は、現地調査の前にお伝えします。</li>
   </ul>
-  <p>お宅の玄関に近い金額は、<a href="#sim">このページの上で形とデザインを選ぶ</a>と、すぐに出ます。正式なお見積もりは、現地調査のあと、その日のうちにご連絡します。</p>
+  <p>お宅の玄関に近い金額は、<a href="#shapes">このページの上で形とデザインを選ぶ</a>と、すぐに出ます。正式なお見積もりは、現地調査のあと、その日のうちにご連絡します。</p>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band" id="faq-v2"><div class="wrap">
   <div class="sec-title"><span class="en">Q&amp;A</span><h2>よくあるご質問</h2></div>
   <details><summary>表示金額と正式なお見積もりはどう違いますか</summary><p>表示金額はメーカーの定価をもとにした目安です。通常の工事であれば、大幅に変わることはありません。寸法による価格区分の違いや追加工事がある場合は、理由と費用をご説明します。現地調査後、その日のうちに正式なお見積もりをご連絡し、ご確認いただいたうえで進めます。</p></details>
   <details><summary>補助金は使えますか</summary><p>断熱の性能によっては、国の補助金の対象になる場合があります。対象かどうかと金額は、時期や条件により異なります。現地調査のときに確認してお伝えします。</p></details>
@@ -1261,7 +1295,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 
 <div class="pricebar"><div class="in">
   <div class="p"><small id="bar-spec"></small><b id="bar-price">―</b><small class="bar-extra" id="bar-extra" hidden></small></div>
-  <a class="btn btn-main" href="#apply">無料の現地調査を申し込む</a>
+  <a class="btn btn-main" href="#apply">訪問見積もりへ</a>
 </div></div>
 
 <script>
@@ -1298,7 +1332,7 @@ var SO_PLAIN = {k4:'標準の断熱（k4）', k2:'しっかり断熱（k2）', h
   d4:'標準の断熱（D30 D4仕様）', d2:'しっかり断熱（D30 D2仕様）', d50:'いちばん暖かい（D50 高断熱）', yal:'断熱なし（アルミ）',
   pg:'断熱あり（PG仕様）', sg:'断熱なし（SG仕様）'};
 var st = {grade:'k4', base:'片開き', ranma:false, kind:'片開き', design:'M83', color:'CC', lock:'manual', coop:false, handle:null, hcolor:null, mw:'', mh:'', dstyle:'all'};
-var BASES = [['片開き','扉1枚'],['親子','細い扉も開く'],['片袖','横は開かないガラス'],['両袖','両横が開かないガラス'],['両開き','同じ幅の扉2枚']];
+var BASES = [['片開き','扉1枚'],['親子','横の扉も開く'],['片袖','横の部分が開かない'],['両袖','両側が開かない'],['両開き','同じ幅の扉2枚']];
 // デザインの雰囲気の目印（カタログの写真を見て付けたもの）と、風を通せるドア
 var DSTYLE = {simple:'シンプル', modern:'モダン', natural:'ナチュラル', western:'洋風'};
 var STYLE_OF = {};
@@ -1882,18 +1916,17 @@ function summary(){
   document.getElementById('r-size').innerHTML = (yk ? '<b>今の玄関の幅の目安（開口）</b>　'+esc(ow)+'mm' : '<b>取り付けられるサイズ（新しい枠）</b>　幅 '+esc(k.w)+'mm・高さ '+esc(k.h)+'mm') + (fit ? '<br><b>お客様の採寸</b>　'+esc(fit.measured)+'｜'+esc(fit.label) : '');
   document.getElementById('bar-spec').textContent = makerName()+'・'+(SO_PLAIN[st.grade] ? SO_PLAIN[st.grade].replace(/（.*$/, '') : gname(st.grade))+'・'+kindLabel();
   document.getElementById('bar-price').textContent = yen(t);
-  // 2026-11-10 提案7：最初の画面のすぐ下の金額。同じ断熱と開き方で、いちばんお手ごろなデザインの金額も添える
-  var qkRank = PRODUCT === 'door' ? popRank(st.design) : 0;
-  var qkPick = URL_PICK && URL_PICK.p === PRODUCT && URL_PICK.d === st.design ? (e.label || st.design)+'型' : '';
-  document.getElementById('qk-h').textContent = (qkPick ? (qkRank ? '人気'+qkRank+'位の'+qkPick+'で' : qkPick+'で')
-    : qkRank === 1 ? '人気1位のデザインで' : 'いま選んでいる内容で') + '、工事費込みの金額は';
-  document.getElementById('qk-spec').textContent = (SO_PLAIN[st.grade] ? title.replace(gname(st.grade), SO_PLAIN[st.grade].replace(/（.*$/, '')) : title)+'・'+kindLabel()+(c ? '・'+colorDisplayName(e, st.kind, c) : '')+'・'+lock.name+(glassLabel ? '（'+glassLabel+'は別途）' : '');
-  document.getElementById('qk-price').textContent = yen(t);
-  var dsAll = designs(), qkMin = Infinity;
-  Object.keys(dsAll).forEach(function(k2){ if (dsAll[k2].kinds[st.kind]) qkMin = Math.min(qkMin, total(minPrice(dsAll[k2], st.kind), 0, false, 0, glassAdd(dsAll[k2], st.kind))); });
-  var qkFrom = document.getElementById('qk-from');
-  qkFrom.hidden = !(isFinite(qkMin) && qkMin < t - 1000);
-  document.getElementById('qk-from-v').textContent = qkFrom.hidden ? '' : man(qkMin)+'台から選べます';
+  const spec = [makerName()+' '+productName(),(e.label || st.design)+'型',SO_PLAIN[st.grade] || gname(st.grade),
+    c && colorDisplayName(e,st.kind,c),lock.name];
+  byId('qk-spec').textContent=spec.filter(Boolean).join(' ・ ');
+  byId('qk-price').textContent=yen(t);
+  const notes=[];
+  if(st.coop) notes.push('施工写真の掲載・アンケート協力で5,000円引き済み');
+  if(glassLabel) notes.push(glassLabel+'は別途費用がかかります');
+  if(fit && fit.ng) notes.push('入力した寸法が対応範囲外です。取り付け可否をご相談ください。');
+  byId('qk-note').textContent=notes.join('。');
+  byId('qk-note').hidden=!notes.length;
+  byId('photo-caption').textContent=useColorPhoto?'商品イメージ':'形状イメージ（色は見本）';
   document.getElementById('so-cur-color').textContent = c ? colorDisplayName(e, st.kind, c) : '';
   document.getElementById('so-cur-handle').textContent = hname;
   var barExtra = document.getElementById('bar-extra');
@@ -1901,7 +1934,8 @@ function summary(){
   barExtra.hidden = !glassLabel;
   document.getElementById('chosen').innerHTML = '選んだ内容<b>'+title+'｜'+kindLabel()+'｜'+(c?esc(c.name):'')+'｜'+lock.name+'｜'+(hk ? '' : 'ハンドル ')+hname+(st.coop?'｜写真掲載・アンケート協力':'')+(fit?'｜採寸 '+esc(fit.measured):'')+'</b>工事費込み <span class="num">'+yen(t)+'</span>（税込）'+(glassLabel ? '　'+glassLabel+'は現地調査後にお伝えします' : '');
   st._quote = {design: title, kind: kindLabel() + (yGlassSep() ? '・袖/ランマのガラスは別途' : ''), sub: k.sub, glass: glass, color: c ? colorDisplayName(e, st.kind, c)+'（'+c.code+'）' : '', colorClass: c ? c.cls : '', lock: lock.name, handle: hname+(ch.code ? '（'+ch.code+'）' : ''), product: hk ? '玄関引戸' : '玄関ドア', maker: makerName(), measured: fit ? fit.measured : '', fit: fit ? fit.label : '', coop: st.coop, listPrice: lp + opt + lock.add + glass, total: t, size: yk ? '今の開口の幅の目安 '+ow : '幅 '+k.w+'・高さ '+k.h, catalogPage: e.page};
-  saveChoices();
+  updatePanel();
+  if(!byId("quick").hidden) saveChoices();
 }
 
 // 2026-11-10 提案8：たたんだ欄を開く・たたむ
@@ -1956,35 +1990,72 @@ function selectedSources(){
   return Array.from(form.querySelectorAll('input[name="source"]:checked')).map(function(i){ return i.value; });
 }
 function srcText(){ return selectedSources().join('、'); }
-// 電話番号・メールアドレスの形（fkenzai-ai-hisho の ai-hisho/contact.js と同じ判定）
+// 電話番号・メールアドレスの形式チェック
 function contactOk(raw, method){
   var s = String(raw == null ? '' : raw);
   try { s = s.normalize('NFKC'); } catch (e) {}
   s = s.replace(/[\u2010-\u2015\u2212\u30FC\uFF70\uFF0D]/g, '-').trim();
   if (!s) return false;
   if (method === 'email') {
-    var e2 = s.replace(/\s+/g, '');
-    return e2.length <= 200 && /^[^@]+@[^@]+\.[^@.]+$/.test(e2) && !/\.\./.test(e2);
+    return s.length <= 200 && /^[^@\s]+@[^@\s]+\.[^@.\s]+$/.test(s) && !/\.\./.test(s);
   }
-  if (!/^\+?[0-9\-\s()]+$/.test(s)) return false;
+  if(!/^\+?[0-9\s()\-]+$/.test(s)) return false;
   var d = s.replace(/[^0-9]/g, '');
   if (s.charAt(0) === '+') { if (d.indexOf('81') !== 0) return false; d = '0' + d.slice(2); }
   return /^0\d{9,10}$/.test(d);
 }
+// 必須はお名前と、有効な電話番号またはメールアドレス。両方入力した場合は両方確認。
+const fields=['f-name','f-tel','f-mail'].map(id=>document.getElementById(id));
+const progress=document.createElement('p');
+progress.id='ui-left';
+progress.setAttribute('aria-live','polite');
+form.insertBefore(progress,document.getElementById('submitBtn'));
+const touched=new Set();
+let attempted=false;
+fields.forEach((el,i)=>{
+  const box=el.closest('.field');
+  const message=document.createElement('span');
+  message.className='ui-miss';
+  message.id=el.id+'-miss';
+  box.append(message);
+  el.setAttribute('aria-describedby',message.id);
+  if(i===0) el.required=true;
+  el.addEventListener('input',()=>checkContact(false));
+  el.addEventListener('blur',()=>{touched.add(el);checkContact(false);});
+});
+function checkContact(submit){
+  const [name,tel,mail]=fields.map(el=>el.value.trim());
+  const issues=[
+    !name && 'お名前を入力してください。',
+    !tel && !mail ? '電話番号かメールアドレスのどちらかを入力してください。' :
+      tel && !contactOk(tel,'tel') && '電話番号をご確認ください。例 090-0000-0000',
+    mail && !contactOk(mail,'email') && 'メールアドレスをご確認ください。例 name@example.com'
+  ];
+  const remaining=Number(!name)+Number(!!(issues[1]||issues[2]));
+  progress.classList.toggle('done',remaining===0);
+  progress.textContent=!remaining?'✓ 必須項目がそろいました。':(tel && issues[1] || issues[2])?'連絡先をご確認ください。':'必須項目はあと'+remaining+'つです。';
+  fields.forEach((el,i)=>{
+    const visible=!!issues[i] && (attempted || (touched.has(el) && !!el.value.trim()));
+    el.closest('.field').classList.toggle('miss',visible);
+    el.closest('.field').classList.toggle('ok',!!el.value.trim() && !issues[i]);
+    el.setAttribute('aria-invalid',String(visible));
+    document.getElementById(el.id+'-miss').textContent=visible?issues[i]:'';
+  });
+  const first=fields[issues.findIndex(Boolean)];
+  if(first && submit){
+    first.focus({preventScroll:true});
+    first.scrollIntoView({block:'center'});
+  }
+  return !first;
+}
+checkContact(false);
 form.addEventListener('submit', function(ev){
   ev.preventDefault();
-  var f = new FormData(form), miss = [];
-  // 必須はお名前と、電話番号かメールアドレスのどちらか（2026-11-02 智和さん。住所・知ったきっかけは任意。受付GASも同じ決まり）
-  if (!String(f.get('name')||'').trim()) miss.push('お名前');
-  var hasTel = !!String(f.get('tel')||'').trim(), hasMail = !!String(f.get('email')||'').trim();
-  if (!hasTel && !hasMail) miss.push('電話番号かメールアドレスのどちらか');
-  var err = document.getElementById('err');
-  if (miss.length){ err.textContent = miss.join('・') + 'を入力してください。'; err.hidden = false; err.scrollIntoView({block:'center'}); return; }
-  // 返信先の形を確かめる（返信できない申し込みを受け付けない。判定は fkenzai-ai-hisho の ai-hisho/contact.js と同じ）
-  // 要件MD: docs/requirements/20261001-genkan-mitsumori-publish-and-tel-check.md
-  if (hasTel && !contactOk(f.get('tel'), 'tel')){ err.textContent = '電話番号は、0から始まる10桁か11桁でご入力ください。'; err.hidden = false; err.scrollIntoView({block:'center'}); return; }
-  if (String(f.get('email')||'').trim() && !contactOk(f.get('email'), 'email')){ err.textContent = 'メールアドレスの形をご確認ください。'; err.hidden = false; err.scrollIntoView({block:'center'}); return; }
-  err.hidden = true;
+  const err=document.getElementById('err');
+  err.hidden=true;
+  attempted=true;
+  if(!checkContact(true))return;
+  const f=new FormData(form);
   var payload = {name:f.get('name'), tel:f.get('tel'), address:f.get('address'), email:f.get('email')||'', source:srcText(), dates:f.get('dates')||'', sample:!!f.get('sample'), window:!!f.get('window'), memo:f.get('memo')||'', quote: st._quote, page: location.href.split('#')[0], ua: navigator.userAgent, vid: vid()};
   var btn = document.getElementById('submitBtn'); btn.disabled = true; btn.textContent = '送信しています…';
   function finish(ok){
@@ -1992,12 +2063,12 @@ form.addEventListener('submit', function(ev){
     if (!ok){ err.textContent = '送信できませんでした。通信の状態を確かめて、もう一度押してください。お急ぎの場合はフリーダイヤル 0120-914-180 へどうぞ。'; err.hidden = false; return; }
     form.hidden = true; document.getElementById('done').hidden = false;
     var applyLead = document.querySelector('#apply .sec-title p'); if (applyLead) applyLead.hidden = true;
-    if (!ENDPOINT || ENDPOINT.indexOf('__') === 0) document.getElementById('done-msg').textContent = 'このページは確認用のため、送信はしていません。本番では、入れていただいた電話かメールで、担当から現地調査の日をご相談します。';
+
     document.getElementById('done').scrollIntoView({block:'center'});
   }
   var photo = document.getElementById('f-photo').files[0];
   function send(photoData){
-    if (!ENDPOINT || ENDPOINT.indexOf('__') === 0){ finish(true); return; }
+    if (!ENDPOINT || ENDPOINT.indexOf('__') === 0){ finish(false); return; }
     if (photoData) payload.photo = photoData;
     // GASは別ドメインなので、プリフライトの起きない text/plain で送る
     fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload)})
@@ -2059,7 +2130,7 @@ function buildPdfSheet(no, now){
     '<div class="notes"><b>この見積りについて</b><ul><li>・'+(isY() ? 'YKK APのカタログ価格（2026年11月の値上げ後）' : 'LIXILの定価（2026年10月の値上げ後）')+'をもとにした目安です。現地調査で寸法と今の玄関の状態を確かめた後、その日のうちに正式なお見積もりをご連絡します。</li>'+
       '<li>・実際の寸法でメーカーの価格の区分が変わるときや、防火戸が必要なとき、ポストや手すりの付け替え、下枠の取り外しがあるときは、金額が変わることがあります。変わる場合は、工事の前に理由と金額をお伝えします。</li>'+
       (yGlassSep() ? '<li>・袖とランマのガラスはメーカーの別売り品で、この金額に入っていません。ガラス代は現地調査のあとでお伝えします。</li>' : '')+
-      '<li>・遠方の方（八代・阿蘇・人吉・天草、福岡県、佐賀・大分・宮崎・鹿児島など）は、別に出張費・諸経費をいただく場合があります。</li>'+
+      '<li>・遠方の方（八代・阿蘇・人吉・天草、福岡県など）は、別に出張費・諸経費をいただく場合があります。</li>'+
       '<li>・写真と色見本はカタログから取ったもので、実物と色味が少し違って見えることがあります。</li></ul></div>'+
     '<div class="cta"><b>現地調査のお申し込み・ご相談</b>　フリーダイヤル 0120-914-180／LINE https://lin.ee/UmuaYxJ<br>このページからもお申し込みいただけます：'+esc(location.href.split('#')[0].split('?')[0])+'</div>';
   var wrap = document.createElement('div'); wrap.className = 'pdfq-wrap'; wrap.appendChild(el);
@@ -2234,6 +2305,184 @@ document.addEventListener('click', function(ev){
   if (ev.target.closest('[data-close]') || ev.target === dlg){ if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); }
 });
 
+// V2: 既存計算の標準仕様で形ごとの価格帯を求め、現在の選択を復元する。
+var byId = id => document.getElementById(id);
+var samples = {}, activeSample, showingLow = false;
+function sampleRanges(){
+  const saved = {...st}, oldProduct = PRODUCT;
+  try {
+    for(const product of ['door','hikido']){
+      setProduct(product);
+      for(const [base,desc] of BASES){
+        st.base = base;
+        const choices = [];
+        for(const [design,item] of Object.entries(designs())){
+          if(!item.kinds[base]) continue;
+          const colors = colorsWithPrice(item,base);
+          const cheapest = colors.sort((a,b)=>listPrice(item,base,a.cls)-listPrice(item,base,b.cls)
+            || Number(b.code===DEF[product].color)-Number(a.code===DEF[product].color))[0];
+          if(!cheapest) continue;
+          choices.push({design,color:cheapest.code,amount:total(listPrice(item,base,cheapest.cls),0,false,0,glassAdd(item,base))});
+        }
+        if(!choices.length) continue;
+        choices.sort((a,b)=>a.amount-b.amount);
+        const low=choices[0], high=choices[choices.length-1];
+        let pick=choices.find(x=>x.design===(product==='door'?'M83':base==='4枚建'?'P11':'P20')) || low;
+        if(base==='4枚建'){
+          const item=designs()[pick.design];
+          const color=colorsWithPrice(item,base).find(c=>c.code===DEF[product].color);
+          if(color) pick={design:pick.design,color:color.code,amount:total(listPrice(item,base,color.cls),0,false,0,glassAdd(item,base))};
+        }
+        samples[base]={product,base,low,high,pick};
+        const card=document.querySelector('[data-shape="'+base+'"]');
+        card.querySelector('strong').innerHTML=man(low.amount).replace('万円','')+'<em>万〜</em>'+man(high.amount).replace('万円','<em>万円</em>');
+      }
+    }
+  } finally { setProduct(oldProduct);Object.assign(st,saved); }
+}
+function moveTo(el){
+  el.focus({preventScroll:true});
+  el.scrollIntoView({block:'start',behavior:'instant'});
+}
+function tune(open){
+  byId('sim').hidden=!open;
+  document.body.classList.toggle('tuning',open);
+  byId('vtune').setAttribute('aria-expanded',open);
+  byId('vtune').textContent=open?'詳細設定を閉じる －':'メーカー・色・鍵などを変更する ＋';
+  if(open) window.dispatchEvent(new Event('resize'));
+}
+function showEstimate(){
+  byId('quick').hidden=false;
+  byId('apply').hidden=false;
+
+}
+function updatePanel(){
+  byId('vproduct').src=byId('st-color').src;
+  byId('vproduct').alt=byId('st-color').alt;
+  const q=st._quote;
+  byId('line-example').hidden=byId('quick').hidden;
+  const message=['玄関交換の見積もりをお願いします。','画面の概算は'+yen(q.total)+'（税込）です。',q.maker+' '+q.design+'・'+q.kind,
+    [q.color,q.lock,q.handle].filter(Boolean).join('・'),byId('qk-note').textContent].filter(Boolean).join('\n');
+  if(byId('line-text').value!==message){
+    byId('line-text').value=message;
+    byId('line-text').dispatchEvent(new Event('quotechange'));
+    byId('copy-result').textContent='';
+  }
+  const range=byId('qk-range');
+  range.hidden=!activeSample;
+  if(activeSample){
+    const {low,high}=activeSample;
+    range.textContent='デザイン別の目安　'+man(low.amount)+'〜'+man(high.amount);
+  }
+  byId('qk-h').textContent=(isHK()?'引戸（'+kindLabel()+'）':kindLabel()+'ドア')+'の費用の目安';
+  const s=activeSample;
+  const btn=byId('compare');
+  btn.hidden=!s || s.pick.amount===s.low.amount;
+  if(!btn.hidden){
+    const next=showingLow?s.pick:s.low;
+    btn.textContent=(showingLow?'元の例に戻す':'費用を抑えた例を見る')+'　'+next.design+'型 '+yen(next.amount);
+    if(!showingLow){
+      const diff=document.createElement('small');
+      diff.textContent='今の例との差額　−'+(s.pick.amount-s.low.amount).toLocaleString('ja-JP')+'円';
+      btn.append(diff);
+    }
+  }
+  document.querySelectorAll('[data-shape]').forEach(b=>b.setAttribute('aria-pressed',!byId('quick').hidden && b.dataset.shape===st.base));
+}
+function choose(sample,low){
+  if(!sample) return;
+  URL_PICK=null;
+  showingLow=low;
+  activeSample=sample;
+  const option=low?sample.low:sample.pick;
+  setProduct(sample.product);
+  Object.assign(st,{base:sample.base,design:option.design,color:option.color,coop:false,mw:'',mh:''});
+  byId('coop').checked=false;
+  byId('m-w').value=byId('m-h').value='';
+  byId('switch-note').hidden=true;
+  byId('save-note').textContent='商品と色の選択はこの端末に保存します。';
+  byId('vstatus').textContent='';
+  if(!byId('done').hidden) reopenForm();
+  showEstimate();
+  tune(false);
+  render();
+  moveTo(byId('quick'));
+}
+function reopenForm(){
+    byId('done').hidden=true;
+    byId('applyForm').hidden=false;
+    document.querySelector('#apply .sec-title p').hidden=false;
+    document.querySelector('#apply .so-assure').hidden=false;
+}
+
+
+
+
+
+
+function setupV2(){
+  sampleRanges();
+
+  function fitMessage(){
+    if(!byId('line-example').open) return;
+    const text=byId('line-text');
+    text.style.height='auto';
+    text.style.height=(text.scrollHeight+3)+'px';
+  }
+  byId('line-example').addEventListener('toggle',fitMessage);
+  byId('line-text').addEventListener('quotechange',fitMessage);
+  window.addEventListener('resize',fitMessage);
+  byId('line-copy').onclick=async()=>{
+    const text=byId('line-text');
+    try{
+      await navigator.clipboard.writeText(text.value);
+      byId('copy-result').textContent='コピーしました。LINEに貼り付けてください。';
+    }catch(e){
+      text.focus();text.select();
+      byId('copy-result').textContent='選択した文をコピーしてください。';
+    }
+  };
+  byId('vproduct').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.currentTarget.click();}};
+  document.querySelectorAll('[data-shape]').forEach(b=>b.disabled=false);
+  byId('vload').hidden=true;
+  const stored=!!productChoices[PRODUCT];
+  if(URL_PICK || stored || ['#quick','#sim','#apply'].includes(location.hash)){
+    showEstimate();
+    const sample=samples[st.base];
+    if(sample && sample.product===PRODUCT && st.grade===DEF[PRODUCT].grade && !st.ranma && st.lock==='manual' && !st.handle){
+      const matches=o=>st.design===o.design && st.color===o.color;
+      if(matches(sample.pick) || matches(sample.low)){
+        activeSample=sample;
+        showingLow=matches(sample.low);
+      }
+    }
+    if(stored && !URL_PICK) byId('vstatus').textContent='前回の商品を表示しています。採寸値と協力割引は保存されません。';
+    if(location.hash==='#sim') tune(true);
+  }
+  document.querySelectorAll('[data-shape]').forEach(b=>b.onclick=()=>{
+    choose(samples[b.dataset.shape],false);
+  });
+  byId('compare').onclick=()=>choose(activeSample,!showingLow);
+  byId('vtune').onclick=()=>{
+    tune(byId('sim').hidden);
+    moveTo(byId('sim').hidden?byId('quick'):byId('sim'));
+  };
+  byId('sim').addEventListener('change',()=>{
+    activeSample=null;
+    byId('vstatus').textContent='';
+    if(!byId('done').hidden) reopenForm();
+  });
+  byId('vpdf').onclick=()=>byId('pdfBtn').click();
+  new MutationObserver(()=>{byId('vstatus').textContent=byId('pdfNote').textContent;byId('vpdf').disabled=byId('pdfBtn').disabled;}).observe(byId('pdfNote'),{childList:true,subtree:true});
+}
+function loadFailed(){
+  byId('vload').hidden=false;
+  byId('vload').innerHTML='現在、概算を表示できません。 <button type="button">もう一度読み込む</button>';
+  byId('vload').querySelector('button').onclick=()=>location.reload();
+  document.querySelectorAll('[data-shape]').forEach(b=>b.disabled=true);
+  ['sim','apply','quick'].forEach(id=>byId(id).hidden=true);
+}
+
 function start(data){
   D = data;
   var h = D.grades.k4 && D.grades.k4.M83;
@@ -2246,8 +2495,11 @@ function start(data){
   }).join('');
   restoreChoices();
   applyUrlChoice();
+  setupV2();
   render();
   if (URL_PICK) showUrlPick();
+  const target=location.hash;
+  if (['#quick','#sim','#apply','#photo','#shapes'].includes(target)) requestAnimationFrame(()=>{if(location.hash===target)moveTo(byId(target.slice(1)));});
 }
 // 札から来たときは、先頭の写真も選んだ型にし、#quick なら金額の欄まで送る。
 // 先頭の写真が読み込まれると欄の位置がずれるので、お客様がまだ動かしていなければもう一度送る
@@ -2269,7 +2521,7 @@ function showUrlPick(){
 document.getElementById('reset-choice').addEventListener('click', function(){
   try { localStorage.removeItem(CHOICE_KEY); } catch(e) {}
   // 札から来たとき（URLに型が付いている）は、URLの型を外して開き直す。付けたままだと札の型にまた戻るため
-  if (URL_PICK) location.replace(location.pathname); else location.reload();
+  if(location.search) location.replace(location.href.split('?')[0]+'#home'); else { location.hash='home'; location.reload(); }
 });
 // 台帳「【売値】工賃 掛率」の数字を受け口から読み、合っていればページに書いた値と差し替えて描き直す（2026-11-04 智和さん）。
 // 読めない・遅い・ありえない値のときは、上に書いた値のまま計算する。受け口が台帳を10分覚えるので、台帳を直すと最大10分ほどで効く
@@ -2308,8 +2560,7 @@ function applyRates(){
     price.parentNode.insertBefore(n, price.nextSibling);
   }
 }
-if (window.__DATA) start(window.__DATA);
-else fetch('data.json').then(function(r){ return r.json(); }).then(start);
+fetch('data.json',window.AbortSignal && AbortSignal.timeout ? {signal:AbortSignal.timeout(12000)} : {}).then(r=>r.json()).then(start).catch(err=>{console.error(err);loadFailed()});
 loadRates();
 })();
 </script>
@@ -2389,8 +2640,8 @@ cards.forEach(function(c, i){
   if (c.no){ var v = document.createElement('span'); v.className = 'ui-val'; var head = c.q.querySelector('.q-head'); var h3 = head.querySelector('h3'); h3.parentNode.insertBefore(v, h3.nextSibling); c.val = v; }
 });
 function go(c){
-  var y = c.q.getBoundingClientRect().top + scrollY - (document.querySelector('header.site').offsetHeight + trail.offsetHeight + 12);
-  if (c.label === 'メーカー'){ var mk = document.getElementById('o-maker'); if (mk) y = mk.getBoundingClientRect().top + scrollY - (document.querySelector('header.site').offsetHeight + trail.offsetHeight + 60); }
+  var y = c.q.getBoundingClientRect().top + scrollY - (document.querySelector('header.vhead').offsetHeight + trail.offsetHeight + 12);
+  if (c.label === 'メーカー'){ var mk = document.getElementById('o-maker'); if (mk) y = mk.getBoundingClientRect().top + scrollY - (document.querySelector('header.vhead').offsetHeight + trail.offsetHeight + 60); }
   scrollTo({top: y, behavior: reduce ? 'auto' : 'smooth'});
 }
 
@@ -2425,7 +2676,8 @@ function refresh(){
   }
 }
 var t = 0; function soon(){ clearTimeout(t); t = setTimeout(refresh, 60); }
-new MutationObserver(soon).observe(sim, {childList:true, subtree:true});
+new MutationObserver(ms=>{if(ms.some(m=>m.target.closest('.q') && !m.target.closest('.ui-val')))soon()}).observe(sim, {childList:true, subtree:true});
+new MutationObserver(soon).observe(sim, {attributes:true,attributeFilter:['hidden']});
 sim.addEventListener('change', soon);
 sim.addEventListener('input', soon);
 refresh();
@@ -2442,43 +2694,6 @@ function onScroll(){
 }
 addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
 onScroll();
-
-// 申し込みフォーム：入力できた印と、必須の残り
-(function(){
-  var form = document.getElementById('applyForm'); if (!form) return;
-  var req = [
-    {el: document.getElementById('f-name'), ok: function(v){ return v.trim().length > 0; }},
-    {el: document.getElementById('f-tel'), ok: function(v){ var d = v.replace(/[^0-9０-９]/g,''); return d.length >= 10 && d.length <= 11; }, err: '0から始まる10桁か11桁で入れてください'}
-  ].filter(function(r){ return r.el; });
-  req.forEach(function(r){
-    var f = r.el.closest('.field'), lab = f && f.querySelector('label');
-    if (lab){ var s = document.createElement('span'); s.className = 'ui-ok'; s.textContent = '入力できました'; lab.appendChild(s); }
-    if (r.err && f){ var e = document.createElement('span'); e.className = 'ui-err'; e.textContent = r.err; f.appendChild(e); }
-    r.el.addEventListener('input', function(){ mark(r, false); count(); });
-    r.el.addEventListener('blur', function(){ mark(r, true); count(); });
-  });
-  function mark(r, strict){ var f = r.el.closest('.field'); var v = r.el.value, ok = r.ok(v); f.classList.toggle('ok', ok); f.classList.toggle('ng', strict && !ok && v.trim().length > 0); if (ok) f.classList.remove('ng'); }
-  var mailEl = document.getElementById('f-mail');
-  function mailOk(){ return !!mailEl && /^[^@\s]+@[^@\s]+\.[^@.\s]+$/.test(mailEl.value.trim()); }
-  if (mailEl){
-    var mf = mailEl.closest('.field'), ml = mf && mf.querySelector('label');
-    if (ml){ var ms = document.createElement('span'); ms.className = 'ui-ok'; ms.textContent = '入力できました'; ml.appendChild(ms); }
-    mailEl.addEventListener('input', function(){ mf.classList.toggle('ok', mailOk()); count(); });
-  }
-  var left = document.createElement('p'); left.id = 'ui-left'; left.setAttribute('aria-live', 'polite');
-  var sub = form.querySelector('button[type=submit], .btn-main'); if (sub) sub.parentNode.insertBefore(left, sub);
-  function count(){
-    // お名前と、電話番号かメールアドレスのどちらか
-    var nameR = req[0], telR = req[1];
-    // 電話が入っていて形が違うときは、メールがあってもそろった扱いにしない（送るときに電話の形で止まるため）
-    var telV = telR ? telR.el.value.trim() : '', telGood = !!telR && telR.ok(telV);
-    var n = (nameR && nameR.ok(nameR.el.value) ? 0 : 1) + (telGood || (!telV && mailOk()) ? 0 : 1);
-    left.classList.toggle('done', n === 0);
-    left.innerHTML = n ? '必須の項目、あと <b>' + n + '</b>' : '<b>✓</b> 必須の項目はそろいました';
-  }
-  form.addEventListener('change', count);
-  count();
-})();
 
 // ===== 問い合わせまでの手間を減らす =====
 (function(){
@@ -2546,38 +2761,6 @@ onScroll();
   io.observe(sim);
 })();
 
-// 高3：必須の入れ忘れを、その欄の場所で知らせ、最初の欄へ戻す
-(function(){
-  var form = document.getElementById('applyForm'); if (!form) return;
-  var defs = [
-    {id:'f-name', msg:'お名前を入れてください'},
-    {id:'f-tel', msg:'電話番号かメールアドレスの、どちらか1つを入れてください'}
-  ];
-  defs.forEach(function(d){
-    var el = document.getElementById(d.id); if (!el) return;
-    el.setAttribute('aria-required', 'true');
-    var f = el.closest('.field'), m = document.createElement('span');
-    m.className = 'ui-miss'; m.id = d.id + '-miss'; m.textContent = d.msg; f.appendChild(m);
-    el.setAttribute('aria-describedby', ((el.getAttribute('aria-describedby') || '') + ' ' + m.id).trim());
-    d.el = el; d.f = f;
-    el.addEventListener('input', function(){ if (ok(d)){ f.classList.remove('miss'); el.removeAttribute('aria-invalid'); } });
-  });
-  // 知ったきっかけは任意になった（2026-11-02）。電話の欄は、メールアドレスが入っていればそろったとみなす
-  var mailIn = document.getElementById('f-mail');
-  if (mailIn) mailIn.addEventListener('input', function(){ defs.forEach(function(d){ if (d.id === 'f-tel' && d.el && ok(d)){ d.f.classList.remove('miss'); d.el.removeAttribute('aria-invalid'); } }); });
-  function ok(d){
-    var v = d.el.value.trim();
-    if (d.id === 'f-tel'){ var dg = v.replace(/[^0-9０-９]/g, ''); return (dg.length >= 10 && dg.length <= 11) || (!!mailIn && mailIn.value.trim().length > 0); }
-    return v.length > 0;
-  }
-  // 元の送信処理より先に動いて印を付ける。送るかどうかの判断は元の処理のまま
-  form.addEventListener('submit', function(){
-    var first = null;
-    defs.forEach(function(d){ if (!d.el) return; var bad = !ok(d); d.f.classList.toggle('miss', bad); if (bad){ d.el.setAttribute('aria-invalid', 'true'); first = first || d.el; } else d.el.removeAttribute('aria-invalid'); });
-    if (first) setTimeout(function(){ first.focus({preventScroll:true}); first.scrollIntoView({block:'center', behavior: reduce ? 'auto' : 'smooth'}); }, 0);
-  }, true);
-})();
-
 // 低10：定価の注意書きを、金額のすぐ下へ
 (function(){
   var n = document.querySelector('.notice .wrap') || document.querySelector('.notice'), price = document.getElementById('r-price');
@@ -2639,6 +2822,7 @@ onScroll();
 })();
 })();
 </script>
+
 <script src="https://fkenzai-ai-hisho.pages.dev/widget/fkenzai-ai.js" defer></script>
 </body>
 </html>
