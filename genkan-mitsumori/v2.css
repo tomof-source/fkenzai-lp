@@ -215,3 +215,21 @@ html:not(.ui-sim) .pricebar{display:none}
 @media(min-width:941px){.vscene{width:min(54%,max(490px,43vw),600px);right:0}.vscene img{object-position:55% 43%}}
 @media(min-width:621px) and (max-width:710px){.vscene{width:48%}.vscene img{object-position:56%;mask-image:linear-gradient(90deg,transparent,#000 32%)}.vcopy p{max-width:290px}}
 @media(min-width:530px) and (max-width:620px){.vscene{max-width:280px}}
+
+/* 引戸のオプション */
+#slide-jump{display:block;clear:both;width:100%;background:#e1f2fc;color:#005484;border:1px solid #82bddd;border-radius:10px;font-size:15px;font-weight:bold;padding:12px;margin-top:10px}
+#q-slide{scroll-margin-top:146px}
+#q-slide h4{margin:24px 0 4px;font-size:18px}
+#q-slide .q-note{margin:8px 0 12px}
+.part-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:9px}
+.part-list label{cursor:pointer;border:1px solid #c7d9e4;border-radius:12px;padding:11px;display:flex;gap:10px;align-items:center;background:white;font-size:14px;line-height:1.5}
+.part-list label:has(:checked){outline:2px solid var(--blue);outline-offset:-2px;background:#eff9ff}
+.part-list label:focus-within{box-shadow:0 0 0 3px #85cdf5}
+.part-list input[type=radio]{appearance:auto;width:18px;height:18px;accent-color:var(--blue);flex:none;margin:0;opacity:1;position:static}
+.slide-pics{display:flex;flex:none}
+.slide-pics img{width:33px;height:64px;object-fit:cover}
+.part-list small{display:block;color:var(--blue-d);font-size:14px;font-weight:700}
+#part-notice:not(:empty){padding:10px;background:#fff3d9;color:#674106;font-size:14px}
+.slide-pics{overflow:hidden;height:52px;align-items:center;border-radius:5px}
+.slide-pics img[src*="yhk"]{object-fit:contain;height:50px;background:white}
+#quick #qk-note.parts-note{background:#f1f8fc;color:#15405e}

@@ -950,7 +950,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 <div class="vlocal"><svg viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 0 1 16 0q0 5-8 13Z"/><circle cx="12" cy="9" r="3"/></svg>熊本・福岡の玄関リフォーム</div>
 <h1>うちの玄関、<br>交換すると<span>いくら？</span></h1>
 <p>工事費・古い玄関の処分費まで含めた税込の目安です。</p>
-<div class="vchecks"><b>採寸不要</b><b>連絡先の入力不要</b><b>最短1日で工事</b></div>
+<div class="vchecks"><b>採寸不要</b><b>連絡先なしで試算</b><b>最短1日で工事</b></div>
 </div><figure class="vscene"><img src="img/entrance.webp" alt="木目の玄関ドアと横のガラス窓のイメージ" fetchpriority="high"><figcaption>イメージ</figcaption></figure>
 </div></div>
 <div id="shapes" class="wrap">
@@ -958,7 +958,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 <div class="vgrid">
 <button type="button" disabled data-shape="片開き"><img src="img/rechent/k-M83/katabiraki.jpg" alt="片開きドアの形状イメージ"><span><b>片開きドア</b><small>扉1枚・横の窓なし</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
 <button type="button" disabled data-shape="親子"><img src="img/rechent/k-S14/oyako.jpg" alt="親子ドアの形状イメージ"><span><b>親子ドア</b><small>横の扉も開く</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
-<button type="button" disabled data-shape="2枚建"><img src="img/hikido/pg-P20/2.jpg" alt="引戸（2枚建）の形状イメージ"><span><b>引戸（2枚建）</b><small>横にスライドして開く</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
+<button type="button" disabled data-shape="2枚建"><img src="img/hikido/pg-P15/c-CB.jpg" alt="木目調の引戸（2枚建）P15型 クリエモカ"><span><b>引戸（2枚建）</b><small>横にスライドして開く</small><strong>—</strong></span><i aria-hidden="true">→</i></button>
 
 </div>
 <div id="vmore" class="vgrid">
@@ -997,12 +997,13 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 <p id="qk-range" hidden></p><p id="qk-spec"></p>
 <strong id="qk-price" aria-live="polite"></strong> <b>工事費込み・税込</b>
 <p id="qk-note" hidden></p>
+<button id="slide-jump" type="button" hidden>ハンドル・網戸を選ぶ ↓</button>
 <button id="compare"></button>
 <p>本体・部材・工事・古い玄関の処分を含みます。寸法や追加工事で金額が変わる場合があります。出張費がかかる場合は訪問前にお知らせします。</p>
 </div>
 <div class="vact">
 <h3>正確な金額を知りたい方へ</h3>
-<p>ご自宅で玄関を測ります（約30分）。<br>お名前と連絡先を入力後、訪問日をご相談します。メールのみならお電話はしません。</p>
+<p>ご自宅で玄関を測ります（約30分）。<br>ご入力の電話番号に、訪問日のご相談でお電話します。</p>
 <a class="vprimary" href="#apply">無料の訪問見積もりを申し込む</a>
 <a href="#photo">訪問の前に、写真で相談する</a>
 </div>
@@ -1062,6 +1063,50 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
         <div class="locks" id="o-lock"></div>
         <p class="q-note" id="lock-note">FamiLock（ファミロック）は、カードやタグ、リモコン、スマホで開け閉めできる電気錠です。カードキーとタグキーはどちらか3つで、現地調査のときに選べます（金額は同じです）。電池式なので、電気の配線工事はいりません。</p>
       </div>
+      <div class="q" id="q-slide" hidden tabindex="-1">
+        <div class="q-head"><span class="step">STEP 6</span><h3>ハンドル・網戸</h3></div>
+        <template id="parts">
+          <img data-part="0" src="img/hikido/parts/0.jpg" alt="">
+          <img data-part="1" src="img/hikido/parts/1.jpg" alt="">
+          <img data-part="2" src="img/hikido/parts/2.jpg" alt="">
+          <img data-part="5" src="img/hikido/parts/5.jpg" alt="">
+          <img data-part="6" src="img/hikido/parts/6.jpg" alt="">
+          <img data-part="9" src="img/hikido/parts/9.jpg" alt="">
+          <img data-part="10" src="img/hikido/parts/10.jpg" alt="">
+          <img data-part="13" src="img/hikido/parts/13.jpg" alt="">
+          <img data-part="14" src="img/hikido/parts/14.jpg" alt="">
+          <img data-part="15" src="img/hikido/parts/15.jpg" alt="">
+          <img data-part="16" src="img/hikido/parts/16.jpg" alt="">
+          <img data-part="17" src="img/hikido/parts/17.jpg" alt="">
+          <img data-part="18" src="img/hikido/parts/18.jpg" alt="">
+          <img data-part="19" src="img/hikido/parts/19.jpg" alt="">
+          <img data-part="20" src="img/hikido/parts/20.jpg" alt="">
+          <img data-part="21" src="img/hikido/parts/21.jpg" alt="">
+          <img data-part="22" src="img/hikido/parts/22.jpg" alt="">
+          <img data-part="23" src="img/hikido/parts/23.jpg" alt="">
+          <img data-part="24" src="img/hikido/parts/24.jpg" alt="">
+          <img data-part="25" src="img/hikido/parts/25.jpg" alt="">
+          <img data-part="26" src="img/hikido/parts/26.jpg" alt="">
+          <img data-part="27" src="img/hikido/parts/27.jpg" alt="">
+          <img data-part="28" src="img/hikido/parts/28.jpg" alt="">
+          <img data-part="29" src="img/hikido/parts/29.jpg" alt="">
+          <img data-part="30" src="img/hikido/parts/30.jpg" alt="">
+          <img data-part="31" src="img/hikido/parts/31.jpg" alt="">
+          <img data-part="32" src="img/hikido/parts/32.jpg" alt="">
+          <img data-part="33" src="img/hikido/parts/33.jpg" alt="">
+          <img data-part="34" src="img/yhk/parts/001.png" alt="">
+          <img data-part="35" src="img/yhk/parts/007.png" alt="">
+          <img data-part="36" src="img/yhk/parts/a-004.jpg" alt="">
+          <img data-part="37" src="img/yhk/parts/a-010.jpg" alt="">
+        </template>
+        <p id="slide-hint" class="q-note"></p>
+        <div class="part-list" id="slide-handles" role="group" aria-label="引戸のハンドル"></div>
+        <h4>網戸を付けますか？</h4>
+        <p id="screen-hint" class="q-note"></p>
+        <div class="part-list" id="slide-screens" role="group" aria-label="網戸"></div>
+        <p class="q-note">表示は標準仕様からの税込差額の目安です。選んだ金額は見積もりに反映されます。</p>
+        <p id="part-notice" role="status"></p>
+      </div>
       <div class="q so-closed" id="q-handle" data-so="handle">
         <div class="q-head"><span class="step">STEP 6</span><h3>ハンドル</h3><small>付け替えできます</small></div>
         <div class="so-fold"><p>いまは「<b id="so-cur-handle"></b>」で金額を出しています。ハンドルは、現地調査のときに実物を見て決められます。</p><button type="button" data-fold="handle" aria-expanded="false">ハンドルを選ぶ</button></div>
@@ -1118,7 +1163,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
         <div><div class="r-price-label">工事費込みの概算（税込）</div><div class="r-price" id="r-price">―</div><p class="price-extra" id="r-price-extra" hidden></p><p class="price-note" id="r-price-note">正確な金額は、無料の現地調査のあと、その日のうちにお伝えします。</p></div>
         <table class="bd" id="r-bd"></table>
         <p class="size" id="r-size"></p>
-        <ul class="so-assure"><li>今日は金額を見るだけで大丈夫です</li><li>メールだけで申し込まれた方に、お電話はしません</li></ul>
+        <ul class="so-assure"><li>今日は金額を見るだけで大丈夫です</li><li>訪問日はお電話でご相談します</li></ul>
         <!-- 2026-11-29 金額を見た9人のうち申し込み欄へ進んだのが1人だったため、金額の下に「目安」と次に起きることを1行足し、ボタンを押した後が分かる文字にした（週次Web提案書 2026-11-29） -->
         <a class="btn btn-main btn-block" href="#apply">この目安で、現地調査を相談する</a>
         <div class="r-next">
@@ -1139,13 +1184,13 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
 
 <!-- 2026-11-01 申し込み欄を金額欄のすぐ後ろへ移した（要件：01_案件/2026-10-31_玄関見積LPの計測と動線/01_要件/要件_申し込み欄を金額の後ろへ・割引を1か所に_20261101.md） -->
 <section id="apply" hidden><div class="wrap">
-  <div class="sec-title"><span class="en">APPLY</span><h2>無料の訪問見積もり</h2><p>入力は、お名前と、電話番号かメールアドレスのどちらか1つだけです。</p>
-    <ul class="so-assure"><li>ご契約までの現地調査は、30分ほど、1回だけです。現地調査とお見積りは無料です</li><li>入れていただいた方法で、調査の日をご相談します。メールだけで申し込まれた方に、お電話はしません</li><li>工事のご契約は、最終のお見積りを見てからご検討いただけます</li></ul></div>
+  <div class="sec-title"><span class="en">APPLY</span><h2>無料の訪問見積もり</h2><p>お名前と電話番号をご入力ください。</p>
+    <ul class="so-assure"><li>ご契約までの現地調査は、30分ほど、1回だけです。現地調査とお見積りは無料です</li><li>訪問日はお電話でご相談します</li><li>工事のご契約は、最終のお見積りを見てからご検討いただけます</li></ul></div>
   <form class="form" id="applyForm" novalidate>
     <div class="chosen" id="chosen"></div><a class="back-quote" href="#quick">↑ 見積もりの内容を確認・変更する</a>
-    <div class="field"><label for="f-name">お名前<span class="req">必須</span></label><input type="text" id="f-name" name="name" autocomplete="name" placeholder="例 福嶋 太郎"></div>
-    <div class="field"><label for="f-tel">電話番号<span class="req">どちらか1つ</span></label><input type="tel" id="f-tel" name="tel" autocomplete="tel" placeholder="例 090-0000-0000"></div>
-    <div class="field"><label for="f-mail">メールアドレス<span class="req">どちらか1つ</span></label><input type="email" id="f-mail" name="email" autocomplete="email" placeholder="例 name@example.com"><span class="help">電話番号かメールアドレスの、どちらか1つで申し込めます。メールのみの場合、お電話はしません。</span></div>
+    <div class="field"><label for="f-name">お名前<span class="req">必須</span></label><input type="text" id="f-name" required name="name" autocomplete="name" placeholder="例 福嶋 太郎"></div>
+    <div class="field"><label for="f-tel">電話番号<span class="req">必須</span></label><input type="tel" id="f-tel" required name="tel" autocomplete="tel" placeholder="例 090-0000-0000"></div>
+    <div class="field"><label for="f-mail">メールアドレス<span class="any">任意</span></label><input type="email" id="f-mail" name="email" autocomplete="email" placeholder="例 name@example.com"></div>
     <div class="field"><label for="f-city">ご住所<span class="any">任意</span></label><input type="text" id="f-city" name="address" autocomplete="street-address" placeholder="例 熊本県菊池市泗水町"><span class="help">市町村までで大丈夫です。</span></div>
     <div class="field">
       <span class="lbl" id="src-lbl">このページを知ったきっかけ<span class="any">任意</span></span>
@@ -1178,7 +1223,7 @@ html.so-nobar .pricebar{transform:translateY(110%);pointer-events:none}
   </form>
   <div class="done" id="done" hidden>
     <h3>お申し込みを受け付けました</h3>
-    <p id="done-msg">入れていただいた電話かメールで、担当から現地調査の日をご相談します。2営業日たっても連絡がない場合は、お手数ですがフリーダイヤル 0120-914-180 へご連絡ください。</p>
+    <p id="done-msg">担当者からお電話で現地調査の日程をご相談します。2営業日たっても連絡がない場合は、お手数ですがフリーダイヤル 0120-914-180 へご連絡ください。</p>
   </div>
 </div></section>
 
@@ -1394,7 +1439,7 @@ var POP_RANK = {
 };
 function popRank(k){ return (POP_RANK[PRODUCT] || {})[k] || 0; }
 var STYLE_CSS = {yN:'natural', yF:'simple', yC:'modern', yE:'western', gendai:'modern', yofu:'western', dento:'natural', sode:'simple'};
-var DEF = {door:{grade:'k4', base:'片開き', design:'M83', color:'CC'}, hikido:{grade:'pg', base:'2枚建', design:'P11', color:'BX'},
+var DEF = {door:{grade:'k4', base:'片開き', design:'M83', color:'CC'}, hikido:{grade:'pg', base:'2枚建', design:'P15', color:'CB'},
   ydoor:{grade:'d4', base:'片開き', design:'N07N', color:'PR'}, yhk:{grade:'yf', base:'2枚建', design:'C01', color:'PR'}};
 var MAKER = 'lixil';
 function isHK(){ return PRODUCT === 'hikido' || PRODUCT === 'yhk'; }
@@ -1417,20 +1462,20 @@ function setProduct(p){
   BASES = {door:BASES_DOOR, hikido:BASES_HK, ydoor:BASES_YD, yhk:BASES_YHK}[p];
   var d = DEF[p];
   st.grade = d.grade; st.base = d.base; st.ranma = false; st.design = d.design; st.color = d.color;
-  st.lock = p === 'ydoor' ? 'y_manual' : 'manual'; st.handle = null; st.hcolor = null; st.dstyle = 'all';
+  st.lock = p === 'ydoor' ? 'y_manual' : 'manual'; st.screen='none'; st.handle = null; st.hcolor = null; st.dstyle = 'all';
 }
 // 商品選択だけを端末に保存する。名前・連絡先・写真・採寸は保存しない。
 var CHOICE_KEY = 'fk_genkan_choices_v1', productChoices = {};
 function choiceSnapshot(){
   return {grade:st.grade, base:st.base, ranma:st.ranma, design:st.design, color:st.color,
-    lock:st.lock, handle:st.handle, hcolor:st.hcolor, dstyle:st.dstyle};
+    screen:st.screen, lock:st.lock, handle:st.handle, hcolor:st.hcolor, dstyle:st.dstyle};
 }
 function applyChoice(choice){
   if (!choice || typeof choice !== 'object') return;
   if (GRADES.some(function(g){ return g.id === choice.grade; })) st.grade = choice.grade;
   if (BASES.some(function(b){ return b[0] === choice.base; })) st.base = choice.base;
   st.ranma = choice.ranma === true;
-  ['design','color','lock','handle','hcolor','dstyle'].forEach(function(k){
+  ['screen','design','color','lock','handle','hcolor','dstyle'].forEach(function(k){
     if (typeof choice[k] === 'string' && choice[k].length < 80) st[k] = choice[k];
   });
 }
@@ -1639,9 +1684,63 @@ function lockPic(o){
 }
 function handleOpts(){ return HANDLES.map(function(h){ return {id:h.id, name:h.name, desc:h.desc, add:h.add, colors:h.colors, off: st.grade==='al' && (h.id==='S' || h.id==='D')}; }); }
 // 選んだハンドル。まだ選んでいなければ、そのデザインの標準のハンドル
+// LIXIL リシェント玄関引戸2 DL2200 2026年10月 p.82。
+// YKK AP ドアリモ玄関・勝手口 価格表 2026年11月 H14, H18, H20, H26, H28。
+// すべて税抜定価の差額。鍵のラッチ分は既存の電気錠価格に含まれる。
+function slidingOptions(){
+  const four=st.base==='4枚建', sleeve=st.base==='袖付', y=PRODUCT==='yhk';
+  const wood=cur().colors.some(c=>c.code===st.color && c.cls==='木目調');
+  const electric=st.lock!=='manual', sg=st.grade==='sg', f=st.design.startsWith('F');
+  const handles=[], screens=[{id:'none',name:'網戸なし',add:0}];
+  function add(id,name,price,pics,inside=false){
+    handles.push({id,name,add:price,pics,inside});
+  }
+  if(y){
+    const costs=sleeve?[0,60000,75000]:four?[74000,106000,130000]:[43000,75000,97000];
+    const standard=cur().style==='dento'?0:1;
+    ['舟底引手','外側バーハンドル','内外バーハンドル'].forEach((name,i)=>{
+      if(!sleeve || i) add('y'+i,name+'（ラッチ無）',costs[i]-costs[standard],[[34,35],[36,35],[36,37]][i],i===2);
+    });
+  }else if(!sg){
+    if(!f) add('pull','引手 A型',0,[0,1]);
+    const prices=f?[0,21000,null,null,35000,87000]:four?[30100,51100,56100,102100,67100,122100]:[28900,49900,52900,96900,63900,115900];
+    ['アーチ','ツートーン（Jブラック）',f?'ツートーン（メッキ調）':'ツートーン（メッキ調・木目調）'].forEach((name,i)=>{
+      if(prices[i*2]==null) return;
+      const pic=[2,6,10][i];
+      add('pg'+i+'out',name+'・外側',prices[i*2],[pic,1]);
+      add('pg'+i+'both',name+'・内外',prices[i*2+1],[pic,pic+3],true);
+    });
+  }else{
+    const prices=electric?[0,3000,null,49000,null,61000]:four?[0,7000,null,null,68000,68000]:[0,3500,49700,49700,60700,60700,96700,96700,115700,115700];
+    const names=['引手','高意匠引手 C型','弓 F型・外側','弓 P型・内外','弓 H型・外側','弓 S型・内外','ツートーン K型・外側','ツートーン V型・内外','ツートーン L型・外側','ツートーン W型・内外'];
+    prices.forEach((cost,i)=>{
+      if(cost==null) return;
+      const pic=14+i*2;
+      add('sg'+i,electric && i>1?'アーチ・内外（'+(i===3?'P型':'S型')+'）':names[i],cost,[pic,pic+1],i>1 && i%2===1);
+    });
+  }
+  const standard=handles.find(h=>h.add===0);
+  if(!y) standard.name=cur().handle.replace(/（ラッチ.+）/,'')+(f?'・アーチ外側':'');
+  if(electric && sg) handles.forEach(h=>{ if(h.inside) h.pics=[2,5]; });
+  const handle=handles.find(h=>h.id===st.handle)||standard;
+  const blocked=(!sleeve && handle.inside) || (sg && electric);
+  if(!blocked){
+    if(sleeve) screens.push({id:'fold',name:handle.inside?'収納網戸・補助枠（別途見積もり）':'横引き収納網戸 XMA',add:handle.inside?0:49000, separate:handle.inside});
+    else {
+      const costs=y?(four?(wood?[133000,143000,167000]:[112000,117000,137000]):(wood?[72000,75000,91000]:[60000,62000,72000]))
+        :(four?(wood?[106000,118000]:[78000,92000]):(wood?[57000,65000]:[43900,51000]));
+      costs.forEach((cost,i)=>screens.push({id:['plain','rail','grid'][i],name:['網戸（中桟なし）','網戸（中桟付）','網戸（格子付）'][i],add:cost}));
+    }
+  }
+  const screen=screens.find(s=>s.id===st.screen)||screens[0];
+  return {handles,handle,standard,screens,screen,blocked};
+}
 function curHandle(){
-  // 引戸は、デザインごとの標準の引手・把手のまま（変更は現地調査で相談）
-  if (isHK() || isY()){
+  if(isHK()){
+    const {handle,screen,standard}=slidingOptions();
+    return {h:{...handle,name:handle.name+'・'+screen.name,add:handle.add+screen.add,colors:[]},color:'',code:'',isDefault:handle===standard && screen.id==='none'};
+  }
+  if (isY()){
     var he = cur(), hn = (he && he.handle) || '標準';
     // ドアリモの手動錠はハンドルも手動錠用に変わる。洋風カーブハンドルは両開きの設定が無い（ストレートになる）
     if (PRODUCT === 'ydoor' && st.lock === 'y_manual' && he && he.manualHandle) hn = he.manualHandle;
@@ -1720,15 +1819,41 @@ function normalize(){
   }
   // 形を変えると選べない鍵がある（引戸の4枚建は電気錠なし）。そのときは手動キーに戻す
   if (!lockOptions().some(function(o){ return o.id === st.lock; })) st.lock = lockOptions()[0].id;
+  if(isHK()){
+    const {handle,screen,standard}=slidingOptions();
+    st.handle=handle===standard?null:handle.id;
+    st.screen=screen.id;
+  }
 }
 
+function renderSliding(){
+  const box=byId('q-slide');
+  box.hidden=!isHK();
+  byId('slide-jump').hidden=box.hidden;
+  if(box.hidden) return;
+  const {handles,handle,standard,screens,screen,blocked}=slidingOptions();
+  byId('part-notice').textContent='';
+  const item=cur(), color=item.colors.find(c=>c.code===st.color);
+  const lp=listPrice(item,st.kind,color.cls), lock=lockOptions().find(l=>l.id===st.lock);
+  const price=extra=>total(lp,extra,st.coop,lock.add,glassAdd(item,st.kind));
+  function row(key,opt,selected,other){
+    const amount=price(opt.add+other)-price(other);
+    const pics=opt.pics?'<span class="slide-pics">'+opt.pics.map(i=>byId('parts').content.querySelector('[data-part="'+i+'"]').outerHTML).join('')+'</span>':'';
+    return '<label><input type="radio" name="'+key+'" value="'+opt.id+'"'+(selected===opt?' checked':'')+'>'+pics+'<span><b>'+opt.name+'</b><small>'+(opt.separate?'総額に含みません':opt===standard?'標準':amount?(amount>0?'＋':'−')+yen(Math.abs(amount)):'追加なし')+'</small></span></label>';
+  }
+  byId('slide-handles').innerHTML=handles.map(h=>row('slideHandle',h,handle,h.inside?0:screen.add)).join('');
+  byId('slide-screens').innerHTML=screens.map(s=>row('screen',s,screen,handle.add)).join('');
+  byId('slide-hint').textContent=PRODUCT==='hikido'?'写真は左が外側、右が室内側です。色は見本です。'+(st.grade==='pg'?'ラッチ付きの価格です。':st.lock==='manual'?'ラッチなしの価格です。':'電気錠のためラッチ付きです。'):'写真は左が外側、右が室内側です。外側だけにハンドルを付けると、室内側は引手になります。';
+  byId('screen-hint').textContent=blocked?(st.grade==='sg' && st.lock!=='manual'?'SG仕様で電気錠を選ぶと、網戸は取り付けられません。':'室内側にもハンドルがあるため、'+(PRODUCT==='yhk'?'この網戸は選べません。収納網戸と補助枠の費用は別途ご相談ください。':'網戸は取り付けられません。外側だけの把手か引手を選んでください。')):'中桟は網戸の中央に入る横棒です。';
+  if(!blocked && st.base==='袖付') byId('screen-hint').textContent=handle.inside?'収納網戸と補助枠は、寸法により別途約'+man(147900*rate()*(1+TAX))+'〜'+man(197400*rate()*(1+TAX))+'です。現地で採寸し、正式な金額をお伝えします。':'袖付には、横に引いて収納するタイプを取り付けます。';
+}
 function render(){
   normalize();
   var e = cur();
   // はじめに：玄関の種類
-  var pd = D.grades.k4 && D.grades.k4.M83, ph = D.hikido && D.hikido.grades.pg && D.hikido.grades.pg.P11;
+  var pd = D.grades.k4 && D.grades.k4.M83, ph = D.hikido && D.hikido.grades.pg && D.hikido.grades.pg.P15;
   var yd = D.ydoor && D.ydoor.grades.d4 && D.ydoor.grades.d4[DEF.ydoor.design], yh = D.yhk && D.yhk.grades.yf && D.yhk.grades.yf[DEF.yhk.design];
-  var pImg = {door: pd && pd.kinds['片開き'] && pd.kinds['片開き'].img, hikido: ph && ph.kinds['2枚建'] && ph.kinds['2枚建'].img,
+  var pImg = {door: pd && pd.kinds['片開き'] && pd.kinds['片開き'].img, hikido: ph && ph.colors.find(c=>c.code==='CB').img,
     ydoor: yd && (yd.card || yd.thumb), yhk: yh && yh.kinds['2枚建'] && yh.kinds['2枚建'].img};
   var ty = isHK() ? 'hikido' : 'door';
   var tile = function(name, o, on){ return '<label class="tile"><input type="radio" name="'+name+'" value="'+o[0]+'"'+(on?' checked':'')+'><span class="in">'+(o[3]?'<img src="'+img(o[3])+'" alt="" loading="lazy">':'')+'<b>'+o[1]+'</b><span>'+o[2]+'</span></span></label>'; };
@@ -1847,7 +1972,7 @@ function render(){
   document.getElementById('o-lock').innerHTML = lockOptions().map(function(o){
     return '<label class="lcard"><input type="radio" name="lock" value="'+o.id+'"'+(st.lock===o.id?' checked':'')+'><span class="in"><span class="pic">'+lockPic(o)+'</span><span class="tx">'+(o.rec?'<i class="badge rec">おすすめ</i>':'')+'<b>'+o.name+'</b><span>'+o.desc+'</span></span><span class="pr">'+(o.add > 0 ? '＋'+man(o.add*lockRate()*(1+TAX)) : o.add < 0 ? '－'+man(-o.add*lockRate()*(1+TAX)) : '標準（＋0円）')+'</span></span></label>';
   }).join('');
-  // STEP 6（引戸とドアリモは、デザインの標準のハンドル・引手のまま）
+  renderSliding();
   if (hk || yk){ document.getElementById('coop').checked = st.coop; summary(); return; }
   var ch = curHandle(), def = cur().handle || {};
   document.getElementById('o-handle').innerHTML = handleOpts().map(function(o){
@@ -1902,7 +2027,7 @@ function summary(){
   extra.textContent = glassLabel ? '＋'+glassLabel+'（現地確認後）' : '';
   extra.hidden = !glassLabel;
   document.getElementById('r-bd').innerHTML =
-    '<tr><td>'+(hk ? '引戸本体・鍵・引手' : 'ドア本体・鍵・ハンドル')+'<br><span style="font-size:11px;color:var(--ink-3)">メーカー定価 '+yen(lp+opt)+'（税抜）の '+Math.round(rate()*100)+'%</span></td><td>'+yen(goods)+'</td></tr>'+
+    '<tr><td>'+(hk ? '引戸本体・鍵・ハンドル'+(st.screen!=='none'&&!slidingOptions().screen.separate?'・網戸':'') : 'ドア本体・鍵・ハンドル')+'<br><span style="font-size:11px;color:var(--ink-3)">メーカー定価 '+yen(lp+opt)+'（税抜）の '+Math.round(rate()*100)+'%</span></td><td>'+yen(goods)+'</td></tr>'+
     (glass ? '<tr><td>ガラス（'+(hk ? 'ランマ' : '')+(e.bodyGlass?'本体':'')+(e.bodyGlass&&glass>BODY_GLASS?'・':'')+(!hk && glass>(e.bodyGlass?BODY_GLASS:0)?'ランマ・袖':'')+'）<br><span style="font-size:11px;color:var(--ink-3)">メーカー定価 '+yen(glass)+'（税抜）の '+Math.round(GLASS_RATE*100)+'%</span></td><td>'+yen(glassGoods)+'</td></tr>' : '')+
     (lock.add ? '<tr'+(lock.add < 0 ? ' class="minus"' : '')+'><td>'+esc(lock.name)+(PRODUCT === 'ydoor' ? '（手動キーとの差額）' : '')+'<br><span style="font-size:11px;color:var(--ink-3)">メーカー定価 '+sgnYen(lock.add)+'（税抜）の '+Math.round(lockRate()*100)+'%</span></td><td>'+sgnYen(famiGoods)+'</td></tr>' : '')+
     (yGlassSep() ? '<tr><td>袖・ランマのガラス<br><span style="font-size:11px;color:var(--ink-3)">メーカーの別売り品です。現地調査のあとでお伝えします</span></td><td>別途</td></tr>' : '')+
@@ -1921,6 +2046,8 @@ function summary(){
   byId('qk-spec').textContent=spec.filter(Boolean).join(' ・ ');
   byId('qk-price').textContent=yen(t);
   const notes=[];
+  if(hk) notes.push(hname);
+  byId('qk-note').classList.toggle('parts-note',hk && notes.length===1);
   if(st.coop) notes.push('施工写真の掲載・アンケート協力で5,000円引き済み');
   if(glassLabel) notes.push(glassLabel+'は別途費用がかかります');
   if(fit && fit.ng) notes.push('入力した寸法が対応範囲外です。取り付け可否をご相談ください。');
@@ -1956,6 +2083,7 @@ document.addEventListener('click', function(ev){
 
 document.addEventListener('change', function(ev){
   var t = ev.target;
+  const beforePart=st.handle, beforeScreen=st.screen;
   if (t.name === 'product'){ var np = productKey(t.value, MAKER); if (np !== PRODUCT){ switchProduct(np); return; } }
   else if (t.name === 'maker'){ var nm2 = productKey(isHK() ? 'hikido' : 'door', t.value); if (nm2 !== PRODUCT){ switchProduct(nm2); return; } }
   else if (t.name === 'grade') st.grade = t.value;
@@ -1964,6 +2092,8 @@ document.addEventListener('change', function(ev){
   else if (t.name === 'design') st.design = t.value;
   else if (t.name === 'color') st.color = t.value;
   else if (t.name === 'lock') st.lock = t.value;
+  else if(t.name==='slideHandle') st.handle=t.value;
+  else if(t.name==='screen') st.screen=t.value;
   else if (t.name === 'handle') st.handle = t.value;
   else if (t.name === 'hcolor') st.hcolor = t.value;
   else if (t.name === 'dstyle') st.dstyle = t.value;
@@ -1976,6 +2106,10 @@ document.addEventListener('change', function(ev){
     switchNote.textContent = 'この断熱仕様では選べない形のため、'+kindLabel()+'に変更しました。金額の条件をご確認ください。';
     switchNote.hidden = false;
   } else switchNote.hidden = true;
+  const changes=[];
+  if(isHK() && beforeScreen!=='none' && st.screen==='none' && id!=='screen') changes.push('網戸なし');
+  if(isHK() && beforePart && !st.handle && id!=='slideHandle') changes.push('標準ハンドル');
+  byId('part-notice').textContent=changes.length?'選択した仕様に合わせて「'+changes.join('・')+'」に変更しました。':'';
   var again = document.querySelector('input[name="'+id+'"][value="'+val+'"]') || document.getElementById(t.id);
   if (again) again.focus({preventScroll:true});
 });
@@ -2004,7 +2138,7 @@ function contactOk(raw, method){
   if (s.charAt(0) === '+') { if (d.indexOf('81') !== 0) return false; d = '0' + d.slice(2); }
   return /^0\d{9,10}$/.test(d);
 }
-// 必須はお名前と、有効な電話番号またはメールアドレス。両方入力した場合は両方確認。
+// お名前・電話番号は必須。メールは入力がある場合だけ確認。
 const fields=['f-name','f-tel','f-mail'].map(id=>document.getElementById(id));
 const progress=document.createElement('p');
 progress.id='ui-left';
@@ -2019,7 +2153,7 @@ fields.forEach((el,i)=>{
   message.id=el.id+'-miss';
   box.append(message);
   el.setAttribute('aria-describedby',message.id);
-  if(i===0) el.required=true;
+
   el.addEventListener('input',()=>checkContact(false));
   el.addEventListener('blur',()=>{touched.add(el);checkContact(false);});
 });
@@ -2027,7 +2161,7 @@ function checkContact(submit){
   const [name,tel,mail]=fields.map(el=>el.value.trim());
   const issues=[
     !name && 'お名前を入力してください。',
-    !tel && !mail ? '電話番号かメールアドレスのどちらかを入力してください。' :
+    !tel ? '電話番号を入力してください。' :
       tel && !contactOk(tel,'tel') && '電話番号をご確認ください。例 090-0000-0000',
     mail && !contactOk(mail,'email') && 'メールアドレスをご確認ください。例 name@example.com'
   ];
@@ -2123,7 +2257,7 @@ function buildPdfSheet(no, now){
     '<h1>'+(isHK() ? '玄関引戸' : '玄関ドア')+' 概算お見積り</h1><p class="sub">Webの見積シミュレーションで選んだ内容です。金額は工事費込み・税込です。</p>'+
     '<div class="body"><div class="pics"><img class="door" src="'+document.getElementById('st-color').src+'" alt="">'+
       (sw && !sw.hidden && sw.src ? '<div class="sw"><img src="'+sw.src+'" alt="">色：'+esc(c ? c.name : '')+'</div>' : '')+'</div>'+
-    '<div><table class="spec">'+row('商品', q.design)+row(isHK() ? '戸の枚数' : '開き方', q.kind + (q.sub && st.base === '親子' ? '（子扉 '+q.sub+'）' : ''))+row('色', q.color)+row('鍵', q.lock)+row(isHK() ? '引手' : 'ハンドル', q.handle)+
+    '<div><table class="spec">'+row('商品', q.design)+row(isHK() ? '戸の枚数' : '開き方', q.kind + (q.sub && st.base === '親子' ? '（子扉 '+q.sub+'）' : ''))+row('色', q.color)+row('鍵', q.lock)+row(isHK() ? '引手・網戸' : 'ハンドル', q.handle)+
       row('取り付けられるサイズ', q.size ? q.size + 'mm（新しい枠）' : '')+row('お客様の採寸', q.measured ? q.measured + '（' + q.fit + '）' : '')+'</table>'+
     '<div class="total"><span>工事費込みの金額（税込）</span><b>'+yen(q.total)+'</b></div>'+
     '<table class="bd">'+document.getElementById('r-bd').innerHTML+'</table></div></div>'+
@@ -2327,10 +2461,10 @@ function sampleRanges(){
         if(!choices.length) continue;
         choices.sort((a,b)=>a.amount-b.amount);
         const low=choices[0], high=choices[choices.length-1];
-        let pick=choices.find(x=>x.design===(product==='door'?'M83':base==='4枚建'?'P11':'P20')) || low;
-        if(base==='4枚建'){
+        let pick=choices.find(x=>x.design===(product==='door'?'M83':base==='4枚建'?'P11':'P15')) || low;
+        if(product==='hikido'){
           const item=designs()[pick.design];
-          const color=colorsWithPrice(item,base).find(c=>c.code===DEF[product].color);
+          const color=colorsWithPrice(item,base).find(c=>c.code===(base==='4枚建'?'BX':'CB'));
           if(color) pick={design:pick.design,color:color.code,amount:total(listPrice(item,base,color.cls),0,false,0,glassAdd(item,base))};
         }
         samples[base]={product,base,low,high,pick};
@@ -2362,7 +2496,7 @@ function updatePanel(){
   const q=st._quote;
   byId('line-example').hidden=byId('quick').hidden;
   const message=['玄関交換の見積もりをお願いします。','画面の概算は'+yen(q.total)+'（税込）です。',q.maker+' '+q.design+'・'+q.kind,
-    [q.color,q.lock,q.handle].filter(Boolean).join('・'),byId('qk-note').textContent].filter(Boolean).join('\n');
+    [q.color,q.lock,isHK()?'':q.handle].filter(Boolean).join('・'),byId('qk-note').textContent].filter(Boolean).join('\n');
   if(byId('line-text').value!==message){
     byId('line-text').value=message;
     byId('line-text').dispatchEvent(new Event('quotechange'));
@@ -2402,6 +2536,7 @@ function choose(sample,low){
   byId('switch-note').hidden=true;
   byId('save-note').textContent='商品と色の選択はこの端末に保存します。';
   byId('vstatus').textContent='';
+  byId('part-notice').textContent='';
   if(!byId('done').hidden) reopenForm();
   showEstimate();
   tune(false);
@@ -2449,7 +2584,7 @@ function setupV2(){
   if(URL_PICK || stored || ['#quick','#sim','#apply'].includes(location.hash)){
     showEstimate();
     const sample=samples[st.base];
-    if(sample && sample.product===PRODUCT && st.grade===DEF[PRODUCT].grade && !st.ranma && st.lock==='manual' && !st.handle){
+    if(sample && sample.product===PRODUCT && st.grade===DEF[PRODUCT].grade && !st.ranma && st.lock==='manual' && !st.handle && st.screen==='none'){
       const matches=o=>st.design===o.design && st.color===o.color;
       if(matches(sample.pick) || matches(sample.low)){
         activeSample=sample;
@@ -2463,6 +2598,7 @@ function setupV2(){
     choose(samples[b.dataset.shape],false);
   });
   byId('compare').onclick=()=>choose(activeSample,!showingLow);
+  byId('slide-jump').onclick=()=>{tune(true);moveTo(byId('q-slide'));};
   byId('vtune').onclick=()=>{
     tune(byId('sim').hidden);
     moveTo(byId('sim').hidden?byId('quick'):byId('sim'));
@@ -2655,7 +2791,7 @@ function refresh(){
   cards.forEach(function(c){
     var hidden = c.q.offsetParent === null;
     c.li.hidden = hidden;
-    // 引戸のようにハンドルの手順が無いときも、番号が飛ばないように見えている手順だけで振り直す
+    // ハンドルの手順が無いときも、番号が飛ばないように見えている手順だけで振り直す
     if (c.no && !hidden){
       n++;
       var st = c.q.querySelector('.q-head .step'); if (st && st.textContent !== 'STEP ' + n) st.textContent = 'STEP ' + n;
@@ -2699,9 +2835,9 @@ onScroll();
 // ===== 問い合わせまでの手間を減らす =====
 (function(){
   var form = document.getElementById('applyForm'); if (!form) return;
-  // 1. 任意の項目はたたむ（必須の4つだけが先に見える）。項目は同じフォームの中なので、そのまま送られる
+  // 1. 任意の項目はたたむ（お名前・電話番号・メールを先に表示）。項目は同じフォームの中なので、そのまま送られる
   var opt = [];
-  Array.prototype.forEach.call(form.querySelectorAll('.field'), function(f){ if (f.querySelector('.any')) opt.push(f); });
+  Array.prototype.forEach.call(form.querySelectorAll('.field'), function(f){ if (f.querySelector('.any') && !f.querySelector('#f-mail')) opt.push(f); });
   if (opt.length){
     var d = document.createElement('details'); d.className = 'ui-more';
     d.innerHTML = '<summary><span>ご住所・希望日・写真など<small>任意。書かなくても申し込めます</small></span></summary><div class="ui-more-in"></div>';
