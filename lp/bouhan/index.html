@@ -1,5 +1,8 @@
 <!doctype html>
-<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://f-kenzai.com/lp/bouhan/">
+<meta property="og:url" content="https://f-kenzai.com/lp/bouhan/">
+<script src="track.js" defer></script>
 <title>わが家の防犯診断｜熊本のフクシマ建材</title>
 <style>*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;color:#333;font:18px/1.75 "Noto Sans JP","游ゴシック",YuGothic,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif;--b:#0071bc;--d:#015591;--sky:#e1eff5}a{color:var(--d);text-decoration:none}button,textarea{font:inherit;color:inherit}button,summary{cursor:pointer}button{background:white;border:0;font-weight:bold}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #003b51;outline-offset:3px}button:disabled{opacity:.45;cursor:default}button:hover:not(:disabled){filter:brightness(.94)}small{display:block;color:#555;font-size:16px}h1,h2,h3,p{margin:0}h1,h2,h3,.phone{color:var(--d)}h3{font-size:20px}header{border-top:6px solid var(--b);border-bottom:1px solid #ddd}.bar,nav,.logo,.top,.actions,.split{display:flex;align-items:center;gap:24px}.bar,section,#result{max-width:1072px;margin:auto;padding:56px 24px}.bar{padding-block:15px}.logo{color:var(--d);font-size:21px;gap:10px;margin-right:auto}nav{font-size:16px;font-weight:bold}.inquiry{border:1px solid var(--b);border-radius:99px;padding:5px 20px;font-weight:bold;font-size:16px}
 .hero{display:grid;grid-template-columns:45% 55%;align-items:center;row-gap:28px;padding-block:56px}.intro b{font-size:16px;color:var(--b);border-left:5px solid;padding-left:10px}h1{font-size:clamp(31px,3.8vw,43px);line-height:1.45;letter-spacing:-.04em;margin:14px 0 17px}.intro p{line-height:1.9}
@@ -16,6 +19,7 @@ body{padding-bottom:80px}nav{display:none}.bar{padding:12px 14px;gap:6px}.logo{f
 @media(max-width:800px){.tag:nth-of-type(1):after,.tag:nth-of-type(3):after,.tag:nth-of-type(4):after{height:26px}.choice[aria-pressed=true]{position:relative}.choice[aria-pressed=true]:before{content:'✓';position:absolute;right:-2px;top:-2px;background:var(--b);color:white;font-size:14px;line-height:20px;width:20px}.choice[aria-pressed=true]{padding-block:17px}.intro p{font-size:18px}.start small{letter-spacing:0;font-size:16px}}
 @media(max-width:375px){.intro p{font-size:16px}.intro b,.start strong,.start small{font-size:15px}.start small{letter-spacing:-.06em}.inquiry{padding-inline:5px}}
 @media print{.report .details{display:block!important}.report .picture .tag{font-size:12px}.report .picture .tag:after{height:18px}}
+#toline{text-align:center;font-weight:bold}a.phone{display:inline-block}
 </style>
 <header><div class="bar"><strong class="logo"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path fill="#0071bc" d="M1 13L18 1 35 13V35H1Z"/><path d="M10 16H26V30H10ZM18 16V30M10 23H26" fill="none" stroke="white" stroke-width="2"/></svg>フクシマ建材株式会社</strong><nav><a href="#items">対策と費用</a><a href="#cases">施工事例</a></nav><a class="inquiry" href="#contact">ご相談窓口</a></div></header>
 <main>
@@ -35,7 +39,7 @@ body{padding-bottom:80px}nav{display:none}.bar{padding:12px 14px;gap:6px}.logo{f
 <div class="split"><div class="team"><b>熊本県菊池市</b><strong>工事実績 5,000件以上</strong></div>
 <div><h3>窓と玄関の専門家が、家全体を確認</h3><p>カメラや警備のご相談も、協力会社と連携して当社が窓口になります。</p><h3>ご予算に合わせて優先順位を整理</h3><p>今すぐできる対策と、将来のリフォームに分けてご提案します。</p></div></div></section>
 <section id="contact"><h2>熊本県全域のご相談窓口</h2><p>気になる場所が一つでもご相談ください。<br>現地調査やお見積もりはご相談後にご案内します。</p>
-<button class="primary line" data-line>LINEで相談する</button><p>お電話でのご相談<br><strong class="phone">0120-914-180</strong></p><small>画面確認用です。電話発信・外部送信は行いません。</small></section>
+<button class="primary line" data-line>LINEで相談する</button><p>お電話でのご相談<br><a class="phone js_gtm_tel_click" href="tel:0120914180"><strong>0120-914-180</strong></a></p></section>
 </main>
 <footer>フクシマ建材株式会社　｜　防犯診断 試作版<br><small>診断の商品写真　LIXILカタログより</small></footer>
 <aside><button id="fixed" class="primary" data-start>無料で防犯診断をする</button></aside>
@@ -205,7 +209,7 @@ function update(){
 function consult(){
  let text='住まいの防犯対策について相談したいです。';
  if(result)text=['防犯診断を受けました。相談をお願いします。','スコア　'+scoreText(),'心配事　'+a[0].map(i=>questions[0][1][i]).join('、'),'築年数　'+questions[1][1][a[1]],a[9]!=null?'予算　'+questions[9][1][a[9]]:'',result.rank.length?'優先対策　'+result.rank.map(i=>titles[i]).join('、'):'',...result.rows.filter(r=>r.missing.length).map(r=>'要確認　'+r.name)].filter(Boolean).join('\n');
- copy.innerHTML='<div class="panel"><h2 id="copyhead">LINE相談文の確認</h2><textarea aria-label="相談文"></textarea><button class="primary line" id="clip">相談文をコピーする</button><small role="status" id="msg">試作版ではコピーまでお試しいただけます。</small><button class="back" id="cancel">閉じる</button></div>';
+ copy.innerHTML='<div class="panel"><h2 id="copyhead">LINE相談文の確認</h2><textarea aria-label="相談文"></textarea><button class="primary line" id="clip">相談文をコピーする</button><small role="status" id="msg">コピーした文章を、LINEのトークに貼り付けて送ってください。</small><a class="primary line js_gtm_line_click" id="toline" href="https://f-kenzai.com/official-line/?line_from=bouhan_lp">LINEの案内ページを開く</a><button class="back" id="cancel">閉じる</button></div>';
  $('textarea').value=text;copy.showModal();$('#cancel').onclick=()=>copy.close();
  $('#clip').onclick=async()=>{try{await navigator.clipboard.writeText($('textarea').value);$('#msg').textContent='コピーしました。'}catch{$('textarea').select();$('#msg').textContent='選択した文章をコピーしてください。'}}
 }

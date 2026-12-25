@@ -1,0 +1,116 @@
+# lp/ の中のLPを、会社サーバーの public_html/lp/ だけへ送る。ルールと手順は tools/company-deploy-lp/README.md
+# 送るのは、main に入り、変数 LP_DEPLOY_ENABLED が true で、lp/publish.json の publish が true のLPだけ。
+# サーバー側のファイルを消す設定（rsync の --delete など）は使わない。異常があれば、直しも戻しもせずに止める。
+name: LPを会社サーバーの lp へ反映
+
+on:
+  push:
+    branches: [main]
+    paths: ['lp/**', 'tools/company-deploy-lp/**', '.github/workflows/deploy-lp-company.yml']
+  pull_request:
+    paths: ['lp/**', 'tools/company-deploy-lp/**', '.github/workflows/deploy-lp-company.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-lp-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: 全部のLPを組み立てて、ルールとブラウザで確認
+        run: |
+          python tools/company-deploy-lp/build_lp.py --all
+          pip install --quiet playwright==1.56.0
+          playwright install --with-deps chromium
+          python tools/company-deploy-lp/check_lp.py
+
+  deploy:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.LP_DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SSH_HOST: ${{ secrets.XSERVER_HOST }}
+      SSH_USER: ${{ secrets.XSERVER_USER }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: 公開の了承があるLPだけを組み立てる
+        id: build
+        run: |
+          python3 tools/company-deploy-lp/build_lp.py
+          echo "count=$(find dist/lp -name index.html | wc -l)" >> "$GITHUB_OUTPUT"
+
+      - name: 接続の準備（送り先は public_html/lp だけに限る）
+        if: steps.build.outputs.count != '0'
+        env:
+          SSH_KEY: ${{ secrets.XSERVER_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.XSERVER_KNOWN_HOSTS }}
+          GENKAN_DIR: ${{ secrets.XSERVER_GENKAN_DIR }}
+        run: |
+          for v in SSH_HOST SSH_USER SSH_KEY KNOWN_HOSTS GENKAN_DIR; do
+            [ -n "${!v}" ] || { echo "::error::サーバーの設定 $v が空です。送信していません"; exit 1; }
+          done
+          printf '%s' "$GENKAN_DIR" | grep -Eq '^/home/[^/]+/[^/]+/public_html/genkan-mitsumori$' || { echo "::error::置き場所の形が想定と違います。送信していません"; exit 1; }
+          DIR="${GENKAN_DIR%/genkan-mitsumori}/lp"
+          echo "::add-mask::$DIR"
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          echo "DIR=$DIR" >> "$GITHUB_ENV"
+          echo "SSH_CMD=ssh -p 10022 -i $HOME/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o BatchMode=yes -o ConnectTimeout=20" >> "$GITHUB_ENV"
+
+      - name: 初回の確認（lp が、こちら以外で使われていないか）
+        if: steps.build.outputs.count != '0'
+        run: |
+          set -euo pipefail
+          # 目印 .fkenzai-lp は、この仕組みが lp を作ったときに置く
+          state=$($SSH_CMD "$SSH_USER@$SSH_HOST" "if [ -L '$DIR' ]; then echo link; elif [ ! -e '$DIR' ]; then echo none; elif [ -f '$DIR/.fkenzai-lp' ]; then echo ours; else echo other; fi")
+          case "$state" in
+            ours) ;;
+            none)
+              pages=$(curl -fsS 'https://f-kenzai.com/wp-json/wp/v2/pages?slug=lp&_fields=id')
+              code=$(curl -s -o /dev/null -w '%{http_code}' https://f-kenzai.com/lp/)
+              if [ "$pages" != '[]' ] || [ "$code" != 404 ]; then
+                echo "::error::WordPress に /lp/ のページがある疑いがあります（$code）。送信していません。TAS ARTへ確認してください"; exit 1
+              fi
+              $SSH_CMD "$SSH_USER@$SSH_HOST" "mkdir '$DIR' && chmod 755 '$DIR' && touch '$DIR/.fkenzai-lp'" ;;
+            *) echo "::error::サーバーに、この仕組みが作ったものではない lp がすでにあります。送信していません。TAS ARTへ確認してください"; exit 1 ;;
+          esac
+
+      - name: 今の lp を控える（サーバーには置かず、GitHubに30日残す）
+        if: steps.build.outputs.count != '0'
+        run: |
+          set -euo pipefail
+          $SSH_CMD "$SSH_USER@$SSH_HOST" "tar czf - -C '$DIR' ." > lp_before.tgz
+          tar tzf lp_before.tgz > /dev/null
+      - uses: actions/upload-artifact@v4
+        if: steps.build.outputs.count != '0'
+        with:
+          name: lp_before_${{ github.run_id }}
+          path: lp_before.tgz
+          retention-days: 30
+
+      - name: 送る（画像などを先に、index.html を最後に。消す設定は使わない）
+        if: steps.build.outputs.count != '0'
+        run: |
+          set -euo pipefail
+          rsync -rtz --checksum --chmod=D755,F644 --exclude=index.html -e "$SSH_CMD" dist/lp/ "$SSH_USER@$SSH_HOST:$DIR/"
+          rsync -rtz --checksum --chmod=D755,F644 -e "$SSH_CMD" dist/lp/ "$SSH_USER@$SSH_HOST:$DIR/"
+
+      - name: 公開ページで確認
+        if: steps.build.outputs.count != '0'
+        run: |
+          python3 tools/company-deploy-lp/verify_public.py || { echo "::error::公開ページに異常があります。追加の修正はせず、TAS ARTへ連絡してください"; exit 1; }
+          for u in https://f-kenzai.com/ https://f-kenzai.com/genkan-mitsumori/; do
+            curl -fsS -o /dev/null "$u" || { echo "::error::$u が開けません。追加の修正はせず、TAS ARTへ連絡してください"; exit 1; }
+          done
