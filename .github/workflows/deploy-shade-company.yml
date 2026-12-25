@@ -1,0 +1,131 @@
+# 西日対策LP（shade/）を会社サーバー https://f-kenzai.com/shade/ へ送る。
+# 提案（pull request）では組み立てと確認だけ。main に入り、かつ変数 SHADE_DEPLOY_ENABLED が true のときだけ送る。
+# 送る先は /shade/ だけ。説明・止め方・戻し方は tools/company-deploy-shade/README.md
+name: 西日対策LPを会社サーバーへ反映
+
+on:
+  push:
+    branches: [main]
+    paths: ['shade/**', 'tools/company-deploy-shade/**', '.github/workflows/deploy-shade-company.yml']
+  pull_request:
+    paths: ['shade/**', 'tools/company-deploy-shade/**', '.github/workflows/deploy-shade-company.yml']
+  workflow_dispatch:
+    inputs:
+      overwrite:
+        description: 'サーバー側がこちら以外で変わっていても上書きする（中身を確かめたときだけ）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-shade-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: 組み立てて、ブラウザで確認
+        run: |
+          python tools/company-deploy-shade/build_shade.py shade dist/shade
+          pip install --quiet playwright==1.56.0
+          playwright install --with-deps chromium
+          python tools/company-deploy-shade/check_built.py dist/shade
+
+  deploy:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.SHADE_DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SSH_HOST: ${{ secrets.XSERVER_HOST }}
+      SSH_USER: ${{ secrets.XSERVER_USER }}
+      PUBLIC_URL: https://f-kenzai.com/shade/
+    steps:
+      - uses: actions/checkout@v5
+      - name: 組み立て
+        run: python3 tools/company-deploy-shade/build_shade.py shade dist/shade
+
+      - name: 接続の準備（送り先は /shade/ だけに限る）
+        env:
+          SSH_KEY: ${{ secrets.XSERVER_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.XSERVER_KNOWN_HOSTS }}
+          GENKAN_DIR: ${{ secrets.XSERVER_GENKAN_DIR }}
+        run: |
+          for v in SSH_HOST SSH_USER SSH_KEY KNOWN_HOSTS GENKAN_DIR; do
+            [ -n "${!v}" ] || { echo "::error::サーバーの設定 $v が空です。送信していません"; exit 1; }
+          done
+          printf '%s' "$GENKAN_DIR" | grep -Eq '^/home/[^/]+/[^/]+/public_html/genkan-mitsumori$' || { echo "::error::置き場所の形が想定と違います。送信していません"; exit 1; }
+          DIR="${GENKAN_DIR%/genkan-mitsumori}/shade"
+          echo "::add-mask::$DIR"
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          echo "DIR=$DIR" >> "$GITHUB_ENV"
+          echo "SSH_CMD=ssh -p 10022 -i $HOME/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o BatchMode=yes -o ConnectTimeout=20" >> "$GITHUB_ENV"
+
+      - name: サーバーの今の版が想定どおりか確かめる
+        env:
+          OVERWRITE: ${{ inputs.overwrite }}
+          # 2026-12-25 時点の公開版。はじめて送るときだけ、これと比べる
+          FIRST: b5a4d49270d1c62e8b63bff6455092fe7ff0f7906dc3431c1e15e42dc221cb94
+        run: |
+          set -euo pipefail
+          # 2行：今の index.html の指紋／前回こちらが送った版の指紋（無ければ none）
+          out=$($SSH_CMD "$SSH_USER@$SSH_HOST" "sha256sum < '$DIR/index.html' | cut -d' ' -f1; cat \"\$HOME/lp_backup/shade_last.sha256\" 2>/dev/null || echo none")
+          now=$(printf '%s\n' "$out" | sed -n 1p); last=$(printf '%s\n' "$out" | sed -n 2p)
+          pub=$(curl -fsS -H 'Cache-Control: no-cache' "${PUBLIC_URL}?before=$GITHUB_RUN_ID" | sha256sum | cut -d' ' -f1)
+          [ "$now" = "$pub" ] || { echo "::error::サーバーのフォルダと公開ページの中身が違います（置き場所の違いの疑い）。送信していません"; exit 1; }
+          [ "$last" != none ] || last=$FIRST
+          if [ "$now" != "$last" ] && [ "$OVERWRITE" != true ]; then
+            echo "::error::サーバーのページが、こちら以外で変えられています。中身を確かめてください。送信していません"; exit 1
+          fi
+
+      - name: 今の版を控える
+        id: backup
+        run: |
+          set -euo pipefail
+          name="shade_$(date +%Y%m%d-%H%M%S).tgz"
+          $SSH_CMD "$SSH_USER@$SSH_HOST" bash -s -- "$DIR" "$name" <<'EOS'
+          set -eu
+          mkdir -p "$HOME/lp_backup"; cd "$HOME/lp_backup"
+          tar czf "$2" -C "$(dirname "$1")" shade
+          # いちばん最初の版は消さずに残し、日付つきは直近10回分にする
+          [ -f shade_original.tgz ] || cp "$2" shade_original.tgz
+          ls -1t shade_2*.tgz | tail -n +11 | xargs -r rm --
+          EOS
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: 送る（画像を先に、index.html を最後に）
+        id: send
+        run: |
+          rsync -rltz --checksum --chmod=D755,F644 -e "$SSH_CMD" dist/shade/images/ "$SSH_USER@$SSH_HOST:$DIR/images/"
+          rsync -ltz --checksum --chmod=F644 -e "$SSH_CMD" dist/shade/index.html "$SSH_USER@$SSH_HOST:$DIR/index.html"
+
+      - name: 公開ページで確認
+        run: python3 tools/company-deploy-shade/verify_public.py dist/shade/index.html "$PUBLIC_URL"
+
+      - name: 送った版を記録
+        run: |
+          sum=$(sha256sum dist/shade/index.html | cut -d' ' -f1)
+          $SSH_CMD "$SSH_USER@$SSH_HOST" "echo $sum > \"\$HOME/lp_backup/shade_last.sha256\""
+
+      - name: 失敗したので、控えから戻す
+        if: (failure() || cancelled()) && steps.send.outcome != 'skipped' && steps.backup.outputs.name != ''
+        env:
+          NAME: ${{ steps.backup.outputs.name }}
+        run: |
+          want=$($SSH_CMD "$SSH_USER@$SSH_HOST" "tar xzf \"\$HOME/lp_backup/$NAME\" -C '$(dirname "$DIR")' && tar xzOf \"\$HOME/lp_backup/$NAME\" shade/index.html | sha256sum" | cut -d' ' -f1)
+          for i in 1 2 3 4 5 6; do
+            got=$(curl -fsS -H 'Cache-Control: no-cache' "${PUBLIC_URL}?rollback=$GITHUB_RUN_ID-$i" | sha256sum | cut -d' ' -f1 || true)
+            [ "$got" = "$want" ] && { echo "::error::送る前の版に戻しました（公開ページで一致を確認）"; exit 1; }
+            sleep 10
+          done
+          echo "::error::戻した版と公開ページが一致しません。README の戻し方を見てください"; exit 1
