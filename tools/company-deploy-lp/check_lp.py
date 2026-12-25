@@ -29,6 +29,10 @@ for slug in slugs:
     for x in fr:
         if x in froms: ng(f'LINEの印が {froms[x]} と同じ: {x}')
         froms[x] = slug
+    for t in re.findall(r'<a [^>]*js_gtm_line_click[^>]*>', html):
+        if 'href="https://f-kenzai.com/official-line/?line_from=' not in t: ng(f'LINEの印が付いたボタンの行き先が違う: {t[:120]}')
+    for t in re.findall(r'<a [^>]*official-line/[^>]*>', html):
+        if 'js_gtm_line_click' not in t: ng(f'LINEのボタンに計測の印が無い: {t[:120]}')
     if ext := re.findall(r'<(?:img|script|link rel="stylesheet")[^>]+(?:src|href)="(https?://(?!fonts\.g)[^"]+)', html):
         ng(f'CSS・JS・画像がLPのフォルダの外にある: {ext[:3]}')
     for f in (ROOT / slug).rglob('*'):

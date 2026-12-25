@@ -9,6 +9,7 @@
 - lp/shade : 西日対策（スタイルシェード）改訂版
 
 lp/ の外にある物
+- bouon-lp、bath-floor、bouhan-shindan : 前の確認用URLから lp/ へ移るだけのページ
 - plast-boon : 内窓PLAST 防音LP（1本目・V1）
 - plast-boon-v2 : 内窓PLAST 防音LP（V2・ペルソナ会議反映／noindexの限定公開テスト）
 - style-shade : LIXIL スタイルシェード 夏の西日・暑さ対策LP（2本目・V1）
