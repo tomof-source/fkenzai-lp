@@ -1,9 +1,17 @@
 # fkenzai-lp
 
-フクシマ建材 商品別 記事LP（広告着地ページ）の公開用リポジトリ。
+フクシマ建材のLP（ランディングページ）のリポジトリ。
+新しいLPは、すべて lp/フォルダ名/ に置く。置き方・計測・本番への出し方は tools/company-deploy-lp/README.md
+- lp/bouon : 防音（内窓プラスト）
+- lp/bath-floor : 浴室の床シートと内窓
+- lp/bouhan : わが家の防犯診断（試作版）
+- lp/solidflow-cat : 猫の脱走対策（ソリッドフロー）
+- lp/shade : 西日対策（スタイルシェード）改訂版
+
+lp/ の外にある物
+- bouon-lp、bath-floor、bouhan-shindan : 前の確認用URLから lp/ へ移るだけのページ
 - plast-boon : 内窓PLAST 防音LP（1本目・V1）
 - plast-boon-v2 : 内窓PLAST 防音LP（V2・ペルソナ会議反映／noindexの限定公開テスト）
-- bouon-lp : 内窓プラスト 防音の親LP（音の種類別の下がりやすさ・費用・事例／noindexの確認用公開）
 - style-shade : LIXIL スタイルシェード 夏の西日・暑さ対策LP（2本目・V1）
 - style-shade-v2 : LIXIL スタイルシェード 夏の西日・暑さ対策LP（V2・ペルソナ会議反映／noindexの限定公開テスト）
 - mado-reno-2026 : 先進的窓リノベ2026 補助金キャンペーンLP（たたき台）
