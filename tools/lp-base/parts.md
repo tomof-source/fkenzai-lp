@@ -40,7 +40,7 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 |.story|体感の案内など、本文に写真を1枚添える場合|本文・写真|700px以上で左に本文、右に写真|
 |#plast .read-story / .full-story|導入秘話の入口と全文へのリンク|文言・記事URL|どちらも.moreを併用。前置き直下の青いボタンと物語の直後のリンクは同じ記事へ|
 |#plast .journey / .scene|導入秘話の3場面|h3・本文・写真|.journey直下に.sceneを3つ置く。番号と縦線はCSSで表示。最初は濃紺に文字のみ、次は.trial、最後は白地の.accepted|
-|#plast .catalog / .feature|写真で特長を説明する一覧|h3・各項目のh4・本文・写真|.catalog内に見出し、.feature、最後に出典のsmall。番号はCSSで表示|
+|#plast .catalog / .feature|写真で特長を説明する一覧|h3・各項目のh4・本文・写真|.catalog内に見出し、.feature。出典は写真ごとのfigcaptionに書く。番号はCSSで表示|
 |.more|関連記事・公式サイト|表示名とURL|リンク先が分かる文言と矢印|
 |.price / .example|費用表と試算|項目・単位・価格・条件|窓の大きさ・推奨仕様・他社の3列。captionに単位、thにscope。見出しは.nbとwbrで語を保ち、試算を表と合わせる|
 |.limits|注意点のdl|項目と理由|dtとddの組|
