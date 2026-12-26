@@ -355,6 +355,27 @@ th:first-child{width:27%}
  #plast .full-story{margin:var(--s8) auto var(--s16)}
  #plast .read-story{margin:var(--s12) auto;padding:var(--s12)}
 }
+
+/* 音の高さと止めやすさの図 */
+#oto .pitch{margin-top:var(--s14)}
+#oto .pitch h3{color:var(--deep);margin-bottom:var(--s6)}
+#oto .pitch figure{margin:var(--s10) auto 0;max-width:440px;text-align:center}
+#oto .pitch figcaption{margin:0;padding:0;background:none;color:var(--navy);font-size:var(--fs14);font-weight:700;text-wrap:balance}
+#oto .pitch figcaption:before{content:none}
+#oto .pitch svg{fill:var(--navy);font-size:var(--fs14);font-weight:700;stroke-linecap:round;stroke-linejoin:round}
+#oto .pitch small{margin:0;font-size:var(--fs13)}
+@media(max-width:699px){
+ #oto p{line-height:1.4}
+ #oto .pitch p+p{margin-top:var(--s6)}
+ #oto .sound{margin-top:var(--s12);padding-top:var(--s8)}
+ #oto .sound ul{margin:var(--s5) 0;row-gap:var(--s2)}
+}
+@media(min-width:700px){
+ #oto .pitch{display:grid;grid-template-columns:1fr 1fr;gap:var(--s16);align-items:center;margin-top:var(--s20)}
+ #oto .pitch figure{margin:0 auto;grid-area:auto;width:100%}
+ #oto .pitch h3{font-size:var(--fs20)}
+ #oto .pitch .copy{text-wrap:balance}
+}
 </style></head>
 <body>
 <header class="wrap mast"><strong><span class="nb">フクシマ建材</span></strong><a href="#hiyo">費用の目安</a></header>
@@ -371,6 +392,38 @@ th:first-child{width:27%}
 </div></div>
 <section class="chapter" id="oto"><div class="wrap"><h2><span class="unit">どんな音が</span><wbr><span class="unit">気になっていますか</span></h2>
 <p><span class="copy">同じ内窓を付けても、音の種類で<span class="ending">結果は変わります。</span></span><span class="copy">気になっている音がどこに入るか、<span class="ending">見てみてください。</span></span></p>
+<div class="pitch">
+<div><h3><span class="unit">高い音は止めやすく、</span><wbr><span class="unit">低い音は止めにくい</span></h3>
+<p><span class="copy">高い音は細かい振動なので、<span class="nb">厚くて重い</span>ガラスで<span class="ending">よく止まります。</span></span><span class="copy">低い音はゆっくりした大きな振動で、<span class="nb">ガラスを揺らして</span><span class="ending">通り抜けてきます。</span></span></p>
+<p><span class="copy">車の中で大きな音楽をかけている人が通ると、<span class="nb">ドンドン</span>という低い音だけが<span class="ending">聞こえてきます。</span></span><span class="copy">あれと同じです。</span></p></div>
+<figure>
+<figcaption>防音ガラス<span class="nb">12.8ミリ</span>の、<span class="nb">音の高さと止めやすさ</span></figcaption>
+<svg viewBox="-6 0 356 194" role="img" aria-label="左のトラックのような低い音はガラスを通り抜けやすく、話し声、踏切と右へ行くほど高い音になり、上ほど止めやすい。飛行機の音は低い音から高い音まで広がります。">
+<g fill="none" stroke="var(--navy)" stroke-width="1.5"><path d="M69 16l3-6 3 6M72 10v102h273m-6-4 6 4-6 4"/></g>
+<g text-anchor="middle">
+<text x="30" y="20">止めやすい</text><text x="30" y="111">止めにくい</text>
+<!-- 100〜5000Hz、左から16ずつ。y = 12 + (55 - 試験値) × 2.5 -->
+<polyline points="72,90.75 88,84.00 104,78.00 120,76.25 136,69.50 152,63.75 168,60.50 184,55.50 200,53.25 216,50.25 232,47.75 248,47.00 264,48.75 280,50.00 296,44.75 312,33.75 328,26.50 344,18.25" fill="none" stroke="var(--blue)" stroke-width="3"/>
+<g fill="none" stroke="var(--deep)" stroke-width="2.6">
+<g transform="translate(89 30) scale(.62)"><path class="f" d="M3 11h25v22H3z"/><path d="M28 18h9l7 8v7H28zM33 18v8h11"/><circle class="b" cx="12" cy="35" r="4.5"/><circle class="b" cx="36" cy="35" r="4.5"/></g>
+<g transform="translate(185 0) scale(.58)"><circle class="f" cx="16" cy="17" r="8"/><path class="f" d="M3 42c0-9 5-14 13-14s13 5 13 14z"/><path d="M32 13q4 5 0 10M37 9q7 9 0 18M42 5q10 13 0 26"/></g>
+<g transform="translate(232 81)" stroke-width="1.8"><path d="M0-4V12m-6 0H6M-9-12 9-3M-9-3 9-12"/><circle class="b" cx="-5" cy="2" r="3"/><circle class="f" cx="5" cy="2" r="3"/></g>
+</g>
+<text x="104" y="69">トラック</text><text x="200" y="40">話し声</text><text x="232" y="108">踏切</text>
+<g stroke="var(--green)" fill="var(--white)" stroke-width="2.5"><circle cx="104" cy="78" r="3.5"/><circle cx="200" cy="53.25" r="3.5"/><circle cx="232" cy="47.75" r="3.5"/></g>
+<path d="M232 53v11" stroke="var(--green)" stroke-width="1.5"/>
+<text x="94" y="131">低い音</text><text x="322" y="131">高い音</text>
+<g stroke="var(--deep)" fill="none" stroke-width="1.7">
+<rect class="f" x="103" y="136" width="7" height="26" rx="1"/><rect class="f" x="312" y="136" width="7" height="26" rx="1"/>
+<path stroke="var(--blue)" stroke-width="2" d="M53 149q12-21 24 0t24 0t24 0t24 0m-6 1 6-1 1 6M240 149q3-12 6 0t6 0t6 0t6 0t6 0t6 0t6 0t6 0t6 0t6 0t6 0t6 0"/>
+</g>
+<rect class="f" x="72" y="166" width="272" height="27" rx="6"/>
+<path fill="none" stroke="var(--deep)" stroke-width="1.6" d="M86 175l-6 5 6 5m-6-5h12m238-5 6 5-6 5m6-5h-12"/>
+<g transform="translate(96 168) scale(.48) rotate(60 24 24)" fill="none" stroke="var(--deep)" stroke-width="3"><path class="f" d="M24 4c2 0 3 3 3 6v8l16 9v5l-16-5v9l5 4v3l-8-2-8 2v-3l5-4v-9L5 32v-5l16-9v-8c0-3 1-6 3-6z"/></g>
+<text x="220" y="185">飛行機は低い音から高い音まで</text>
+</g></svg>
+<small>ガラスだけの試験の数字をもとにした図です。音の位置は目安です。</small>
+</figure></div>
 <div class="sound"><h3>よく下がる音</h3>
 <ul>
 <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M5 32v-8l6-2 6-10h14l7 10 5 2v8z"/><path d="M18 22h14M25 13v9"/><circle class="b" cx="14" cy="33" r="4.5"/><circle class="b" cx="35" cy="33" r="4.5"/></svg><span>車の走る音</span>
@@ -387,7 +440,7 @@ th:first-child{width:27%}
 </li>
 <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle class="f" cx="15" cy="17" r="8"/><circle class="f" cx="35" cy="21" r="7"/><path class="f" d="M3 42c0-9 4-14 12-14 7 0 11 5 11 14zM28 42c0-4-1-7-3-9 2-2 5-3 10-3 6 0 10 4 10 12z"/><path d="M12 18q3 4 6 0M32 22q3 3 6 0"/></svg><span>子どもの声</span>
 </li>
-</ul><p><span class="copy">空気を伝わってくる音です。</span><span class="copy">窓のすき間が小さくなると、聞こえ方が<span class="ending">かなり変わります。</span></span><span class="copy">室外機は低い音ですが、もともとの音が小さめなので、喜んでいただけることが多いです。</span></p></div>
+</ul><p><span class="copy">中くらいから高めの音が多く<span class="ending">入っています。</span></span><span class="copy">窓のすき間が小さくなると、聞こえ方が<span class="ending">かなり変わります。</span></span><span class="copy">室外機は低い音ですが、もともとの音が小さめなので、喜んでいただける<span class="ending">ことが多いです。</span></span></p></div>
 <div class="sound"><h3>下がるけれど、残る音</h3>
 <ul>
 <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M3 11h25v22H3z"/><path d="M28 18h9l7 8v7H28zM33 18v8h11"/><circle class="b" cx="12" cy="35" r="4.5"/><circle class="b" cx="36" cy="35" r="4.5"/></svg><span>大型トラック</span>
@@ -398,7 +451,7 @@ th:first-child{width:27%}
 </li>
 <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M8 22v13c0 4 7 6 16 6s16-2 16-6V22"/><ellipse cx="24" cy="22" rx="16" ry="6" fill="var(--white)"/><path d="M12 5l10 15M37 6L27 20M8 27l8 13M40 27l-8 13"/></svg><span>ドラム</span>
 </li>
-</ul><p><span class="copy">音が大きいものや、低い音です。</span><span class="copy">トラックの低い音は、窓だけでは<span class="ending">取り切れません。</span></span><span class="copy">飛行機の音は、屋根や壁からも<span class="ending">入ってきます。</span></span></p></div>
+</ul><p><span class="copy">高い音は下がりますが、<span class="ending">低い音が残ります。</span></span><span class="copy">トラックのエンジンやドラムの太鼓の低い音は、<span class="ending">窓だけでは取り切れません。</span></span><span class="copy">飛行機の音には、低い音から高い音まで、<span class="nb">いろんな音が</span><span class="ending">入っています。</span></span><span class="copy">そのため、これまでの経験でも、なかなか<span class="ending">止めにくい音です。</span></span></p></div>
 <div class="sound"><h3>窓では難しい音</h3>
 <ul>
 <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M3 6h42v7H3z"/><path class="b" d="M14 21c4 0 5 4 4 9l-1 4h-6l-1-4c-1-5 0-9 4-9zM11 37h6v2a3 3 0 0 1-6 0z"/><path class="b" d="M33 19c4 0 5 4 4 9l-1 4h-6l-1-4c-1-5 0-9 4-9zM30 35h6v2a3 3 0 0 1-6 0z"/></svg><span>上の階の足音</span>
