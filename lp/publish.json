@@ -1,5 +1,5 @@
 {
-  "bouon": { "publish": false, "index": false },
+  "bouon": { "publish": true, "index": true },
   "bath-floor": { "publish": false, "index": false },
   "bouhan": { "publish": false, "index": false },
   "solidflow-cat": { "publish": false, "index": false },
