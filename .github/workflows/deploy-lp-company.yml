@@ -78,10 +78,11 @@ jobs:
           case "$state" in
             ours) ;;
             none)
-              pages=$(curl -fsS 'https://f-kenzai.com/wp-json/wp/v2/pages?slug=lp&_fields=id')
+              # WordPress の一覧（wp-json）は、GitHub からの問い合わせをサーバーが断る（403）ので、ここでは見ない。
+              # /lp/ のページが下書きも含めて無いことは、2026-12-27 に TAS ART の回答と事務所からの確認で確かめた
               code=$(curl -s -o /dev/null -w '%{http_code}' https://f-kenzai.com/lp/)
-              if [ "$pages" != '[]' ] || [ "$code" != 404 ]; then
-                echo "::error::WordPress に /lp/ のページがある疑いがあります（$code）。送信していません。TAS ARTへ確認してください"; exit 1
+              if [ "$code" != 404 ]; then
+                echo "::error::/lp/ に、すでにページがある疑いがあります（$code）。送信していません。TAS ARTへ確認してください"; exit 1
               fi
               $SSH_CMD "$SSH_USER@$SSH_HOST" "mkdir '$DIR' && chmod 755 '$DIR' && touch '$DIR/.fkenzai-lp'" ;;
             *) echo "::error::サーバーに、この仕組みが作ったものではない lp がすでにあります。送信していません。TAS ARTへ確認してください"; exit 1 ;;
