@@ -109,13 +109,12 @@ blockquote+p{margin-top:var(--s10)}
 .more{margin-top:var(--s6)}
 .more:after{transform:rotate(-45deg);flex:none;margin-bottom:0}
 
-/* 説明写真と特長 */
+/* 説明写真と工事の手順 */
 .story img{margin-top:var(--s16)}
-.mechanism,.owner{margin:var(--s20) 0;background:var(--white);padding:var(--s4) var(--s14)}
-.mechanism>div,ol li,.owner h3{display:flex;align-items:center;gap:var(--s12);padding:var(--s12) 0}
-.mechanism>div+div,ol li+li{border-top:1px solid var(--gray)}
-.mechanism svg{width:21%;flex:none}
-.mechanism h3,ol li h3{color:var(--deep);margin-bottom:var(--s3)}
+.owner{margin:var(--s20) 0;background:var(--white);padding:var(--s4) var(--s14)}
+ol li,.owner h3{display:flex;align-items:center;gap:var(--s12);padding:var(--s12) 0}
+ol li+li{border-top:1px solid var(--gray)}
+ol li h3{color:var(--deep);margin-bottom:var(--s3)}
 
 /* 費用表と試算 */
 table{width:100%;table-layout:fixed;border-collapse:collapse;line-height:1.4;color:var(--navy)}
@@ -200,15 +199,12 @@ aside,.owner{padding:var(--s26)}
 article{display:grid;grid-template-columns:52% 1fr;gap:var(--s12) var(--s3pct);align-items:center;padding:var(--s28) 0}
 article h3{grid-column:1/-1;font-size:var(--fs24)}
 .photos,.story img{margin:0}
-.minor,.mechanism{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s20)}
-.minor article,.mechanism>div,.owner h3{display:block}
+.minor{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s20)}
+.minor article,.owner h3{display:block}
 .minor h3{font-size:var(--fs18);min-height:3em}
 .minor .photos{grid-template-columns:1fr;margin:var(--s12) 0}
 .minor .photos:after{transform:translate(-50%,-50%) rotate(90deg)}
 .story{grid-template-columns:1fr 34%}
-.mechanism{padding:var(--s16)}
-.mechanism>div+div{border:0}
-.mechanism svg{width:110px;margin:0 auto var(--s14)}
 .owner{grid-template-columns:30% 1fr}
 .owner img{width:100%;margin-bottom:var(--s12)}
 td{font-size:var(--fs22)}
@@ -235,10 +231,6 @@ html:has(dialog[open]){overflow:hidden}
 body{line-height:1.54}
 .minor .photos{width:82%;margin-inline:auto}
 .story button[aria-haspopup]{width:86%;margin-inline:auto}
-.price th:first-child{width:29%}
-.price tr:first-child th:nth-child(2){width:25%}
-.price tr:first-child th:nth-child(3){width:25%}
-.price th{letter-spacing:-.055em}
 
 .chapter{padding:var(--s26) 0}
 h2{margin-bottom:var(--s12)}
@@ -256,8 +248,8 @@ article{padding:var(--s14) 0}
 blockquote{padding:var(--s9) var(--s10);margin-top:var(--s12)}
 article small{font-size:var(--fs13);margin-top:var(--s6)}
 .minor h3{font-size:var(--fs18)}
-.mechanism,.owner{margin:var(--s14) 0}
-.mechanism>div,ol li{padding:var(--s9) 0}
+.owner{margin:var(--s14) 0}
+ol li{padding:var(--s9) 0}
 summary{padding:var(--s10) 0}
 th{padding:var(--s8) 0;letter-spacing:-.04em}
 tr:first-child th:nth-child(2){width:26%}
@@ -287,6 +279,81 @@ th:first-child{width:27%}
 @media(min-width:700px){
 .sound ul{grid-template-columns:repeat(4,1fr);gap:var(--s12);margin:var(--s16) 0}
 .sound .ic{width:40px}
+}
+/* プラストの導入秘話 */
+#plast .read-story{display:flex;justify-content:center;padding:var(--s14) var(--s8);margin:var(--s14) auto var(--s20);background:var(--deep);color:var(--white);text-decoration:none;border-radius:var(--radius);max-width:26em}
+#plast figure{margin:0;grid-area:auto}
+#plast figcaption{background:none;color:var(--sub);margin:0;padding:var(--s4) 0 0;font-size:var(--fs13);line-height:1.4;text-wrap:balance}
+#plast figcaption:before{content:none}
+#plast button:after{content:"+";position:absolute;bottom:0;right:0;background:var(--navy);color:var(--white);font:600 var(--fs18)/var(--fs24) Montserrat,sans-serif;width:24px}
+#plast .journey{counter-reset:scene}
+#plast .scene{position:relative;display:flow-root;counter-increment:scene;padding:var(--s16) var(--s12) var(--s16) var(--s44)}
+#plast .scene:before{content:"";position:absolute;left:var(--s20);width:2px;top:0;bottom:0;background:var(--green)}
+#plast .scene:first-child:before{top:var(--s30)}
+#plast .scene:last-child:before{height:var(--s30)}
+#plast .scene h3{font-size:var(--fs20);margin-bottom:var(--s8)}
+#plast .scene h3:before{content:counter(scene,decimal-leading-zero);position:absolute;left:var(--s6);width:var(--s30);line-height:var(--s30);text-align:center;border-radius:50%;background:var(--deep);color:var(--white);font-size:var(--fs16)}
+#plast .scene:first-child{background:var(--navy);color:var(--white)}
+#plast .scene:first-child h3{color:var(--sky)}
+#plast .scene:first-child h3:before{background:var(--sky);color:var(--navy)}
+#plast .scene:last-child{background:var(--white)}
+#plast .scene strong{display:block;color:var(--deep);margin-top:var(--s8)}
+#plast .scene:first-child strong{font-size:var(--fs20);color:inherit;margin-block:var(--s12);text-wrap:balance}
+#plast .home{max-width:180px}
+#plast .award-day{max-width:400px;margin:var(--s12) auto 0}
+#plast .full-story{display:flex;justify-content:center;text-align:center;margin:var(--s12) auto var(--s26)}
+
+/* 写真と断面を並べるカタログ */
+#plast .catalog{background:var(--white);padding:var(--s16) var(--s12);margin-bottom:var(--s16);border-top:4px solid var(--deep);counter-reset:feature}
+#plast .catalog h3{font-size:var(--fs22)}
+#plast .feature{counter-increment:feature;padding:var(--s12) 0}
+#plast .feature+.feature{border-top:1px solid var(--gray)}
+#plast h4{display:flex;align-items:center;gap:var(--s10);font-size:var(--fs18);color:var(--navy);line-height:1.4;margin-bottom:var(--s4)}
+#plast h4:before{content:counter(feature,decimal-leading-zero);font-size:var(--fs22);color:var(--deep);border-right:2px solid var(--green);padding-right:var(--s10)}
+#plast .plates{display:grid;grid-template-columns:3fr 2fr;gap:var(--s10);margin-top:var(--s8)}
+#plast .glass{width:74%;max-width:420px;margin:var(--s8) auto 0}
+#plast .catalog small{font-size:var(--fs13);margin:0}
+#hiyo .price th:first-child{width:34%}
+#hiyo .price tr:first-child th:nth-child(2){width:38%}
+#hiyo .price tr:first-child th:nth-child(3){width:28%}
+#hiyo .price th{letter-spacing:normal}
+#hiyo .price td{padding-inline:var(--s4);font-size:clamp(var(--fs20),5.6vw,var(--fs26));font-variant-numeric:tabular-nums;letter-spacing:normal;white-space:nowrap}
+@media(min-width:700px){
+ #plast .scene{padding:var(--s30) var(--s32) var(--s30) var(--s80)}
+ #plast .scene:before{left:var(--s36)}
+ #plast .scene:first-child:before{top:50px}
+ #plast .scene:last-child:before{height:50px}
+ #plast .scene h3{font-size:var(--fs24);margin-bottom:var(--s14)}
+ #plast .scene h3:before{left:var(--s14);width:var(--s44);line-height:var(--s44);font-size:var(--fs18)}
+ #plast .scene:first-child strong{font-size:var(--fs26);margin-block:var(--s20)}
+ #plast .scene:is(.trial,.accepted){display:grid;grid-template-columns:1fr 40%;column-gap:var(--s24);align-content:center}
+ #plast .scene h3{align-self:end}
+ #plast .copy .ending{white-space:nowrap}
+ #plast .scene figure{grid-area:1/2/3/3;align-self:center;justify-self:center;width:100%;margin:0}
+ #plast .catalog{padding:var(--s26)}
+ #plast .catalog h3{font-size:var(--fs26)}
+ #plast .feature{display:grid;grid-template-columns:36% 1fr;gap:var(--s24);align-items:center;padding:var(--s24) 0}
+ #plast .plates,#plast .glass{margin:0 auto}
+ #plast h4{font-size:var(--fs20);margin-bottom:var(--s12)}
+ #plast figcaption,#plast .catalog small{font-size:var(--fs14)}
+}
+@media(max-width:699px){
+ #plast,#hiyo{line-height:1.46}
+ #plast .scene{padding:var(--s12) var(--s10) var(--s12) var(--s26)}
+ #plast .scene h3{padding-left:var(--s14)}
+ #plast .scene:before{left:var(--s12)}
+ #plast .scene h3:before{left:0;width:var(--s26);line-height:var(--s26)}
+ #plast .measure>div{display:contents}
+ #plast .scene .home{display:flex;align-items:flex-end;gap:var(--s10);max-width:none;margin-top:var(--s8)}
+ #plast .home button{flex:0 0 52%}
+ #plast .award-day{width:76%;margin-top:var(--s8)}
+ #plast .measure{display:grid;grid-template-columns:1fr 47%;column-gap:var(--s10);align-items:center}
+ #plast .measure h4{grid-column:1/-1;margin-bottom:var(--s8)}
+ #plast .glass{width:100%;margin:0}
+ #plast .catalog{padding:var(--s12) var(--s10)}
+ #plast .feature{padding:var(--s9) 0}
+ #plast .full-story{margin:var(--s8) auto var(--s16)}
+ #plast .read-story{margin:var(--s12) auto;padding:var(--s12)}
 }
 </style></head>
 <body>
@@ -376,22 +443,51 @@ th:first-child{width:27%}
 </article></div><small><span class="copy">2019年から2021年に、内窓プラストの専門サイトに載せた事例です。お客様の声は、いただいた文から抜き出しています。</span><span class="copy">感じ方には個人差があります。</span></small><a class="more" href="https://kyushu-plast.jp/archives/result"><span>ほかの施工事例を見る<wbr><span class="unit">（<span class="nb">内窓プラスト</span>専門サイト）</span></span></a></div>
 </section>
 <section class="chapter tint" id="plast"><div class="wrap"><h2>一度は断られた内窓です</h2>
-<div class="story"><div><p><span class="copy">防音のご相談には、<span class="nb">大信工業</span>の<span class="nb">内窓プラスト</span>をおすすめしています。</span><span class="copy">もとは北海道や東北の寒さをしのぐために生まれた窓です。</span><span class="copy">すき間を小さくするつくりが、<span class="ending">音にも効きます。</span></span></p><p><span class="copy">今から10年以上前、扱わせてほしいとメーカーへ連絡したところ、西日本には営業の拠点がないからと、一度断られました。</span><span class="copy">まずは自宅と会社に付けて、自分で<span class="ending">確かめさせてほしい。</span></span><span class="copy">そうお願いして、例外として<span class="ending">取引が始まりました。</span></span></p><p><span class="copy">今は、<span class="nb">内窓プラスト</span>の九州唯一の<span class="ending">推奨施工店です。</span></span></p></div><button type="button" aria-haspopup="dialog"><img src="images/kouji-after.jpg" alt="施工後の部屋の窓" width="800" height="600"></button></div>
-<div class="mechanism"><div><svg viewBox="0 0 120 96" aria-hidden="true"><path fill="var(--white)" stroke="var(--deep)" stroke-width="7" d="M14 90V10h92v80"/><path fill="var(--sky)" stroke="var(--blue)" stroke-width="5" d="M25 90V21h70v69"/><path stroke="var(--blue)" stroke-width="5" d="M60 21v69"/><path stroke="var(--sub)" stroke-width="4" d="M6 91h108"/></svg><div><h3>すき間が小さい</h3><p><span class="copy">左右と上の枠が<span class="ending">二重になっています。</span></span><span class="copy">音はすき間から入ってくるので、ここがいちばん効きます。</span></p></div></div><div><svg viewBox="0 0 120 96" aria-hidden="true"><path fill="var(--sky)" stroke="var(--blue)" stroke-width="2" d="M34 8h22v80H26zM64 8h22v80H56z"/><path fill="var(--green)" d="M56 8h8v80h-8z"/><path stroke="var(--white)" stroke-width="3" d="M32 28l10-12M62 28l10-12"/></svg><div><h3><span class="unit"><span class="unit">12.8ミリ</span>の</span><wbr><span class="unit">防音ガラスが入る</span></h3><p><span class="copy">2枚のガラスを、膜をはさんで貼り合わせた厚いガラスです。</span></p></div></div><div><svg viewBox="0 0 120 96" aria-hidden="true"><path fill="var(--sky)" stroke="var(--blue)" stroke-width="3" d="M30 6h46v58H30z"/><circle cx="42" cy="70" r="7" fill="var(--deep)"/><circle cx="64" cy="70" r="7" fill="var(--deep)"/><path fill="var(--gray)" d="M6 78h108v8H6z"/><path d="M84 36h24M100 28l9 8-9 8" fill="none" stroke="var(--green)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3><span class="unit">重いガラスでも</span><wbr><span class="unit">軽く動く</span></h3><p><span class="copy">戸車で動くので、厚いガラスを入れても開け閉めできます。</span></p></div></div></div><p><span class="copy">全部の窓をプラストにする<span class="ending">必要はありません。</span></span><span class="copy">寒さだけが気になるお部屋なら、<span class="nb">インプラス</span>や<span class="nb">ウチリモ</span>で十分です。</span><span class="copy">寝室はプラスト、ほかのお部屋はふつうの内窓、という分け方もご提案しています。</span></p><a class="more" href="https://f-kenzai.com/2026/11/07/plast-story/"><span class="nb">内窓プラスト</span>導入秘話を読む</a></div>
-</section>
+<p><span class="copy">防音のご相談には、<span class="nb">大信工業</span>の<span class="nb">内窓プラスト</span>を<span class="ending">おすすめしています。</span></span><span class="copy">もとは北海道や東北の寒さをしのぐために<span class="ending">生まれた窓です。</span></span><span class="copy">九州で扱えるようになるまでには、こんな<span class="ending">ことがありました。</span></span></p>
+<a class="more read-story" href="https://f-kenzai.com/2026/11/07/plast-story/"><span><span class="nb">内窓プラスト</span>導入秘話を読む</span></a>
+<div class="journey">
+<div class="scene">
+<h3>お断りの電話</h3>
+<p><span class="copy">今から10年以上前、従業員が5名だった<span class="ending">ころの話です。</span></span><span class="copy">この窓を扱わせてほしいと、メーカーの<span class="nb">大信工業</span>へ<span class="ending">メールを送りました。</span></span><span class="copy"><strong><span class="nb">返ってきたのは、</span><wbr><span class="nb">お断りの電話でした。</span></strong></span><span class="copy">西日本には営業の拠点がない、<span class="ending">という理由です。</span></span><span class="copy">また問い合わせますと、<span class="ending">お返事しました。</span></span></p>
+</div>
+<div class="scene trial">
+<h3>まずは自宅で確かめたい</h3>
+<p><span class="copy">カタログを見て、<span class="nb">お困りの方の</span><wbr><span class="nb">役に立つ窓だと</span><wbr><span class="ending">確信していました。</span></span><span class="copy">まずは自宅と<span class="nb">会社に付けて、</span><wbr>自分で<span class="ending">確かめさせてほしい。</span></span><span class="copy"><strong>会社の今の姿と一緒に正直に書いて、<span class="ending">もう一度メールを送りました。</span></strong></span></p><figure class="home"><button type="button" aria-haspopup="dialog"><img src="images/story-jitaku.jpg" alt="福嶋の自宅に、試しに付けた内窓プラスト" width="400" height="500"></button><figcaption>福嶋の自宅に、試しに付けた内窓プラスト</figcaption></figure>
+</div>
+<div class="scene accepted">
+<h3>例外として届いた返事</h3>
+<p><span class="copy">営業の方が、私たちの思いを本社に<span class="ending">伝えてくださいました。</span></span><span class="copy">後日、例外として取引の内諾が出たと、<span class="ending">知らせが届きました。</span></span><span class="copy">数は求めないので、焦らずじっくりと、九州で<span class="nb">プラストの</span><span class="nb">ファンを</span><span class="ending">育ててほしい。</span></span><span class="copy">そんな言葉もいただきました。</span><span class="copy">その後、東京の勉強会で<span class="ending">施工を学びました。</span></span><span class="copy"><strong>今は、<span class="nb">内窓プラスト</span>の九州唯一の<span class="ending">推奨施工店です。</span></strong></span></p><figure class="award-day"><button type="button" aria-haspopup="dialog"><img src="images/story-nintei.jpg" alt="大信工業で認定証書をいただいた日" width="1000" height="662"></button><figcaption>大信工業で認定証書をいただいた日</figcaption></figure>
+</div>
+</div>
+<a class="more full-story" href="https://f-kenzai.com/2026/11/07/plast-story/"><span>当時のメールも載せた<span class="nb">導入秘話の全文を読む</span></span></a>
+<div class="catalog">
+<h3>この窓が音に効く理由</h3>
+<div class="feature">
+<div><h4><span>すき間が小さい</span></h4><p><span class="copy">左右と上の枠が二重に<span class="ending">なっています。</span></span><span class="copy">音はすき間から入ってくるので、ここが<span class="ending">いちばん効きます。</span></span></p></div>
+<div class="plates"><figure><button type="button" aria-haspopup="dialog"><img src="images/catalog-waku.jpg" alt="外枠の内側に、もう1つ内枠を入れます" width="1000" height="749"></button><figcaption>外枠の内側に、<span class="nb">もう1つ</span><span class="nb">内枠を入れます</span>（<span class="nb">大信工業の</span><wbr><span class="nb">カタログより</span>）</figcaption></figure><figure><button type="button" aria-haspopup="dialog"><img src="images/plast-uewaku.jpg" alt="上の枠を切ったところ" width="1000" height="750"></button><figcaption>上の枠を切ったところ</figcaption></figure></div>
+</div>
+<div class="feature measure">
+<div><h4><span><span class="nb">12.8ミリの</span><span class="nb">防音ガラスが入る</span></span></h4><p><span class="copy">2枚のガラスを、<span class="nb">膜をはさんで</span><span class="nb">貼り合わせた</span><span class="ending">厚いガラスです。</span></span></p></div>
+<figure class="glass"><button type="button" aria-haspopup="dialog"><img src="images/glass-128.jpg" alt="防音ガラスの厚みを測ったところ" width="560" height="420"></button><figcaption><span class="nb">防音ガラスの</span><wbr><span class="nb">厚みを測ったところ</span></figcaption></figure>
+</div>
+<div class="feature">
+<div><h4><span>重いガラスでも軽く動く</span></h4><p><span class="copy">戸車が平らな枠の上を走るので、厚いガラスを<span class="ending">入れても</span><span class="ending">開け閉めできます。</span></span></p></div>
+<div class="plates"><figure><button type="button" aria-haspopup="dialog"><img src="images/catalog-rail.jpg" alt="平らな枠の上を戸車が走ります" width="1020" height="602"></button><figcaption>平らな枠の上を<wbr><span class="nb">戸車が走ります</span>（<span class="nb">大信工業の</span><wbr><span class="nb">カタログより</span>）</figcaption></figure><figure><button type="button" aria-haspopup="dialog"><img src="images/plast-shitawaku.jpg" alt="下の枠を切ったところ。溝の中に気密材が入っています" width="1000" height="750"></button><figcaption><span class="nb">下の枠を</span><wbr><span class="nb">切ったところ。</span><wbr><span class="nb">溝の中に</span><wbr><span class="nb">気密材が</span><wbr><span class="nb">入っています</span></figcaption></figure></div>
+</div>
+<small>ほかの写真は当社で撮影しました。</small>
+</div>
+<p><span class="copy">全部の窓をプラストにする<span class="ending">必要はありません。</span></span><span class="copy">寒さだけが気になるお部屋なら、<span class="nb">インプラス</span>や<span class="nb">ウチリモ</span>で<span class="ending">十分です。</span></span><span class="copy">寝室はプラスト、ほかのお部屋は他社の内窓、<span class="nb">という分け方も</span><span class="ending">ご提案しています。</span></span></p>
+</div></section>
 <section class="chapter" id="hiyo"><div class="wrap"><h2>費用の目安</h2>
-<p><span class="copy">プラストは、ほかの内窓より高めです。</span><span class="copy">入れるガラスでも金額が変わるので、<span class="ending">分けて載せています。</span></span><span class="copy">窓1か所分で、工事費と税を含みます。</span></p>
+<p><span class="copy">プラストは、他社の内窓より高めです。</span><span class="copy">音を下げるためのプラストには、<span class="nb">12.8ミリの</span><span class="nb">防音ガラスだけを</span><span class="ending">おすすめしています。</span></span><span class="copy">窓1か所分で、工事費と税を含みます。</span></p>
 <table class="price"><caption>（万円）</caption>
-<tr><th scope="col">窓の大きさ</th><th scope="col">プラスト＋<br>防音ガラス<br><span class="unit"><span class="nb">12.8ミリ</span></span></th><th scope="col">プラスト＋<br>ほかの<br>ガラス</th><th scope="col">ふつうの<br>内窓</th>
-</tr>
-<tr><th scope="row">大きな窓<small>（ベランダ<wbr>に出る窓）</small></th><td>25〜40</td><td>15〜25</td><td>10〜17</td>
-</tr>
-<tr><th scope="row">中くらいの窓<small>（腰の高さ<wbr>の窓）</small></th><td>18〜28</td><td>12〜20</td><td>6〜10</td>
-</tr>
-<tr><th scope="row">小さな窓<small>（トイレなど）</small></th><td>12〜18</td><td>8〜12</td><td>4〜6</td>
-</tr>
-</table><small><span class="copy">このほかに、配送料などの諸経費が1件2万〜4万円ほどかかります。</span><span class="copy">ふつうの内窓は、<span class="nb">インプラス</span>と<span class="nb">ウチリモ</span>の目安です。</span></small>
-<div class="example"><b><span class="unit">寝室ひと部屋</span><wbr><span class="unit">（大きな窓1つと小さな窓1つ）の場合</span></b><p><span class="copy"><span class="unit"><span class="nb">12.8ミリ</span></span>で<strong>37万〜58万円</strong>、ほかのガラスで<strong>23万〜37万円</strong>くらいです。</span></p></div>
+<tr><th scope="col">窓の大きさ</th><th scope="col"><span class="nb">プラスト＋</span><wbr><span class="nb">防音ガラス</span><wbr><span class="nb">12.8ミリ</span></th><th scope="col"><span class="nb">他社の</span><wbr><span class="nb">内窓</span></th></tr>
+<tr><th scope="row">大きな窓<small>（ベランダ<wbr>に出る窓）</small></th><td>25〜40</td><td>10〜17</td></tr>
+<tr><th scope="row">中くらいの窓<small>（腰の高さ<wbr>の窓）</small></th><td>18〜28</td><td>6〜10</td></tr>
+<tr><th scope="row">小さな窓<small>（トイレなど）</small></th><td>12〜18</td><td>4〜6</td></tr>
+</table>
+<small><span class="copy">このほかに、配送料などの諸経費が<span class="nb">1件2万〜4万円</span>ほど<span class="ending">かかります。</span></span><span class="copy">他社の内窓は、<span class="nb">インプラス</span>と<span class="nb">ウチリモ</span><span class="ending">の目安です。</span></span></small>
+<div class="example"><b><span class="unit">寝室ひと部屋</span><wbr><span class="unit">（大きな窓1つと小さな窓1つ）の場合</span></b><p><span class="copy">プラストと<span class="nb">12.8ミリ</span>の防音ガラスで、<span class="ending"><strong>37万〜58万円</strong>くらいです。</span></span></p></div>
 <aside class="consult"><div><h3>概算だけでも大丈夫です</h3><p><span class="copy">窓のだいたいの幅と高さ、気になる音を書いて送ってください。目安の金額をお返事します。</span></p></div><div><a class="js_gtm_line_click" href="https://f-kenzai.com/official-line/?line_from=bouon_lp"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEで概算を聞く</a><small><span class="copy">正確なご提案とお見積りは、<span class="ending">現地確認のあとになります。</span></span></small></div>
 </aside></div>
 </section>
