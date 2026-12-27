@@ -9,7 +9,7 @@ LPの置き場所と、会社サーバーへの自動反映
 ・本番　　https://f-kenzai.com/lp/フォルダ名/
 
 LPを1本足すとき
-1．tools/lp-base/start_lp.py で防音LPの土台を写し、原稿に合わせて作った物を lp/フォルダ名/ に置く。track.js は lp/bouon/ の物を使う（lp/shade/ の物は写さない。いまの /shade/ と同じ広告と解析のタグが入っているため）
+1．lp/フォルダ名/index.html を作る。track.js は lp/bouon/ から写す（lp/shade/ の物は写さない。いまの /shade/ と同じ広告と解析のタグが入っているため）
 2．head に、検索に出さない設定（noindex, nofollow）、正式なURL、track.js を入れる
 3．電話のリンクに js_gtm_tel_click、LINEのリンクに js_gtm_line_click の印（class）を付ける
 4．LINEは https://f-kenzai.com/official-line/?line_from=◯◯_lp を使う。◯◯はLPごとに変える
@@ -37,7 +37,6 @@ GA4「公式」の tel_click と line_click を、ページのURL（/lp/フォ�
 手元で確かめる
 python tools/company-deploy-lp/build_lp.py --all
 python tools/company-deploy-lp/check_lp.py 画面写真を置くフォルダ
-見た目と文章の点検は tools/lp-base/README.md
 
 触らないもの
 公開中の玄関見積（genkan-mitsumori/、tools/company-deploy/、deploy-genkan-company.yml）
