@@ -1,6 +1,6 @@
 # フクシマ建材のLP共通部品
 
-台風・床シート・防犯・猫・西日用には同じ階層に index.html を複製する。
+新しいLPの土台は start_lp.py で写す。使い方と、ほかの点検の道具は README.md にある。
 head のページ情報とリンク先は各LPの指定に合わせる。公開前の noindex, nofollow と track.js の読み込みを保つ。
 CSSには要素名を使った指定もある。class と一緒に表中の要素と親子関係を写す。
 
@@ -83,7 +83,7 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 ## 導入秘話とカタログの組み方
 
 - #plast の最初は #tsukuri.catalog。面の密着、ガラスと膜、採寸の順に .feature を置く。最初の .plates は catalog-waku、plast-uewaku、plast-shitawaku、次は glass-128、catalog-rail。スマホは各1枚を本文幅いっぱいに示す。説明は太字の題と文。理由2の末尾は a.more で #glass へつなぐ。
-- 上下枠の .mark は写真と同じ 1000×750 の座標系を持つインラインSVG。上の白いクッション材2か所、下の溝の気密材3か所を丸と線で指す。写真の切り抜きはしない。.measure は窓1つに幅の上・中・下、高さの左・中・右を示す。数字や余分な部品は描かない。各図に role="img" と aria-label を付ける。
+- 上下枠の .mark は写真と同じ 1000×750 の座標系を持つインラインSVG。上の白いクッション材2か所、下の溝の気密材4か所を丸と線で指す。写真の切り抜きはしない。.measure は窓1つに幅の上・中・下、高さの左・中・右を示す。数字や余分な部品は描かない。各図に role="img" と aria-label を付ける。
 - 採寸の次は .queries に details.question 3つ。枠の色だけは開いておき、.iro にカタログの色見本を3枚並べて、色の名前を添える。写真の下に注記は付けない。そのあとに導入秘話の h3、本文、.journey。断りの電話、自宅で試したい気持ち、例外の内諾をそれぞれ strong で強調する。.scene は白地、左の青い線、番号付きの h4、本文、必要なら figure の順。自宅と認定時の写真はスマホで本文の下、700px以上は右側に置く。
 - 両部品の figure は button（type="button"、aria-haspopup="dialog"）内の img と、直後の figcaption で構成する。画像は images/ から読み、alt と実寸の width・height を付けて全体を表示する。既存の .viewer で拡大し、本文と説明は常に表示する。
 - 専用の指定は #plast と #hiyo の中に限定する。別の章へ移す場合は対応するCSSの章IDも合わせる。
@@ -99,7 +99,7 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 
 専用CSSと共通CSSは head の style にまとめる。通常の外部素材は Google Fonts のみ。動画は選択したときだけ読み込む。動きを追加する場合は prefers-reduced-motion に対応する。
 題と見出しが1行に収まらないときは fitTitles() が14pxまで文字を小さくする。端末が文字を勝手に広げるのを防ぐ text-size-adjust は、全要素に付ける。
-360・390・768・1366pxで横幅、改行、拡大、FAQ、追従バー、ページ内リンク、動画の開閉を確認する。1024pxも加え、QR札と本文の重なり、時間外の表示、JSなしの文章と図を確認する。390pxと1366pxの高さは、画像と書体の読み込み後にすべての details を閉じ、document.documentElement.scrollHeight で測る。
+横幅、改行、文字の大きさ、拡大、時間外の表示は check_page.py で調べる。360・390・768・1366pxでFAQ、追従バー、ページ内リンク、動画の開閉を確認する。1024pxも加え、QR札と本文の重なり、時間外の表示、JSなしの文章と図を確認する。390pxと1366pxの高さは、画像と書体の読み込み後にすべての details を閉じ、document.documentElement.scrollHeight で測る。
 
 ## 音の入り口の組み方
 
