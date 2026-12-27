@@ -5,5 +5,6 @@
   "solidflow-cat": { "publish": false, "index": false },
   "shade": { "publish": false, "index": false },
   "truck-noise": { "publish": false, "index": false },
-  "piano": { "publish": false, "index": false }
+  "piano": { "publish": false, "index": false },
+  "demado": { "publish": false, "index": false }
 }
