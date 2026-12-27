@@ -1,7 +1,7 @@
 LPを、防音LP（lp/bouon）と同じ作り方で作るための道具
 
 作り方の正本は、共有ドライブ「AI業務スペース」の 00_はじめに/LP共通の作り方.md。ここには道具の使い方だけを書く。
-どれも、このリポジトリのいちばん上のフォルダで動かす。Python と playwright が要る。
+どれも、このリポジトリのいちばん上のフォルダで動かす。Python と playwright が要る（無ければ pip install playwright のあと、python -m playwright install chromium）。
 原稿の書き方の見本は、社内の 記事LP/lp-bouon-v3/原稿.md。
 
 使う順番
@@ -18,7 +18,8 @@ LPを、防音LP（lp/bouon）と同じ作り方で作るための道具
 　a と button の中、span だけの文は触らない。残った長い文は、道具が最後に一覧で出す。× が出たら、手で <wbr> か <span class="nb"> を入れる
 　守る言葉には、途中で折りたくない商品名などを、空白で区切って並べる。janome が要る
 4．check_genko.py　原稿とページを1文ずつ突き合わせる。題名と説明、同じ言葉の出てくる回数も見る
-　python -X utf8 tools/lp-base/check_genko.py 原稿.md lp/フォルダ名/index.html
+　python -X utf8 tools/lp-base/check_genko.py 控えの原稿.md lp/フォルダ名/index.html
+　原稿は、社内の控えの場所から、ドライブの名前で始まる場所（G:/…）で渡す
 5．check_page.py　見た目と文章の決まりを、80通りの幅で確かめる
 　python -X utf8 tools/lp-base/check_page.py lp/フォルダ名/index.html --shots 画面写真を置くフォルダ
 　80通りの幅で2分ほどかかる。動きは止めた状態（prefers-reduced-motion）で見る。作っている途中は、うしろに --quick を付けると6通りの幅だけで早く終わる
