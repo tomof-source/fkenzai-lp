@@ -81,6 +81,12 @@ if not bad and kane(src) != kane(flat):
     a, b = kane(src), kane(flat)
     k = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
     print(f'× 金額か、施工前と施工後の札の並びが違う：{k + 1}つ目が、原稿は {a[k:k + 3]}、ページは {b[k:k + 3]}')
+suji = lambda L: [x for x in L if re.fullmatch(r'約?[\d,.]+(?:[〜~][\d,.]+)?(?:万?円|℃|ミリ|％|%|dB|時間|年|か所)?', x)]
+a, b = suji(want), suji([n(s) for s in H.unescape(re.sub(r'<[^>]+>', '', cut)).split('\n') if n(s)])
+if not bad and a != b and sorted(a) == sorted(b):
+    bad += 1
+    k = next(i for i, (x, y) in enumerate(zip(a, b)) if x != y)
+    print(f'× 表などの数字の並びが違う：原稿は {a[max(0, k - 1):k + 3]}、ページは {b[max(0, k - 1):k + 3]}')
 jun = 0
 if not bad:
     for tag, a, b, c, d in difflib.SequenceMatcher(None, src, flat, autojunk=False).get_opcodes():

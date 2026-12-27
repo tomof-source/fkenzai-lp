@@ -15,13 +15,13 @@ LPを、防音LP（lp/bouon）と同じ作り方で作るための道具
 3．kugiri.py　改行の仕組みを入れる（Codexの見た目ができたあと。文を直したら、もう一度）
 　python -X utf8 tools/lp-base/kugiri.py lp/フォルダ名/index.html 守る言葉
 　copy で囲んでいない写真の説明、表、小さい字にも切れ目を入れる。題と見出しは1行に収める物なので入れない（入らないときは言葉を短くする）
-　a と button の中、span だけの文は触らない。そこで × が出たら、手で <wbr> か <span class="nb"> を入れる
+　a と button の中、span だけの文は触らない。残った長い文は、道具が最後に一覧で出す。× が出たら、手で <wbr> か <span class="nb"> を入れる
 　守る言葉には、途中で折りたくない商品名などを、空白で区切って並べる。janome が要る
 4．check_genko.py　原稿とページを1文ずつ突き合わせる。題名と説明、同じ言葉の出てくる回数も見る
 　python -X utf8 tools/lp-base/check_genko.py 原稿.md lp/フォルダ名/index.html
 5．check_page.py　見た目と文章の決まりを、80通りの幅で確かめる
 　python -X utf8 tools/lp-base/check_page.py lp/フォルダ名/index.html --shots 画面写真を置くフォルダ
-　80通りの幅で2分ほどかかる。作っている途中は、うしろに --quick を付けると6通りの幅だけで早く終わる
+　80通りの幅で2分ほどかかる。動きは止めた状態（prefers-reduced-motion）で見る。作っている途中は、うしろに --quick を付けると6通りの幅だけで早く終わる
 　本番に出したあとは、https://f-kenzai.com/lp/フォルダ名/ を渡すと、公開中のページを確かめられる
 6．リンク、計測、検索の設定、写真の位置情報は ../company-deploy-lp/ の build_lp.py と check_lp.py
 

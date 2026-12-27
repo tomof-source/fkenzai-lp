@@ -55,9 +55,9 @@ for(let i=0;i<cs.length-1;i++){const a=cs[i],b=cs[i+1],same=a.k===b.k;len++;
  const br=b.t>=a.b-3&&same;
  if(b.t>=a.b-3&&a.c=='、')o.ten.push(say(i));
  if(b.t>=a.b-3&&a.c=='・'&&!a.e.closest('.pc-line'))o.naka.push(say(i));
- if(br&&a.n===b.n&&!b.s&&!/[、。，．！？!?）」』】・\/／ー〜–-]/.test(a.c)&&!/[（「『【]/.test(b.c))o.go.push(say(i));
+ if(br&&a.n===b.n&&!b.s&&!/[、。，．！？!?）」』】・\/／ー〜–℃％%㎡-]/.test(a.c)&&!/[（「『【]/.test(b.c))o.go.push(say(i));
  // 折れてよい印（wbr）の所でも、数字と単位の途中、小さい字や伸ばす棒の前では折らない
- else if(br&&a.e.closest('.copy,h1,h2,h3,h4')&&a.e.closest('.copy,h1,h2,h3,h4')===b.e.closest('.copy,h1,h2,h3,h4')&&(/\d/.test(a.c)&&/[\d,.万千億円％%a-zA-Zミセ年月日時分秒窓枚回件色社人階重畳台か倍割度つ]/.test(b.c)||/[,.約]/.test(a.c)&&/\d/.test(b.c)||/[万千億]/.test(a.c)&&/[\d円]/.test(b.c)||/[ぁぃぅぇぉっゃゅょゎァィゥェォッャュョー]/.test(b.c)||/[A-Za-z0-9]/.test(a.c)&&/[-‐A-Za-z0-9]/.test(b.c)||/[-‐]/.test(a.c)&&/[A-Za-z0-9]/.test(b.c)||!/[、。！？!?）)・／/]/.test(a.c)&&/^(られ|れます|れた|れて|たら|たり|なかっ|なけれ|ます|まし|ませ)/.test(cs.slice(i+1,i+4).map(x=>x.c).join(''))))o.go.push(say(i));
+ else if(br&&a.e.closest('.copy,h1,h2,h3,h4')&&a.e.closest('.copy,h1,h2,h3,h4')===b.e.closest('.copy,h1,h2,h3,h4')&&(/\d/.test(a.c)&&/[\d,.万千億円％%a-zA-Zミセ年月日時分秒窓枚回件色社人階重畳台か倍割度つ℃°㎡㎥\/]/.test(b.c)||/[,.約]/.test(a.c)&&/\d/.test(b.c)||/[万千億]/.test(a.c)&&/[\d円]/.test(b.c)||/[ぁぃぅぇぉっゃゅょゎァィゥェォッャュョー]/.test(b.c)||/[A-Za-z0-9]/.test(a.c)&&/[-‐A-Za-z0-9]/.test(b.c)||/[-‐]/.test(a.c)&&/[A-Za-z0-9]/.test(b.c)||!/[、。！？!?）)・／/]/.test(a.c)&&/^(られ|れます|れた|れて|たら|たり|なかっ|なけれ|ます(?!ます)|まし|ませ|づら)/.test(cs.slice(i+1,i+5).map(x=>x.c).join(''))))o.go.push(say(i));
  if(!br&&same&&a.c=='。'&&!/[（）」]/.test(b.c)&&main.contains(a.e)&&Math.abs(b.t-a.t)<4)o.bun.push(say(i));
  if(br||!same){if(br&&!same)len=0}
 }
@@ -98,7 +98,7 @@ with sync_playwright() as p:
     b = p.chromium.launch()
 
     def page(w, **kw):
-        c = b.new_context(viewport={'width': w, 'height': 844 if w < 700 else 768}, **kw)
+        c = b.new_context(reduced_motion='reduce', viewport={'width': w, 'height': 844 if w < 700 else 768}, **kw)
         c.route('**/*', block)
         g = c.new_page()
         g.on('pageerror', lambda e: add(ng, f'画面のエラー：{e}', w))
@@ -187,7 +187,7 @@ for m in re.finditer('九州唯一', text):
 for k, x in (('class="[^"]*pc_qr', 'パソコンの札（pc_qr）'), ('<nav\\b[^>]*sticky', '下のバー（nav.sticky）')):
     if not re.search(k, body): add(ng, f'{x}が無い')
 if re.search('なんです(?!か)', own): add(ng, '使わない言葉：なんです')
-for m in re.finditer(r'九州(?:\s*(?:No|NO|no)[.．]?\s*[1１]|ナンバー\s?(?:ワン|1)|で?の?\s*[1１一]位|(?:で|の)?(?:いちばん|一番|最多|随一)|一(?![円部帯律緒])|トップ)', text):
+for m in re.finditer(r'九州(?:\s*(?:No|NO|no)[.．]?\s*[1１]|ナンバー\s?(?:ワン|1)|で?の?\s*[1１一]位|(?:で|の)?(?:(?:いちばん|一番)(?![寒暑南北東西高低古雪雨早遅])|最多|随一)|一(?![円部帯律緒])|トップ)', text):
     if '施工実績' not in text[max(0, m.start() - 8):m.start()]: add(ng, f'九州No.1 の前に、施工実績 が無い：{' '.join(text[max(0, m.start() - 12):m.end() + 4].split())}')
 for x in ('絶対', '最高', '必ず', '完全', '「', '全国1位', 'No.1'):
     if n := own.count(x): add(warn, f'言い切りや決まりのある言葉：{x} が{n}か所（根拠と文脈を見る）')

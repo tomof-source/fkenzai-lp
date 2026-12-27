@@ -22,14 +22,15 @@ except ImportError:
 T = Tokenizer()
 MAMORU = ('内窓 九州No.1 九州唯一 こういった 3か所ずつ こげ茶のような フクシマ建材 聞き比べ 1ミリ単位 1枚ガラス 防音ガラス 管理会社さん 管理会社 管理規約 '
           '今までどおり 体感ボックス ペアガラス （Low-E）を 給気口 耳栓 パッキン 日中 No.1 マドラボ®で のような 42秒 5分半 ありません しれません なりました （金属類）等、 '
-          '（音が出ます） 下がりそうか ドンドン 工事できます しにくく 6.8ミリ 12.8ミリ 12ミリ 引違い 引き違い エコ引違い雨戸 掃き出し窓 合わせガラス 出窓 雨戸 玄関ドア').split() + sys.argv[2:]
+          '（音が出ます） 下がりそうか ドンドン 工事できます しにくく 6.8ミリ 12.8ミリ 12ミリ 引違い 引き違い エコ引違い雨戸 掃き出し窓 合わせガラス 出窓 雨戸 玄関ドア '
+          'インプラス ウチリモ 面格子 エコキュート 明かり取り 開け閉め 貼り替え 物干しざお すべり出し窓 上げ下げ窓 スマートキー 窓ぎわ 床暖房 結露').split() + sys.argv[2:]
 COPY = '<span class="copy">'
 # 動詞のうしろに付く言葉は、離さない（取り付けられます、しまったら、眠れなかった）
 USHIRO = re.compile(r'(られ|れ|せ|させ|たら|だら|たり|だり|なかっ|なけれ|ない|なく|ず|ば|ます|まし|ませ|ましょ|た|だ|て|で|ちゃっ|てる)')
 # 英字と数字のつながり（Low-E、S-2、YKK）
 EIJI = re.compile(r'[A-Za-z0-9]+(?:[-‐–.][A-Za-z0-9]+)*')
 # 数字と単位は、途中で折らない（約15万円、9万8,000円、23.5cm、2026年3月）
-KAZU = re.compile(r'約?\d[\d,.]*(?:[万千億]\d[\d,.]*)*[万千億]?(?:円|％|%|ミリ|センチ|メートル|[a-zA-Z]+|か所|時間|年|月|日|時|分|秒|窓|枚|回|件|色|社|人|階|重|畳|台|つ|倍|割|度)?')
+KAZU = re.compile(r'約?\d[\d,.]*(?:[万千億]\d[\d,.]*)*[万千億]?(?:W/㎡・?K|m/s|km/h|℃|°C|㎡|㎥|円|％|%|ミリ|センチ|メートル|[a-zA-Z]+|か所|時間|年|月|日|時|分|秒|窓|枚|回|件|色|社|人|階|重|畳|台|つ|倍|割|度)?')
 LONG = 18  # 読点でまとめる長さの上限（文字）。これより長いと、狭い画面で箱からはみ出す
 
 
@@ -43,7 +44,7 @@ def tango(t):
         kazu = re.search(r'[\d.〜約]$', a) and re.match(r'[\d.〜%°A-Za-zミ万円件年分秒時か枚回つ色社]', w)  # 数字と単位
         tame = re.match(r'(まし|ませ|でし|ので)', w) and len(a) + len(w) <= 9  # 選ばれました、小さめなので
         atama = mae and mae[1][0] == '接頭詞'  # お返事、ご相談
-        nobi = re.match(r'(ない|なく|たい|たく|にくく|にくい|やすい|きら|めな|どおり)', w) and p[0] != '名詞' and len(a) + len(w) <= 8  # 届けたくない
+        nobi = re.match(r'(ない|なく|たい|たく|にくく|にくい|づらく|づらい|やすく|やすい|はじめ|きら|めな|どおり)', w) and p[0] != '名詞' and len(a) + len(w) <= 8  # 届けたくない
         ato = mae and mae[1][0] in ('動詞', '形容詞', '助動詞') and p[0] in ('助動詞', '動詞', '助詞') and (p[0] != '動詞' or p[1] == '接尾') and USHIRO.match(w) and len(a) + len(w) <= 14
         if g and p[0] != '接頭詞' and (ato or tsugu or w == a or kazu or atama or nobi or tame or re.fullmatch('[、。！？」）】]', w)
                                     or (re.fullmatch('[ぁ-ん]', w) and p[0] != '動詞')):
@@ -62,13 +63,13 @@ def tango(t):
             out -= set(range(k.start() + 1, k.end()))
     for k in [*KAZU.finditer(t), *EIJI.finditer(t)]:
         out -= set(range(k.start() + 1, k.end()))
-    return {n for n in out if t[n - 1] not in '（【' and t[n] not in '）】®'}
+    return {n for n in out if t[n - 1] not in '（【\xa0' and t[n] not in '）】®\xa0'}
 
 
-def kugiri(html, left):
+def kugiri(html, left, nagasa=LONG):
     if '<img' in html:
         return html
-    html = html.replace('<wbr>', '')
+    html = html.replace('<wbr>', '').replace('YKK AP', 'YKK&nbsp;AP')  # 空白の所で折れないように
     toks = re.findall(r'<[^>]+>|&#?\w+;|.', html, re.S)
     tag = lambda x: x[0] == '<' and len(x) > 1
     t = ''.join((H.unescape(x) if len(H.unescape(x)) == 1 else '〓') for x in toks if not tag(x))  # &amp; なども1文字と数える
@@ -94,10 +95,10 @@ def kugiri(html, left):
         c = pts[i]
         if t[c - 1] == '、' and not naka(c):
             a, j = pts[i - 1], i + 1
-            while j < len(pts) - 1 and t[pts[j] - 1] == '、' and pts[j + 1] - a <= LONG:
+            while j < len(pts) - 1 and t[pts[j] - 1] == '、' and pts[j + 1] - a <= nagasa:
                 j += 1
             b = pts[j]
-            if b - a > LONG or any(a < x < b for x in tagpos):
+            if b - a > nagasa or any(a < x < b for x in tagpos):
                 left.append(t[a:b])
             else:
                 start[a] = b
@@ -131,14 +132,14 @@ def kugiri(html, left):
 SOTO = re.compile(r'<(figcaption|small|b|dt|dd|td|th|li|p)(\s[^>]*)?>((?:[^<>]|<br\s*/?>){8,})</\1>')
 
 
-def soto(html):
+def soto(html, left):
     body = html.index('<body') if '<body' in html else 0
     skip = [m.span() for m in re.finditer(r'<(script|style|svg|dialog)\b[\s\S]*?</\1>|<!--[\s\S]*?-->', html)]
 
     def one(m):
         if m.start() < body or 'class="nb"' in (m[2] or '') or 'class="copy"' in (m[2] or '') or any(a <= m.start() < b for a, b in skip):
             return m[0]
-        return m[0][:m.start(3) - m.start()] + ''.join(x if x.startswith('<br') else kugiri(x, []) for x in re.split(r'(<br\s*/?>)', m[3])) + f'</{m[1]}>'
+        return m[0][:m.start(3) - m.start()] + ''.join(x if x.startswith('<br') else kugiri(x, left, 12 if m[1] in ('td', 'th', 'figcaption', 'small') else LONG) for x in re.split(r'(<br\s*/?>)', m[3])) + f'</{m[1]}>'
     return SOTO.sub(one, html)
 
 
@@ -155,7 +156,7 @@ def page(html):
             q = t.end()
         o += kugiri(html[p:q - 7], left) + '</span>'
         i = q
-    return soto(o + html[i:]), left
+    return soto(o + html[i:], left), left
 
 
 if __name__ == '__main__':
@@ -164,10 +165,13 @@ if __name__ == '__main__':
     if COPY not in s:
         sys.exit('<span class="copy"> が1つも無い。先に、文を1つずつ囲む')
     n, left = page(s)
-    plain = lambda x: H.unescape(re.sub(r'<wbr>|</?span[^>]*>', '', x))
+    plain = lambda x: H.unescape(re.sub(r'<wbr>|</?span[^>]*>', '', x)).replace('\xa0', ' ')
     if plain(n) != plain(s):
         sys.exit('文が変わってしまうので、何も書かずに止めた')
     f.write_text(n, encoding='utf-8', newline='\n')
     print(f'改行の仕組みを入れた：{s.count(COPY)}文')
     if left:
-        print('読点の後ろで折れることがある所（手で <span class="nb"> を付けて、check_page.py で確かめる）：', *left, sep='\n・')
+        print('読点の後ろで折れることがある所（手で <span class="nb"> を付けて、check_page.py で確かめる）：', *dict.fromkeys(left), sep='\n・')
+    naka = re.sub(r'<(script|style|svg|dialog|h[1-4])\b[\s\S]*?</\1>|<!--[\s\S]*?-->', '', n[n.index('<body') if '<body' in n else 0:])
+    if te := [x for x in re.findall(r'>([^<>]{12,})<', naka) if re.search('[ぁ-ん]', x)]:
+        print('切れ目を入れていない長い文（リンクやボタンの中など。× が出たら、手で <wbr> を入れる）：', *dict.fromkeys(te), sep='\n・')
