@@ -28,8 +28,15 @@ s = s.replace('/lp/bouon/', f'/lp/{slug}/').replace('line_from=bouon_lp', f'line
 s, k = re.subn(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex, nofollow">', s)
 if k != 1:
     sys.exit('検索の設定（robots）が1つではない。防音LPの head を確かめる')
+for a, b in ((r'(<title>)[^<]*', '（原稿の「検索の題」を入れる）'), (r'(<meta name="description" content=")[^"]*', '（原稿の「検索の説明」を入れる）'),
+             (r'(<meta property="og:title" content=")[^"]*', '（原稿の「共有の題」を入れる）'), (r'(<meta property="og:description" content=")[^"]*', '（原稿の「共有の説明」を入れる）')):
+    s, k = re.subn(a, lambda m: m[1] + b, s)
+    if k != 1:
+        sys.exit(f'題名か説明が1つではない：{a}')
 (out / 'images').mkdir(parents=True)
 (out / 'index.html').write_text(s, encoding='utf-8', newline='\n')
 shutil.copy(root / 'lp/bouon/track.js', out / 'track.js')
 shutil.copy(root / 'tools/lp-base/parts.md', out / '土台の部品.md')
-print(f'土台を作った：{out}\nLINEの印：{mark}\n残っている防音の言葉：{len(re.findall("防音|内窓プラスト", s))}か所（文章は、原稿の文に全部替える）')
+print(f'土台を作った：{out}\nLINEの印：{mark}\n残っている防音の言葉：{len(re.findall("防音|内窓プラスト", s))}か所（文章は、原稿の文に全部替える）\n'
+      'images/line-qr.png（パソコンの札のQR）と images/og.jpg（共有の画像、1200×630）は入っていない。点検の前に作る\n'
+      'lp/ に入れるのは index.html、track.js、images だけ。土台の部品.md は入れない')
