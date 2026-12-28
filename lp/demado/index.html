@@ -194,6 +194,16 @@ nav small{white-space:nowrap;font-size:12px;font-weight:500;letter-spacing:-.04e
 dialog{border:0;margin:auto;background:transparent;max-width:96vw;max-height:98dvh}
 dialog::backdrop{background:var(--navy)}
 dialog button{display:block;margin-left:auto;color:white;font-size:32px;width:46px;height:46px}
+.movie{margin:24px 0;max-width:480px}
+.movie a{display:block;background:var(--sky);border:1px solid var(--blue);border-radius:var(--radius);overflow:hidden;text-decoration:none;line-height:1.45}
+.movie a>span+span{display:block;padding:14px 16px}
+.cover{display:block;position:relative}
+.cover img{display:block;width:100%;height:auto}
+.cover:before,.cover:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.cover:before{width:66px;height:66px;border-radius:50%;background:var(--navy);opacity:.9}
+.cover:after{border-left:22px solid var(--white);border-block:15px solid transparent;margin-left:2px}
+.viewer iframe{display:block;border:0;width:min(96vw,1100px,calc((98dvh - 46px) * 16 / 9));aspect-ratio:16/9;height:auto}
+.viewer iframe.tate{width:min(96vw,calc((98dvh - 46px) * 9 / 16));aspect-ratio:9/16}
 dialog img{max-height:calc(98dvh - 46px);object-fit:contain;width:auto;max-width:96vw}
 @media(max-width:350px){nav small{white-space:normal}}
 @media(max-width:699px){
@@ -287,6 +297,7 @@ nav small span{display:inline-block}
 <p><span class="copy">コーナー出窓と<wbr>呼ばれる<wbr>形です。</span><span class="copy">角の<wbr>出窓に<wbr>シャッターを<wbr><span class="nb">付けるのは、なかなかの</span><wbr>難題です。</span></p>
 <p><span class="copy"><span class="nb">これまでに、シャッター</span><wbr>2台を<wbr>角で<wbr><span class="nb">合わせたり、ガラスを</span><wbr>交換<wbr>したり<wbr>してきました。</span><span class="copy">台風の<wbr>ときだけ<wbr>板を<wbr>はめる<wbr>雨戸を<wbr>付けた<wbr>お宅も<wbr>あります。</span></p>
 <p><span class="copy">どれが<wbr><span class="nb">合うかは、角の</span><wbr>形と<wbr>まわりの<wbr>壁を<wbr>見てから<wbr>ご提案<wbr>します。</span></p>
+<div class="movie"><a href="https://www.youtube.com/watch?v=TW_Lvt8xoss" target="_blank" rel="noopener" data-tate><span class="cover"><img loading="lazy" src="images/movie-kado.jpg" width="960" height="540" alt="左が施工前の家の角の出窓、右がシャッター2台を角で合わせて閉めた施工後"></span><span>【43秒動画】<wbr>家の角の<wbr><span class="nb">出窓に、シャッターを</span><wbr>2台付ける<wbr>様子<wbr>（音が出ます）</span></a><small>角の形と<wbr>まわりの<wbr><span class="nb">壁によっては、付けられない</span><wbr>場合が<wbr>あります。</small></div>
 <a class="more" href="#chigai"><span>シャッターとガラスのちがいを見る</span></a></div></article>
 <article id="type4"><div class="identity"><h3><b>4</b>番　正面が丸い</h3>
 <svg role="img" aria-label="4番　正面が丸い" viewBox="0 0 328 222"><g id="shape4"><g class="siding"><path d="M5 -23 l318 51"/><path d="M5 2 l318 51"/><path d="M5 27 l318 51"/><path d="M5 52 l318 51"/><path d="M5 77 l318 51"/><path d="M5 102 l318 51"/><path d="M5 127 l318 51"/><path d="M5 152 l318 51"/><path d="M5 177 l318 51"/><path d="M5 202 l318 51"/></g><path class="metal" d="M32 155c32 -50 171 -21 252 40Z"/><path class="glass" d="M32 45c32 -50 171 -21 252 40v110c-81 -61 -220 -90 -252 -40Z"/><path class="frame" d="M32 45v110"/><path class="frame" d="M62.72000000000001 24.103999999999996v110"/><path class="frame" d="M111.2 19.912v110"/><path class="frame" d="M169.51999999999998 30.168v110"/><path class="frame" d="M229.76000000000002 52.61600000000001v110"/><path class="frame" d="M284 85v110"/><path class="metal" d="M32 41c32 -50 171 -21 252 40v8c-81 -61 -220 -90 -252 -40Z"/><path class="accent" d="M32 45c32 -50 171 -21 252 40"/><path class="metal" d="M32 151c32 -50 171 -21 252 40v8c-81 -61 -220 -90 -252 -40Z"/><path class="accent" d="M32 155c32 -50 171 -21 252 40"/><path class="shine" d="M81 80l12 -21m-6 27 10 -18M209 94l14 -24m-5 28 10 -17"/></g><path class="pointer" d="M180 136V195H112"/><circle cx="180" cy="136" r="4" class="dot"/><text x="73" y="201">丸い正面</text></svg><div class="verdict"><span class="copy">現地で<wbr><span class="nb">見て、ご案内します</span></span></div></div><div class="explain">
@@ -440,7 +451,7 @@ nav small span{display:inline-block}
 <a class="js_gtm_tel_click" href="tel:0120914180" data-place="footer"><span>フリーダイヤル <strong>0120-914-180</strong></span><span>（月〜土 8:00〜17:00、日・祝休み）</span></a><a class="more" href="https://f-kenzai.com/"><span>公式サイト</span></a></div></footer>
 <nav class="sticky"><a class="js_gtm_tel_click" href="tel:0120914180" data-place="bar"><span>電話相談</span><small id="bar-tel-note">8〜17時<wbr>（日祝休）</small></a><a class="js_gtm_line_click" href="https://f-kenzai.com/official-line/?line_from=demado_lp" data-place="bar"><span>LINEで出窓の相談</span><small id="bar-line-note">写真<wbr>なし<wbr>OK・<wbr>24時間受付</small></a></nav>
 <div class="ticket"><a class="pc-line pc_qr js_gtm_line_click" href="https://f-kenzai.com/official-line/?line_from=demado_lp" data-place="pc_qr"><span>スマホでLINE出窓相談</span><img src="images/line-qr.png" alt="LINE相談用QRコード"><small><span>写真なしOK・<span>お名前や番地は不要</span></span></small><span>24時間受付</span></a></div>
-<dialog class="viewer" aria-label="写真"><button type="button" aria-label="閉じる"><span>×</span></button></dialog>
+<dialog class="viewer" aria-label="写真・動画"><button type="button" aria-label="閉じる"><span>×</span></button></dialog>
 <script>
 const viewer=document.querySelector('dialog');
 if(typeof viewer.showModal==='function'){
@@ -454,6 +465,20 @@ if(typeof viewer.showModal==='function'){
     button.addEventListener('click',()=>{
       const photo=button.querySelector('img').cloneNode();
       display(photo,photo.alt);
+    });
+  });
+  document.querySelectorAll('.movie a').forEach(link=>{
+    link.setAttribute('aria-haspopup','dialog');
+    link.addEventListener('click',event=>{
+      if(event.ctrlKey||event.shiftKey||event.altKey||event.metaKey||event.button!==0)return;
+      const frame=document.createElement('iframe');
+      frame.title=link.textContent.trim();
+      frame.className='tate' in link.dataset?'tate':'';
+      frame.allow='autoplay; fullscreen; picture-in-picture';
+      frame.referrerPolicy='strict-origin-when-cross-origin';
+      frame.src='https://www.youtube-nocookie.com/embed/'+new URL(link.href).searchParams.get('v')+'?autoplay=1&rel=0';
+      display(frame,frame.title);
+      event.preventDefault();
     });
   });
   viewer.addEventListener('click',()=>viewer.close());
