@@ -165,8 +165,29 @@ blockquote .copy+.copy{margin-top:8px}
 .komari~div>blockquote{margin-top:0}
 .komari~div>blockquote:before{display:none}
 .minor .photos{margin:0}
-.yoko{grid-template-columns:60% 1fr}
+.minor.words{grid-template-columns:52% 1fr}
 }
+
+.mono{margin:20px 0}
+#hiyo .mono{max-width:440px}
+.mono small{margin-top:6px}
+.kikikurabe{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.movie{margin-top:16px;max-width:760px}
+.movie a{display:grid;grid-template-columns:46% 1fr;background:var(--white);border:1px solid var(--blue);border-radius:var(--radius);overflow:hidden;line-height:1.5;text-decoration:none}
+.movie a>span+span{padding:16px}
+.cover{position:relative}
+.cover:before,.cover:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.cover:before{width:62px;height:62px;border-radius:50%;background:var(--navy);opacity:.9}
+.cover:after{border:solid transparent;border-width:14px 0 14px 21px;border-left-color:var(--white);margin-left:3px}
+.viewer iframe{display:block;width:min(94vw,1100px);aspect-ratio:16/9;max-height:82vh;border:0;background:var(--ink)}
+.madoe{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px;margin:20px 0}
+.madoe>div{background:var(--white);border-radius:var(--radius);padding:16px 10px 12px;text-align:center}
+.madoe b{display:block;color:var(--deep);margin-top:8px;line-height:1.5}
+.uchisoto{display:flex;justify-content:space-between;font-size:14px;line-height:1.4;margin-bottom:6px;padding:0 6px}
+.madoe .heya{fill:var(--sky)}
+.madoe .kabe{fill:var(--sub)}
+.shoji{fill:none;stroke:var(--deep);stroke-width:4}
+.nami{fill:none;stroke:var(--green);stroke-width:4;stroke-linecap:round}
 
 /* 費用と相談 */
 .price{border-collapse:collapse;width:100%;margin-bottom:14px;background:var(--white)}
@@ -247,6 +268,9 @@ h3,dt{font-size:19px}
 .row:nth-of-type(n+8) svg{height:22px}
 .chart .row:nth-of-type(n+8) .kanki{height:62px;margin-top:4px}
 .photos{gap:6px}
+.ookiku,.kikikurabe,.movie a{grid-template-columns:1fr}
+.kikikurabe{gap:16px}
+.madoe b{font-size:14px}
 .badge{font-size:13px;padding:3px 9px}
 .case blockquote .copy:first-child,.words blockquote{font-size:20px}
 article blockquote{font-size:16px}
@@ -273,13 +297,13 @@ summary{font-size:18px}
 <div class="hero lead"><h1><span>線路や踏切のそばの、窓の防音　熊本・福岡</span><span class="unit">窓を閉めても、電車が通っていく。</span></h1>
 <div class="intro"><p><span class="copy"><span class="nb">踏切や、電車の</span><wbr>甲高い<wbr><span class="nb">音は、窓を</span><wbr>二重に<wbr>すると<wbr>よく<wbr>下がる<wbr>音です。</span><span class="copy">低い<wbr>ゴー<wbr>という<wbr><span class="nb">音と、床の</span><wbr>揺れは<wbr>残ります。</span></p>
 </div>
-<figure><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/n-after.jpg" width="800" height="600" alt="福岡市東区 N様の窓 施工後"><span class="badge">施工後</span></button><figcaption><a href="#jirei"><span><span class="copy">電車の<wbr>音が<wbr>遠くに<wbr>いた<wbr>感じがする。</span><small><span class="copy">福岡市東区 <wbr>N様の<wbr>お子さん</span></small></span></a></figcaption><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、2か所</span></span><span class="copy">感じ方には<wbr>個人差が<wbr>あります。</span></small>
+<figure><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/n-after.jpg" width="800" height="600" alt="福岡市東区 N様の窓 施工後"><span class="badge">施工後</span></button><figcaption><a href="#jirei"><span><span class="copy">電車の<wbr>音が<wbr>遠くに<wbr>いた<wbr>感じがする。</span><small><span class="copy">福岡市<wbr>東区 <wbr>N様の<wbr>お子さん</span></small></span></a></figcaption><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、2か所</span></span><span class="copy">感じ方には<wbr>個人差が<wbr>あります。</span></small>
 </figure>
 <div class="invitation"><div class="actions"><a class="js_gtm_line_click" data-place="hero" href="https://f-kenzai.com/official-line/?line_from=train_noise_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEで電車の音を相談する</span><small><span>（写真なし・無料）</span></small></a><a class="js_gtm_tel_click" data-place="hero" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00）</span></small></a></div><p><span class="copy">お電話<wbr>だけでも<wbr>大丈夫です。</span></p>
 <small><span class="copy">担当の者と<wbr>LINEで<wbr>お話し中の<wbr><span class="nb">方は、その</span><wbr>トークに<wbr>返信で<wbr>大丈夫です。</span></small>
 </div></div>
 <div class="result"><p><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリで、窓</span><wbr>1か所の<wbr>目安です。</span></p>
-<strong><span class="copy">大きな<wbr>窓は<wbr><span class="nb">25〜40万円、腰の</span>高さの<wbr>窓は<wbr><span class="nb">18〜28万円です。</span></span></strong><small><span class="copy">工事費と<wbr>税を<wbr>含みます。</span><span class="copy">諸経費は<wbr><span class="nb">別に、1件</span><wbr><span class="nb">2万〜4万円ほどです。</span></span></small>
+<strong><span class="copy">大きな<wbr>窓は<wbr><span class="nb">25〜40万円、腰の</span><wbr>高さの<wbr>窓は<wbr><span class="nb">18〜28万円です。</span></span></strong><small><span class="copy">工事費と<wbr>税を<wbr>含みます。</span><span class="copy">諸経費は<wbr><span class="nb">別に、1件</span><wbr><span class="nb">2万〜4万円ほどです。</span></span></small>
 </div>
 <p><span class="copy"><span class="nb">寝室だけ、窓</span><wbr>1か所<wbr>だけの<wbr>工事も<wbr>承っています。</span></p>
 <div class="proof"><span class="copy">内窓プラスト<wbr> <wbr><span class="nb">施工実績九州No.1、九州唯一の</span><wbr>推奨施工店</span><span class="copy">窓と<wbr>玄関の<wbr>工事 <wbr>5,000件以上</span></div>
@@ -314,7 +338,7 @@ summary{font-size:18px}
 <figcaption><small><span class="copy">イメージ図です。</span><span class="copy">測った<wbr>図では<wbr>ありません。</span><span class="copy">帯が<wbr>大きく<wbr>縮む<wbr><span class="nb">音ほど、内窓で</span><wbr>下がりやすい<wbr>音です。</span><span class="copy">どの<wbr>音が<wbr>いちばん<wbr>大きいかを<wbr>比べる<wbr>図では<wbr>ありません。</span></small>
 </figcaption></figure>
 <dl><dt><span class="nb">踏切と、電車の</span><wbr>甲高い音</dt><dd><p><span class="copy">高めの<wbr><span class="nb">音なので、窓を</span><wbr>二重に<wbr>すると<wbr>よく<wbr>下がります。</span><span class="copy">踏切の<wbr><span class="nb">音は、内窓を</span><wbr>開け閉め<wbr>したときの<wbr><span class="nb">違いを、42秒の</span><wbr>動画で<wbr>聞けます。</span></p>
-<a class="more" href="https://f-kenzai.com/lp/bouon/#oto"><span>防音のページで、踏切の動画を見る</span></a>
+<div class="movie"><a href="https://www.youtube.com/watch?v=9N9CLlM-CzM" target="_blank" rel="noopener"><span class="cover"><img src="images/movie-oto.jpg" width="960" height="540" alt="内窓の開け閉めによる踏切の音の聞き比べ"></span><span>【42秒<wbr>動画】<wbr>内窓を<wbr>開け<wbr>閉め<wbr><span class="nb">して、踏切の</span><wbr>音の<wbr>変わり方を<wbr>聞く（音が出ます）</span></a><small><span class="copy">大きな<wbr>音が<wbr><span class="nb">出るので、音量を</span><wbr>下げて<wbr>から<wbr>ご覧<wbr>ください。</span><span class="copy">画面の<wbr>波の<wbr><span class="nb">形は、大きさを</span><wbr>測った<wbr>図では<wbr>ありません。</span></small></div>
 </dd>
 <dt>電車の走る音</dt><dd><p><span class="copy">中くらい<wbr>から<wbr>高めの<wbr>音が<wbr>中心です。</span><span class="copy"><span class="nb">下がりますが、消えません。</span></span></p>
 </dd>
@@ -322,7 +346,7 @@ summary{font-size:18px}
 </dd>
 <dt>床の揺れ</dt><dd><p><span class="copy">地面や<wbr>床を<wbr>伝わって<wbr><span class="nb">くるので、窓の</span><wbr>工事では<wbr>止まりません。</span></p>
 </dd>
-<dt>換気口や<wbr>玄関から入る音</dt><dd><p><span class="copy">窓を<wbr>二重に<wbr><span class="nb">しても、壁の</span><wbr>換気口<wbr>から<wbr>電車の<wbr>音が<wbr>入ってきます。</span><span class="copy">福岡市東区の<wbr><span class="nb">N様は、窓の</span><wbr>対策の<wbr><span class="nb">あと、玄関から</span><wbr>入って<wbr>くる<wbr>音が<wbr>気に<wbr>なり始めた<wbr>ぐらいだと<wbr>話して<wbr>くださいました。</span><span class="copy">窓の<wbr>ほかからも<wbr>聞こえる<wbr><span class="nb">ときは、先に</span><wbr>教えて<wbr>ください。</span></p>
+<dt>換気口や<wbr>玄関から入る音</dt><dd><p><span class="copy">窓を<wbr>二重に<wbr><span class="nb">しても、壁の</span><wbr>換気口<wbr>から<wbr>電車の<wbr>音が<wbr>入ってきます。</span><span class="copy">窓の<wbr>ほかからも<wbr>聞こえる<wbr><span class="nb">ときは、先に</span><wbr>教えて<wbr>ください。</span></p>
 </dd></dl>
 <div class="voices"><h3>お客様には、こう聞こえています</h3><div><div><h4>電車が通るとき</h4><blockquote><span class="copy">JRが<wbr>通った際は<wbr>音は<wbr><span class="nb">聞こえますが、これまでの</span><wbr>爆音は<wbr><span class="nb">収まり、いつも</span><wbr>この<wbr>音で<wbr>目が<wbr>覚めてた<wbr>ものが<wbr>翌朝は<wbr>ありませんでした。</span></blockquote>
 <b>鹿児島県 F様</b><small><span class="copy">駅前の<wbr><span class="nb">マンションで、7か所の</span><wbr>工事です。</span><span class="copy">付けて<wbr>すぐの<wbr>ご感想です。</span></small>
@@ -335,33 +359,31 @@ summary{font-size:18px}
 
 <article class="case"><h3>線路の切り替えと、夜の貨物列車</h3><div class="photos"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/n-before.jpg" width="800" height="600" alt="福岡市東区 N様の窓 施工前"><span class="badge">施工前</span></button><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/n-after.jpg" width="800" height="600" alt="福岡市東区 N様の窓 施工後"><span class="badge">施工後</span></button></div><p><span class="copy">マンションの<wbr>真下を<wbr>電車が<wbr><span class="nb">走り、家の</span><wbr>前には<wbr>線路の<wbr>切り替え<wbr>ポイントが<wbr>あります。</span><span class="copy">そこからの<wbr><span class="nb">音が、とくに</span><wbr>気に<wbr>なって<wbr>いらっしゃいました。</span><span class="copy">貨物列車は<wbr>夜も<wbr><span class="nb">走るので、お子さんが</span><wbr>熟睡<wbr>できない<wbr>ことも<wbr>多かった<wbr>そうです。</span></p>
 <blockquote><span class="copy">朝まで<wbr>ぐっすり<wbr>眠っています</span><span class="copy">電車の<wbr>音が<wbr>遠くに<wbr>いた<wbr>感じが<wbr>する。（お子さんの言葉）</span><span class="copy">プラストを<wbr>付けて<wbr>本当に<wbr>よかった</span><span class="copy">窓の<wbr>対策が<wbr><span class="nb">できたので、玄関から</span><wbr>入って<wbr>くる<wbr>音が<wbr>気に<wbr>なり始めた<wbr>ぐらいです。</span></blockquote>
-<b>福岡市東区 N様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、2か所</span></span></small>
+<b>福岡市<wbr>東区 N様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、2か所</span></span></small>
 <p><span class="copy">貨物列車の<wbr>音だけが<wbr>どこまで<wbr><span class="nb">下がったかは、分かって</span><wbr>いません。</span></p>
 <a class="more" href="https://kyushu-plast.jp/archives/result/fukuoka_n_202204"><span>N様の施工事例を見る</span></a>
 </article>
-<article class="words"><h3>目の前を電車が走る、分譲マンション</h3><p><span class="copy">窓越しに<wbr>聞こえる<wbr>騒音を<wbr>どうにか<wbr>したい！</span></p>
-<blockquote><span class="copy">体感<wbr><span class="nb">として、騒音が</span><wbr>半分ほどに<wbr>減った<wbr>印象です。</span></blockquote>
+<article class="minor words"><h3>目の前を電車が走る、分譲マンション</h3><p class="komari"><span class="copy">窓越しに<wbr>聞こえる<wbr>騒音を<wbr>どうにか<wbr>したい！</span></p><div class="photos"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/f-before.jpg" width="478" height="624" alt="福岡市 F様の窓 施工前"><span class="badge">施工前</span></button><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/f-after.jpg" width="478" height="624" alt="福岡市 F様の窓 施工後"><span class="badge">施工後</span></button></div><div><blockquote><span class="copy">体感<wbr><span class="nb">として、騒音が</span><wbr>半分ほどに<wbr>減った<wbr>印象です。</span></blockquote>
 <b>福岡市 F様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、1か所</span></span></small>
 <p><span class="copy">窓<wbr>1か所<wbr>だけの<wbr>工事です。</span><span class="copy">半分<wbr>というのは<wbr>F様の<wbr><span class="nb">体感で、測った</span><wbr>数字では<wbr>ありません。</span></p>
 <a class="more" href="https://kyushu-plast.jp/archives/result/%e7%a6%8f%e5%b2%a1%e5%b8%82-f%e6%a7%98"><span>F様の施工事例を見る</span></a>
-</article>
-<article class="minor"><h3>早朝から電車が走る、高層階の寝室</h3><p class="komari"><span class="copy">防音<wbr>タイプの<wbr>カーテンを<wbr>重ねて<wbr>つけて<wbr><span class="nb">いるが、それでも</span><wbr>気になる。</span></p><div class="photos"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/h-before.jpg" width="545" height="909" alt="長崎市 H様のベランダへ出るドア 施工前"><span class="badge">施工前</span></button><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/h-after.jpg" width="545" height="908" alt="長崎市 H様のベランダへ出るドア 施工後"><span class="badge">施工後</span></button></div><div><blockquote><span class="copy">一番<wbr>大きな<wbr>音を<wbr>出す<wbr><span class="nb">電車は、音量が</span><wbr><span class="nb">2/3～1/2に</span><wbr>なった感じ。</span><span class="copy">音の<wbr>聞こえる<wbr>時間の<wbr>長さも<wbr>減った<wbr>という点。</span><span class="copy">200Hz<wbr> 以上の<wbr>中音域は<wbr>かなり<wbr>遮断<wbr><span class="nb">されて、聞こえる</span><wbr>音が<wbr>より<wbr>低音に<wbr>なった感じ。</span><span class="copy">ほぼ<wbr>満足<wbr>できる<wbr>結果に<wbr>なった。</span></blockquote>
+</div></article>
+<article class="minor"><h3>早朝から電車が走る、高層階の寝室</h3><p class="komari"><span class="copy">防音<wbr>タイプの<wbr>カーテンを<wbr>重ねて<wbr>つけて<wbr><span class="nb">いるが、それでも</span><wbr>気になる。</span></p><div class="photos"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/h-before.jpg" width="545" height="909" alt="長崎市 H様のベランダへ出るドア 施工前"><span class="badge">施工前</span></button><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/h-after.jpg" width="545" height="908" alt="長崎市 H様のベランダへ出るドア 施工後"><span class="badge">施工後</span></button></div><div><blockquote><span class="copy">一番<wbr>大きな<wbr>音を<wbr>出す<wbr><span class="nb">電車は、音量が</span><wbr><span class="nb">2/3～1/2に</span><wbr>なった感じ。</span><span class="copy">音の<wbr>聞こえる<wbr>時間の<wbr>長さも<wbr>減った<wbr>という点。</span><span class="copy">200Hz<wbr> 以上の<wbr>中<wbr>音域は<wbr>かなり<wbr>遮断<wbr><span class="nb">されて、聞こえる</span><wbr>音が<wbr>より<wbr>低音に<wbr>なった感じ。</span><span class="copy">ほぼ<wbr>満足<wbr>できる<wbr>結果に<wbr>なった。</span></blockquote>
 <b>長崎市 H様</b><small><span class="copy">開かない<wbr>形の<wbr>内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、2か所</span></span></small>
-<p><span class="copy">中くらいの<wbr>音が<wbr><span class="nb">下がって、聞こえる</span><wbr>音が<wbr>低めに<wbr><span class="nb">なった、という</span><wbr>お話です。</span><span class="copy">開かない<wbr><span class="nb">形なので、ベランダへ</span><wbr>出る<wbr>ドアからは<wbr>出入り<wbr>できなく<wbr>なりました。</span></p>
+<p><span class="copy">開かない<wbr><span class="nb">形なので、ベランダへ</span><wbr>出る<wbr>ドアからは<wbr>出入り<wbr>できなく<wbr>なりました。</span></p>
 <a class="more" href="https://kyushu-plast.jp/archives/result/nagasaki_h_202201"><span>H様の施工事例を見る</span></a>
 </div></article>
-<article class="minor yoko"><h3>窓の外に線路が並ぶ、駅の近くの寝室</h3><div class="photos"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/i-before.jpg" width="800" height="600" alt="福岡市博多区 I様の窓 施工前"><span class="badge">施工前</span></button><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/i-after.jpg" width="800" height="600" alt="福岡市博多区 I様の窓 施工後"><span class="badge">施工後</span></button></div><div><p><span class="copy"><span class="nb">電車と、交差点の</span><wbr><span class="nb">信号と、飛行機の</span><wbr>音が<wbr>1日中<wbr><span class="nb">続いて、とても</span><wbr>眠れない<wbr>という<wbr>ご相談でした。</span></p>
+<article><h3>窓の外に線路が並ぶ、駅の近くの寝室</h3><div class="photos ookiku"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/i-before.jpg" width="800" height="600" alt="福岡市博多区 I様の窓 施工前"><span class="badge">施工前</span></button><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/i-after.jpg" width="800" height="600" alt="福岡市博多区 I様の窓 施工後"><span class="badge">施工後</span></button></div><p><span class="copy"><span class="nb">電車と、交差点の</span><wbr><span class="nb">信号と、飛行機の</span><wbr>音が<wbr>1日中<wbr><span class="nb">続いて、とても</span><wbr>眠れない<wbr>という<wbr>ご相談でした。</span></p>
 <blockquote><span class="copy">騒音が<wbr>ほとんど<wbr>聞こえなく<wbr><span class="nb">なって、ストレスも</span><wbr><span class="nb">感じなく、とっても</span><wbr>快適に<wbr>すごせました。</span></blockquote>
-<b>福岡市<wbr>博多区 I様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、寝室の</span><wbr>腰の高さの<wbr>窓1か所</span></small>
+<b>福岡市<wbr>博多区 I様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、寝室の</span><wbr>腰の<wbr>高さの<wbr>窓1か所</span></small>
 <p><span class="copy"><span class="nb">電車だけでなく、3つの</span><wbr>音を<wbr>合わせた<wbr>ご感想です。</span><span class="copy">お引っ越しの<wbr><span class="nb">ときに、部屋を</span><wbr>元に<wbr><span class="nb">戻すため、内窓を</span><wbr>取り外しました。</span></p>
 <a class="more" href="https://f-kenzai.com/2019/03/30/2/"><span>I様のブログ記事を見る</span></a>
-</div></article>
-<article class="words"><h3>ほかの内窓から、付け替えたお宅</h3><p><span class="copy">先に<wbr>別の<wbr>内窓を<wbr><span class="nb">付けていましたが、近くの</span><wbr>線路を<wbr>通る<wbr>電車の<wbr>音に<wbr>困って<wbr>いらっしゃいました。</span></p>
-<blockquote><span class="copy">最初に<wbr><span class="nb">付けた内窓は、電車の</span><wbr>騒音が<wbr>減った<wbr>感じは<wbr>ほとんど<wbr>無かった</span><span class="copy">プラストに<wbr><span class="nb">して、明らかに違う。</span></span><span class="copy">快適になった。</span></blockquote>
+</article>
+<article class="minor words"><h3>ほかの内窓から、付け替えたお宅</h3><p class="komari"><span class="copy">先に<wbr>別の<wbr>内窓を<wbr><span class="nb">付けていましたが、近くの</span><wbr>線路を<wbr>通る<wbr>電車の<wbr>音に<wbr>困って<wbr>いらっしゃいました。</span></p><div class="photos"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/t-before.jpg" width="600" height="800" alt="熊本県 T様の窓 前の内窓"><span class="badge">前の内窓</span></button><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/t-after.jpg" width="600" height="800" alt="熊本県 T様の窓 内窓プラストに替えたあと"><span class="badge">内窓プラスト</span></button></div><div><blockquote><span class="copy">最初に<wbr><span class="nb">付けた内窓は、電車の</span><wbr>騒音が<wbr>減った<wbr>感じは<wbr>ほとんど<wbr>無かった</span><span class="copy">プラストに<wbr><span class="nb">して、明らかに違う。</span></span><span class="copy">快適になった。</span></blockquote>
 <b>熊本県 T様</b><small><span class="copy">ほかの<wbr><span class="nb">内窓から、内窓プラスト</span><wbr>＋<wbr>防音ガラス<wbr>12.8ミリへ<wbr>付け替え</span></small>
 <p><span class="copy">前の<wbr>内窓の<wbr>ガラスの<wbr>厚みが<wbr><span class="nb">分からないので、内窓だけの</span><wbr>違いとは<wbr>言えません。</span><span class="copy">ほかの<wbr><span class="nb">お宅でも、替えれば</span><wbr>同じように<wbr><span class="nb">減る、とは</span><wbr>お約束<wbr>できません。</span></p>
 <a class="more" href="https://f-kenzai.com/2016/10/19/in-t/"><span>T様のブログ記事を見る</span></a>
-</article>
+</div></article>
 
 </div></section>
 <section id="hiyo" class="chapter tint"><div class="wrap"><h2>窓1か所の費用の目安</h2>
@@ -369,13 +391,14 @@ summary{font-size:18px}
 <table class="price"><caption><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr>12.8ミリの<wbr>金額です。</span><span class="copy">工事費と<wbr>税を<wbr>含みます。</span></caption><tbody><tr><th scope="row">大きな<wbr>窓（ベランダ）</th><td>25〜40万円</td></tr><tr><th scope="row">中くらいの<wbr>窓（腰の高さ）</th><td>18〜28万円</td></tr><tr><th scope="row">小さな<wbr>窓（トイレなど）</th><td>12〜18万円</td></tr></tbody></table>
 <p><span class="copy"><span class="nb">ほかに、配送料</span><wbr>などの<wbr>諸経費が<wbr>1件<wbr><span class="nb">2万〜4万円ほど</span><wbr>かかります。</span></p>
 <p><span class="copy">電車の<wbr><span class="nb">音には、内窓プラストと</span><wbr>防音ガラス<wbr>12.8ミリの<wbr>組み合わせを<wbr>おすすめ<wbr>しています。</span><span class="copy">音は<wbr>窓の<wbr>すき間<wbr>からも<wbr><span class="nb">入ってきますし、重い</span><wbr>ガラスは<wbr>低い<wbr>音にも<wbr>揺れにくい<wbr>ためです。</span><span class="copy"><span class="nb">それでも、低い</span><wbr>ゴー<wbr>という<wbr>音を<wbr>止め<wbr>きれる<wbr>わけでは<wbr>ありません。</span></p>
+<figure class="mono"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/glass-128.jpg" width="560" height="420" alt="防音ガラス12.8ミリに定規を当てたところ"></button><figcaption><small><span class="copy">防音ガラス<wbr>12.8ミリの厚み</span></small></figcaption></figure>
 <a class="more" href="https://f-kenzai.com/lp/bouon/#tsukuri"><span>内窓プラストのつくりを見る</span></a>
 <a class="more" href="https://f-kenzai.com/lp/bouon/#hiyo"><span>ほかの内窓やガラスと比べる</span></a>
 <p><span class="copy">同じ<wbr>部屋に<wbr>ほかの<wbr>窓が<wbr><span class="nb">あると、そこからも</span><wbr>電車の<wbr>音が<wbr>入ってきます。</span><span class="copy">とても<wbr>大きな<wbr><span class="nb">窓では、12.8ミリが</span><wbr>重くて<wbr>使えない<wbr>ことが<wbr>あります。</span><span class="copy"><span class="nb">そのときは、もう少し</span><wbr>薄い<wbr>防音ガラスを<wbr>別に<wbr>お見積り<wbr><span class="nb">しますが、低い</span><wbr>音は<wbr>残りやすく<wbr>なります。</span></p>
 
-<h3>工事の前に、試せること</h3><p><span class="copy">カーテンを<wbr>防音や<wbr>遮光の<wbr>ものに<wbr><span class="nb">替えて、寝床を</span><wbr>窓から<wbr>離してみて<wbr>ください。</span><span class="copy">厚生労働省の<wbr><span class="nb">睡眠ガイドに、夜も</span><wbr>道路の<wbr>音が<wbr>入る方への<wbr>方法<wbr>として<wbr>載っています。</span><span class="copy">長崎市の<wbr>H様の<wbr><span class="nb">ように、カーテン</span><wbr>だけでは<wbr>足りない<wbr>方も<wbr>いらっしゃいます。</span></p>
+<h3>工事の前に、試せること</h3><p><span class="copy">カーテンを<wbr>防音や<wbr>遮光の<wbr>ものに<wbr><span class="nb">替えて、寝床を</span><wbr>窓から<wbr>離してみて<wbr>ください。</span><span class="copy">厚生<wbr>労働省の<wbr><span class="nb">睡眠ガイドに、夜も</span><wbr>道路の<wbr>音が<wbr>入る方への<wbr>方法<wbr>として<wbr>載っています。</span><span class="copy">長崎市の<wbr>H様の<wbr><span class="nb">ように、カーテン</span><wbr>だけでは<wbr>足りない<wbr>方も<wbr>いらっしゃいます。</span></p>
 
-<aside class="consult"><p><span class="copy">寝室の<wbr>腰の高さの<wbr>窓が<wbr><span class="nb">1つ、の</span><wbr>ように<wbr>書いて<wbr>送って<wbr><span class="nb">いただければ、概算を</span><wbr>お返事<wbr>します。</span><span class="copy">お電話でも<wbr>お受け<wbr>しています。</span></p>
+<aside class="consult"><p><span class="copy">寝室の<wbr>腰の<wbr>高さの<wbr>窓が<wbr><span class="nb">1つ、の</span><wbr>ように<wbr>書いて<wbr>送って<wbr><span class="nb">いただければ、概算を</span><wbr>お返事<wbr>します。</span><span class="copy">お電話でも<wbr>お受け<wbr>しています。</span></p>
 <div class="actions"><a class="js_gtm_line_click" data-place="hiyo" href="https://f-kenzai.com/official-line/?line_from=train_noise_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg><span>LINEで電車の音と<wbr>概算を<wbr>相談する</span></span><small><span>（写真なし・無料）</span></small></a><a class="js_gtm_tel_click" data-place="hiyo" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00）</span></small></a></div><small><span class="copy">お見積り<wbr>までは<wbr>無料で<wbr>対応<wbr><span class="nb">しますので、お気軽に</span><wbr>お問い合わせ<wbr>ください。</span></small>
 <a class="more" href="https://f-kenzai.com/lp/bouon/#nagare"><span>ご相談から工事までの流れを見る</span></a>
 </aside>
@@ -385,31 +408,31 @@ summary{font-size:18px}
 <p><span class="copy">昼の<wbr><span class="nb">現地確認では、夜の</span><wbr>貨物列車の<wbr>音を<wbr>聞けない<wbr>ことが<wbr>あります。</span><span class="copy"><span class="nb">貨物列車は、全国で</span><wbr><span class="nb">見ると、夜に</span><wbr>走ることが<wbr>多い<wbr>列車です。</span><span class="copy">まわりが<wbr>静かな<wbr><span class="nb">ぶん、同じ</span><wbr>音でも<wbr>大きく<wbr>感じる<wbr>ことが<wbr>あります。</span></p>
 <h3>電車1本分を、スマホで撮ってください</h3><p><span class="copy">気に<wbr>なる<wbr><span class="nb">時間に、電車が</span><wbr>近づいて<wbr>から<wbr>遠ざかる<wbr>までを<wbr><span class="nb">撮って、LINEで</span><wbr>送って<wbr>ください。</span><span class="copy">どこまで<wbr><span class="nb">下がるかは、動画だけでは</span><wbr>言えません。</span></p>
 <p><span class="copy">動画がなくても<wbr>大丈夫です。</span><span class="copy"><span class="nb">お電話で、どんな</span><wbr>ふうに<wbr><span class="nb">聞こえるかを、感じた</span><wbr>まま<wbr>話して<wbr>ください。</span></p>
-<h3>付ける前に、音の聞き比べ</h3><p><span class="copy"><span class="nb">熊本の方は、菊池市の</span><wbr>ショールーム<wbr> <wbr><span class="nb">マドラボ®で</span><wbr>聞き比べが<wbr>できます。</span><span class="copy">見学は<wbr><span class="nb">無料で、ご予約制です。</span></span><span class="copy"><span class="nb">福岡の方には、現地確認の</span><wbr>ときに<wbr>防音の<wbr>体感ボックスを<wbr>お持ち<wbr>します。</span></p>
+<h3>付ける前に、音の聞き比べ</h3><div class="kikikurabe"><div><p><span class="copy"><span class="nb">熊本の方は、菊池市の</span><wbr>ショールーム<wbr> <wbr><span class="nb">マドラボ®で</span><wbr>聞き比べが<wbr>できます。</span><span class="copy">見学は<wbr><span class="nb">無料で、ご予約制です。</span></span></p><figure class="mono"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/madolabo-mado.jpg" width="700" height="525" alt="マドラボ®で内窓プラストを開け閉めしているところ"></button><figcaption><small><span class="copy"><span class="nb">マドラボ®で、内窓プラストを</span><wbr>開け閉め<wbr>しているところ</span></small></figcaption></figure></div><div><p><span class="copy"><span class="nb">福岡の方には、現地確認の</span><wbr>ときに<wbr>防音の<wbr>体感ボックスを<wbr>お持ち<wbr>します。</span></p><figure class="mono"><button type="button" class="zoom" aria-haspopup="dialog"><img src="images/taikan-box.jpg" width="720" height="540" alt="防音の体感ボックスの小さな内窓プラスト"></button><figcaption><small><span class="copy">防音の<wbr>体感ボックス</span></small></figcaption></figure></div></div>
 <a class="more" href="https://f-kenzai.com/lp/bouon/#taiken"><span>マドラボ®での聞き比べを見る</span></a>
 
 </div></section>
 <section id="faq" class="chapter ruled"><div class="wrap"><h2>よくあるご質問</h2>
-<details open class="question"><summary><span>マンションでも付けられますか</span></summary><p><span class="copy">多くの<wbr>マンションで<wbr><span class="nb">付けられますが、管理組合への</span><wbr>申請が<wbr>必要な<wbr>ことが<wbr>多いです。</span><span class="copy"><span class="nb">一般には、承認までに</span><wbr>数週間<wbr>から<wbr><span class="nb">1〜2か月</span><wbr>かかる<wbr>ことも<wbr><span class="nb">あるので、先に</span><wbr>管理規約を<wbr>見ておいて<wbr>ください。</span></p>
+<details class="question"><summary><span>マンションでも付けられますか</span></summary><p><span class="copy">多くの<wbr>マンションで<wbr><span class="nb">付けられますが、管理組合への</span><wbr>申請が<wbr>必要な<wbr>ことが<wbr>多いです。</span><span class="copy"><span class="nb">一般には、承認までに</span><wbr>数週間<wbr>から<wbr><span class="nb">1〜2か月</span><wbr>かかる<wbr>ことも<wbr><span class="nb">あるので、先に</span><wbr>管理規約を<wbr>見ておいて<wbr>ください。</span></p>
 </details>
-<details open class="question"><summary><span>借りている部屋でも付けられますか</span></summary><p><span class="copy">窓の<wbr>枠に<wbr>ビスなどで<wbr><span class="nb">留めるので、大家さんか</span><wbr>管理会社の<wbr>許可が<wbr>必要です。</span><span class="copy">退去の<wbr>ときの<wbr>取り外しと<wbr><span class="nb">補修は、本来は</span><wbr>工事を<wbr>頼んだ方の<wbr>ご負担です。</span><span class="copy">どう<wbr><span class="nb">するかを、許可を</span><wbr>もらう<wbr>ときに<wbr>決めて<wbr>おいて<wbr>ください。</span></p>
+<details class="question"><summary><span>借りている部屋でも付けられますか</span></summary><p><span class="copy">窓の<wbr>枠に<wbr>ビスなどで<wbr><span class="nb">留めるので、大家さんか</span><wbr>管理会社の<wbr>許可が<wbr>必要です。</span><span class="copy">退去の<wbr>ときの<wbr>取り外しと<wbr><span class="nb">補修は、本来は</span><wbr>工事を<wbr>頼んだ方の<wbr>ご負担です。</span><span class="copy">どう<wbr><span class="nb">するかを、許可を</span><wbr>もらう<wbr>ときに<wbr>決めて<wbr>おいて<wbr>ください。</span></p>
 </details>
-<details open class="question"><summary><span>線路のそばの家を、買うか迷っています</span></summary><p><span class="copy"><span class="nb">できれば、夜と</span><wbr>早朝にも<wbr>窓を<wbr>閉めて<wbr>聞いてみて<wbr>ください。</span><span class="copy">低い<wbr>ゴー<wbr>という<wbr>音と<wbr>床の<wbr><span class="nb">揺れは、内窓を</span><wbr>付けても<wbr>残ります。</span><span class="copy">この<wbr>2つが<wbr>気に<wbr><span class="nb">ならないかを、買う</span><wbr>前に<wbr>確かめて<wbr>おいて<wbr>ください。</span></p>
+<details class="question"><summary><span>線路のそばの家を、買うか迷っています</span></summary><p><span class="copy"><span class="nb">できれば、夜と</span><wbr>早朝にも<wbr>窓を<wbr>閉めて<wbr>聞いてみて<wbr>ください。</span><span class="copy">低い<wbr>ゴー<wbr>という<wbr>音と<wbr>床の<wbr><span class="nb">揺れは、内窓を</span><wbr>付けても<wbr>残ります。</span><span class="copy">この<wbr>2つが<wbr>気に<wbr><span class="nb">ならないかを、買う</span><wbr>前に<wbr>確かめて<wbr>おいて<wbr>ください。</span></p>
 </details>
-<details open class="question"><summary><span>上の階なら、電車の音は小さいですか</span></summary><p><span class="copy">上の<wbr>階だから<wbr><span class="nb">静か、とは</span><wbr>限りません。</span><span class="copy">電車の<wbr><span class="nb">音は、斜め上へも</span><wbr>強く<wbr>出ます。</span><span class="copy">長崎市の<wbr><span class="nb">H様も、マンションの</span><wbr>10階<wbr>以上に<wbr><span class="nb">お住まいで、電車の</span><wbr>音に<wbr>悩んで<wbr>いらっしゃいました。</span></p>
+<details class="question"><summary><span>上の階なら、電車の音は小さいですか</span></summary><p><span class="copy">上の<wbr>階だから<wbr><span class="nb">静か、とは</span><wbr>限りません。</span><span class="copy">電車の<wbr><span class="nb">音は、斜め上へも</span><wbr>強く<wbr>出ます。</span><span class="copy">長崎市の<wbr><span class="nb">H様も、マンションの</span><wbr>10階<wbr>以上に<wbr><span class="nb">お住まいで、電車の</span><wbr>音に<wbr>悩んで<wbr>いらっしゃいました。</span></p>
 </details>
-<details open class="question"><summary><span>補助金は使えますか</span></summary><p><span class="copy">使える<wbr>場合が<wbr>ございます。</span><span class="copy">条件<wbr>により<wbr><span class="nb">異なりますので、調査の際に</span><wbr>ご提案<wbr>します。</span></p>
+<details class="question"><summary><span>補助金は使えますか</span></summary><p><span class="copy">使える<wbr>場合が<wbr>ございます。</span><span class="copy">条件<wbr>により<wbr><span class="nb">異なりますので、調査の際に</span><wbr>ご提案<wbr>します。</span></p>
 </details>
 </div></section>
 <section id="owari" class="chapter tint"><div class="wrap"><h2>次の電車で、試してみてください</h2>
 
 <p><span class="copy">窓を<wbr>少し<wbr><span class="nb">開けて、また</span><wbr>閉めてみて<wbr>ください。</span><span class="copy">開けると<wbr>大きく<wbr><span class="nb">なり、閉めると</span><wbr>小さく<wbr>なる<wbr><span class="nb">音は、窓から</span><wbr>入ってきて<wbr>いる<wbr>音です。</span><span class="copy">窓の<wbr>工事で<wbr><span class="nb">下げられますが、低い</span><wbr>ゴー<wbr>という<wbr><span class="nb">音は、下げきれずに</span><wbr>残ります。</span></p>
+<figure class="madoe"><div><p class="uchisoto"><span>外</span><span>部屋</span></p><svg viewBox="0 0 200 100" role="img" aria-label="上から見た窓。少し開けると、外の電車の音が部屋に大きく入る"><path class="heya" d="M112 0H200V100H112Z"/><path class="kabe" d="M98 0H112V14H98ZM98 86H112V100H98Z"/><g transform="translate(2 26) scale(.4)" fill="var(--navy)"><circle cx="15" cy="28" r="4"/><circle cx="46" cy="28" r="4"/><circle cx="72" cy="28" r="4"/><circle cx="104" cy="28" r="4"/><rect x="2" y="3" width="56" height="24" rx="4"/><path d="M61 27V3H105Q112 3 114 11L118 22Q119 27 113 27Z"/><path stroke="var(--sky)" stroke-width="7" stroke-dasharray="9 4" d="M7 12H56M66 12H110"/></g><path class="nami" d="M62 24q7 9 0 18M73 18q12 15 0 30M84 12q17 21 0 42"/><path class="shoji" d="M102 48V86M108 50V86"/><path class="nami" d="M126 24q7 9 0 18M137 18q12 15 0 30M148 12q17 21 0 42"/></svg><b><span class="nb">開けると、大きくなる</span></b></div><div><p class="uchisoto"><span>外</span><span>部屋</span></p><svg viewBox="0 0 200 100" role="img" aria-label="上から見た窓。閉めると、部屋に入る電車の音が小さくなる"><path class="heya" d="M112 0H200V100H112Z"/><path class="kabe" d="M98 0H112V14H98ZM98 86H112V100H98Z"/><g transform="translate(2 26) scale(.4)" fill="var(--navy)"><circle cx="15" cy="28" r="4"/><circle cx="46" cy="28" r="4"/><circle cx="72" cy="28" r="4"/><circle cx="104" cy="28" r="4"/><rect x="2" y="3" width="56" height="24" rx="4"/><path d="M61 27V3H105Q112 3 114 11L118 22Q119 27 113 27Z"/><path stroke="var(--sky)" stroke-width="7" stroke-dasharray="9 4" d="M7 12H56M66 12H110"/></g><path class="nami" d="M62 24q7 9 0 18M73 18q12 15 0 30M84 12q17 21 0 42"/><path class="shoji" d="M102 14V52M108 48V86"/><path class="nami" d="M126 27q5 6 0 12"/></svg><b><span class="nb">閉めると、小さくなる</span></b></div></figure>
 <strong><span class="copy">閉めても<wbr>耳に<wbr>残る<wbr><span class="nb">音を、1行だけ</span><wbr>送って<wbr>ください。</span></strong><p><span class="copy"><span class="nb">ゴー、キーン、カンカンのような</span><wbr>書き方で<wbr>伝わります。</span></p>
 
 <div class="examples"><h3>LINEの書き方の例</h3><div><h4>朝の踏切の音が気になるとき</h4><p><span class="copy">踏切の<wbr>すぐ<wbr>そばの<wbr>戸建てです。</span><span class="copy">朝<wbr><span class="nb">早くから、カンカン</span><wbr>という<wbr>音で<wbr>目が<wbr>覚めます。</span><span class="copy">寝室の<wbr>窓<wbr><span class="nb">1か所で、いくら</span><wbr>くらい<wbr>ですか。</span></p>
 </div><div><h4>夜中の貨物列車が気になるとき</h4><p><span class="copy">線路沿いの<wbr>マンションです。</span><span class="copy">夜中の<wbr><span class="nb">貨物列車の、ゴー</span><wbr>という<wbr>音が<wbr>気に<wbr>なります。</span><span class="copy">窓の<wbr><span class="nb">工事で、どこまで</span><wbr>下がりますか。</span></p>
 </div></div>
-<p><span class="copy"><span class="nb">このまま、まね</span><wbr>して<wbr>送って<wbr>いただいて<wbr>大丈夫です。</span></p>
 <div class="actions"><a class="js_gtm_line_click" data-place="closing" href="https://f-kenzai.com/official-line/?line_from=train_noise_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEで電車の音を相談する</span><small><span>（写真なし・無料）</span></small></a><a class="js_gtm_tel_click" data-place="closing" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00、日・祝休み）</span></small></a></div><p><span class="copy">LINEは<wbr>24時間<wbr>受け付けて<wbr>います。</span><span class="copy">営業<wbr>時間内<wbr>なら<wbr><span class="nb">当日中、夜間や</span><wbr>お休みの<wbr>日は<wbr>翌営業日<wbr>以降に<wbr>お返事<wbr>します。</span></p>
 <p><span class="copy">お名前や<wbr>番地は<wbr>要りません。</span><span class="copy">お住まいは<wbr>市町村<wbr>までで<wbr>大丈夫です。</span></p>
 <p><span class="copy">写真で<wbr>確認は<wbr>無料です。</span><span class="copy">正確な<wbr><span class="nb">ご提案は、現地確認の</span><wbr>あとに<wbr>なります。</span></p>
@@ -423,7 +446,7 @@ summary{font-size:18px}
 <nav class="sticky"><a class="js_gtm_tel_click" data-place="bar" href="tel:0120914180"><span>電話相談</span><small id="bar-tel-note"><span>8〜17時（日祝休）</span></small></a><a class="js_gtm_line_click" data-place="bar" href="https://f-kenzai.com/official-line/?line_from=train_noise_lp"><span>LINEで電車の音の相談・概算</span><small id="bar-line-note"><span>写真なしOK・24時間受付</span></small></a></nav>
 <div class="pc-line"><a class="pc_qr js_gtm_line_click" data-place="pc_qr" href="https://f-kenzai.com/official-line/?line_from=train_noise_lp"><span><span class="wide">スマホで</span>LINE電車の音の相談</span><img src="images/line-qr.png" width="164" height="164" alt="LINE相談用QRコード"><small><span>写真なしOK・<span>お名前や番地は不要</span></span></small><span>24時間受付</span></a>
 <a class="js_gtm_tel_click" data-place="pc_tel" href="tel:0120914180" aria-label="電話相談 0120-914-180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg><span class="wide">0120-914-180</span></span></a></div>
-<dialog class="viewer" aria-label="写真"><button type="button" aria-label="閉じる"><span aria-hidden="true"></span></button></dialog>
+<dialog class="viewer" aria-label="写真・動画"><button type="button" aria-label="閉じる"><span aria-hidden="true"></span></button></dialog>
 <script>
 const chart=document.querySelector('.chart'),buttons=chart.querySelectorAll('button');
 buttons.forEach((button,i)=>button.onclick=()=>{
@@ -442,6 +465,19 @@ if(typeof viewer.showModal==='function'){
     button.addEventListener('click',()=>{
       const photo=button.querySelector('img').cloneNode();
       display(photo,photo.alt);
+    });
+  });
+  document.querySelectorAll('.movie a').forEach(link=>{
+    link.setAttribute('aria-haspopup','dialog');
+    link.addEventListener('click',event=>{
+      if(event.ctrlKey||event.shiftKey||event.altKey||event.metaKey||event.button!==0)return;
+      const frame=document.createElement('iframe');
+      frame.title=link.textContent.trim();
+      frame.allow='autoplay; fullscreen; picture-in-picture';
+      frame.referrerPolicy='strict-origin-when-cross-origin';
+      frame.src='https://www.youtube-nocookie.com/embed/'+new URL(link.href).searchParams.get('v')+'?autoplay=1&rel=0';
+      display(frame,frame.title);
+      event.preventDefault();
     });
   });
   viewer.addEventListener('click',()=>viewer.close());
