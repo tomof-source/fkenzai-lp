@@ -7,5 +7,6 @@
   "truck-noise": { "publish": false, "index": false },
   "piano": { "publish": false, "index": false },
   "demado": { "publish": false, "index": false },
-  "train-noise": { "publish": false, "index": false }
+  "train-noise": { "publish": false, "index": false },
+  "park-school": { "publish": false, "index": false }
 }
