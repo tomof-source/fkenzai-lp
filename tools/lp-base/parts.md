@@ -34,11 +34,12 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 
 |class|使いどころ|変えてよい所|保つ所|
 |---|---|---|---|
-|.wrap / .mast / .jump|ヘッダー|社名と章へのリンク|div.jump 内に「音別の効果」#oto と「プラストの特長」#plast。360pxでも1行、リンク高44px以上。nav は追従バー専用|
+|.wrap / .mast|ヘッダー|社名|右上に章へのリンクは置かない。章へのリンクは .mokuji にまとめる。nav は追従バー専用|
+|.mokuji|目次|章の短い名前とリンク|最初の画面のLINEと電話のボタンのすぐ下。h3 の「目次」と、a を並べた div。899px以下は2列、900px以上は5列。1項目は7文字まで（320pxで1行に収めるため）。リンク高44px以上|
 |.opening / .hero / .lead / .intro|最初の写真と導入|地域・題・写真・本文|.hero 内の .lead に小見出しを含む h1 を1つ、拡大できる figure、.intro を置く。スマホは写真を画面幅いっぱいに表示する。写真直下の青地の figcaption に声とお名前をまとめ、全体を #jirei へのリンクにする。PCは写真と声を右列に置く|
 |.copy / .nb / .unit|改行|原稿に合わせた区切り|改行は句点だけ。1文を .copy で囲み、どの幅でも1文ごとに行を改める。読点では折らない。1行に入らない文は右端まで続ける。そのとき読点が行の終わりに来ないように、読点の前後の語を .nb でひとまとまりにする。word-break:keep-all と wbr で、語の途中（ガラ｜ス、お｜返事、12.8｜ミリ）では切らない。最後の行は4文字以上残す。text-wrap の balance や pretty は使わない（行が短くなる）。本文は palt で字間を詰める。題と見出しは1行に収める。10〜15dB のような数の範囲は .nb。.unit は h1 だけに使う|
 |.result / .proof|数字の説明、実績の札|根拠のある数字・説明|数字に条件を添える。札は3つ|
-|.actions / .invitation / .guide|冒頭と末尾の連絡先|案内と注記|冒頭は題、左上に .badge を重ねた写真と声、本文、LINEと電話、写真不要の説明、.result、.proof、.fork の順。700px以上はボタンの右に説明。電話は白地に濃青枠|
+|.actions / .invitation|冒頭と末尾の連絡先|案内と注記|冒頭は題、左上に .badge を重ねた写真と声、本文、LINEと電話、.mokuji、.result、.proof、.fork の順。700px以上はボタンを横に2つ並べる。電話は白地に濃青枠|
 |.fork|読者別の入口|章へのリンク|699px以下は縦に1列、700px以上は2列。初めての方は #oto、比較中の方は #plast|
 |.js_gtm_line_click|LINEの全リンク|各LPのline_from|計測class、案内ページのURL、緑地に白文字|
 |.js_gtm_tel_click|電話の全リンク|受付時間の表記|計測class、tel:0120914180|
@@ -75,7 +76,9 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 - nav.sticky は1つだけ。699px以下で電話とLINEを 1fr 2.1fr に並べる。各2行で small のIDは bar-tel-note と bar-line-note。updateHours() は日本時間の日曜と17時以上・8時未満を時間外とし、初回、30秒ごと、表示復帰時に見直す。updateBar() は #closing .actions が見えたらバーを隠す。
 - .pc-line.js_gtm_line_click.pc_qr は700px以上で右下に固定。1280px以上は幅200pxの札に images/line-qr.png を164px角で載せ、本文の右の余白に収める。700〜1279pxはQRを出さず、画面の下端に付けた高さ44pxの1行の札にして、本文に重なる面を小さくする。QRは150px角より小さくすると読めないことがある。updateBar() で #closing が見えたら hidden にする。
 - #oto では1行の相談と返信時期、#hiyo では概算と現地確認の条件を伝える。#closing は .examples に「LINEの書き方の例」の見出しと2つの吹き出しを置き、すぐ下に .actions を続ける。実際の声には blockquote を使い、記入例と区別する。
-- #hiyo の費用表の直後に諸経費と1か所の工事の説明、他社仕様の注記を置く。#glass では .types にガラス3種を並べ、狭い画面では縦にする。試験の数字を比べる表は載せない。補助金はよくあるご質問で1回だけ、調査の際にご提案すると伝える。
+- #hiyo の費用表の直後に諸経費と1か所の工事の説明、他社仕様の注記を置く。#glass では .types にガラス3種を並べ、狭い画面では縦にする。試験の数字を比べる表は載せない。補助金の条件は、よくあるご質問で、調査の際にご提案すると伝える。
+- #hiyo の違いの説明のあとに .makers。h4、.spec（行が商品、列が防音効果・12.8ミリの防音ガラス・質感。自社の行に .me）の順。6角形の図と、表の下の補足は付けない。画像の貼り付けにしない。
+- #nagare の1には .rei。送ってもらう写真の撮り方の例を2枚（窓の全体、窓枠の奥行き）横に並べ、奥行きは .mark の矢印で示す。補足の文は付けない。
 - .movie の a は https://www.youtube.com/watch?v=動画ID、target="_blank"、rel="noopener"。JavaScriptなしでもリンクで開く。防音の動画は movie-oto.jpg と 9N9CLlM-CzM、movie-hikaku.jpg と 7o4YZfyc-o0 の組み合わせ。
 - 通常のクリック時だけ .viewer に iframe を作り、https://www.youtube-nocookie.com/embed/動画ID?autoplay=1&rel=0 を読み込む。iframe の referrerPolicy は strict-origin-when-cross-origin にする（無いとエラー153で再生できないことがある）。手元のファイルを直接開いたときは再生できないので、サーバー経由で確かめる。表紙は手元の画像を使い、事前接続しない。閉じるボタン、背景、Esc で閉じたらメディアを取り除く。写真の button は同じ dialog に img を複製する。
 - #jirei は写真を常時表示し、本文の上に施工前後を左右に並べる。スマホは左右の余白まで広げ、PCは左に写真、右に文を並べる。#jirei2 の工事内容では施設名と敬称をまとめて .nb で囲む。#jirei2 の子どもの声は article に id="otomore"。#oto の .out から移動した際は見出し、写真、声を順に読める。.photos button::before だけで左上に施工前（半透明の濃灰）と施工後（--blue）を表示。右下は拡大の＋、矢印は2枚の間に置く。
@@ -84,7 +87,7 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 
 - #plast の最初は #tsukuri.catalog。面の密着、ガラスと膜、採寸の順に .feature を置く。最初の .plates は catalog-waku、plast-uewaku、plast-shitawaku、次は glass-128、catalog-rail。スマホは各1枚を本文幅いっぱいに示す。説明は太字の題と文。理由2の末尾は a.more で #glass へつなぐ。
 - 上下枠の .mark は写真と同じ 1000×750 の座標系を持つインラインSVG。上の白いクッション材2か所、下の溝の気密材4か所を丸と線で指す。写真の切り抜きはしない。.measure は窓1つに幅の上・中・下、高さの左・中・右を示す。数字や余分な部品は描かない。各図に role="img" と aria-label を付ける。
-- 採寸の次は .queries に details.question 3つ。枠の色だけは開いておき、.iro にカタログの色見本を3枚並べて、色の名前を添える。写真の下に注記は付けない。そのあとに導入秘話の h3、本文、.journey。断りの電話、自宅で試したい気持ち、例外の内諾をそれぞれ strong で強調する。.scene は白地、左の青い線、番号付きの h4、本文、必要なら figure の順。自宅と認定時の写真はスマホで本文の下、700px以上は右側に置く。
+- 採寸の次は .colors。枠の色は質問にせず、商品の案内としていつも見せる。h3、.iro（カタログの色見本3枚と色の名前）、選べない色の1文の順。写真の下に注記は付けない。その次が .queries で、details.question 2つ。そのあとに導入秘話の h3、本文、.journey。断りの電話、自宅で試したい気持ち、例外の内諾をそれぞれ strong で強調する。.scene は白地、左の青い線、番号付きの h4、本文、必要なら figure の順。自宅と認定時の写真はスマホで本文の下、700px以上は右側に置く。
 - 両部品の figure は button（type="button"、aria-haspopup="dialog"）内の img と、直後の figcaption で構成する。画像は images/ から読み、alt と実寸の width・height を付けて全体を表示する。既存の .viewer で拡大し、本文と説明は常に表示する。
 - 専用の指定は #plast と #hiyo の中に限定する。別の章へ移す場合は対応するCSSの章IDも合わせる。
 
