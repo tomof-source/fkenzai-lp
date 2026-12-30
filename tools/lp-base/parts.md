@@ -77,7 +77,7 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 - .pc-line.js_gtm_line_click.pc_qr は700px以上で右下に固定。1280px以上は幅200pxの札に images/line-qr.png を164px角で載せ、本文の右の余白に収める。700〜1279pxはQRを出さず、画面の下端に付けた高さ44pxの1行の札にして、本文に重なる面を小さくする。QRは150px角より小さくすると読めないことがある。updateBar() で #closing が見えたら hidden にする。
 - #oto では1行の相談と返信時期、#hiyo では概算と現地確認の条件を伝える。#closing は .examples に「LINEの書き方の例」の見出しと2つの吹き出しを置き、すぐ下に .actions を続ける。実際の声には blockquote を使い、記入例と区別する。
 - #hiyo の費用表の直後に諸経費と1か所の工事の説明、他社仕様の注記を置く。#glass では .types にガラス3種を並べ、狭い画面では縦にする。試験の数字を比べる表は載せない。補助金の条件は、よくあるご質問で、調査の際にご提案すると伝える。
-- #hiyo の違いの説明のあとに .makers。h4、.spec（行が商品、列が防音効果・12.8ミリの防音ガラス・質感。自社の行に .me）、.radar（商品ごとの6角形の図。スマホは2列、900px以上は4列。インラインSVGで、段は3つ、aria-label に段の数字を書く）、small の順。small は、自社から見た目安であることと、価格の向きだけにする。画像の貼り付けにしない。
+- #hiyo の違いの説明のあとに .makers。h4、.spec（行が商品、列が防音効果・12.8ミリの防音ガラス・質感。自社の行に .me）の順。6角形の図と、表の下の補足は付けない。画像の貼り付けにしない。
 - #nagare の1には .rei。送ってもらう写真の撮り方の例を2枚（窓の全体、窓枠の奥行き）横に並べ、奥行きは .mark の矢印で示す。補足の文は付けない。
 - .movie の a は https://www.youtube.com/watch?v=動画ID、target="_blank"、rel="noopener"。JavaScriptなしでもリンクで開く。防音の動画は movie-oto.jpg と 9N9CLlM-CzM、movie-hikaku.jpg と 7o4YZfyc-o0 の組み合わせ。
 - 通常のクリック時だけ .viewer に iframe を作り、https://www.youtube-nocookie.com/embed/動画ID?autoplay=1&rel=0 を読み込む。iframe の referrerPolicy は strict-origin-when-cross-origin にする（無いとエラー153で再生できないことがある）。手元のファイルを直接開いたときは再生できないので、サーバー経由で確かめる。表紙は手元の画像を使い、事前接続しない。閉じるボタン、背景、Esc で閉じたらメディアを取り除く。写真の button は同じ dialog に img を複製する。
