@@ -216,7 +216,9 @@ html:has(dialog[open]){overflow:hidden}
 #iriguchi .answer h3{font-size:var(--fs21);color:var(--navy);border-left:var(--s5) solid var(--green);padding-left:var(--s10);margin-bottom:var(--s4)}
 
 
-.vent{border-top:1px solid var(--gray);margin-top:var(--s24);padding-top:var(--s24);display:flex;align-items:center;gap:var(--s10)}
+.vent{border-top:1px solid var(--gray);margin-top:var(--s24);padding-top:var(--s24);display:grid;gap:var(--s12)}
+.vent img{display:block;width:100%;max-width:360px;height:auto}
+@media(min-width:700px){.vent{grid-template-columns:300px 1fr;align-items:center;gap:var(--s24)}}
 .out{margin-top:var(--s24);border-left:4px solid var(--green);padding-left:var(--s12);color:var(--navy)}
 
 
@@ -374,8 +376,6 @@ table{margin:var(--s20) 0}
  blockquote{font-size:clamp(15px,4.1vw,16px);padding-inline:var(--s14)}
  ol li{gap:var(--s10)}
  ol li .ic{width:40px}
- .vent{gap:var(--s8)}
- .vent .ic{width:30px}
  .lead figure{margin:var(--s20) calc(-1 * var(--edge))}
  .lead figcaption{margin-left:var(--edge)}
  .proof div:first-child strong{font-size:var(--fs16)}
@@ -536,7 +536,7 @@ table{margin:var(--s20) 0}
 <a class="more" href="#tsukuri">内窓プラストのつくりを見る</a>
 </div><div class="options"><h3>音の対策は、大きく3つあります</h3><div><h4>防音カーテン、すき間テープ</h4><div class="cost"><b>数千円〜数万円</b>くらい</div><p><span class="copy">防音<wbr><span class="nb">カーテンは、高めの</span><wbr>音を<wbr>やわらげて<wbr>くれます。</span><span class="copy">車や<wbr>電車の<wbr>低い<wbr><span class="nb">音には、あまり</span><wbr>効きません。</span></p><p><span class="copy">すき間<wbr><span class="nb">テープは、すき間</span><wbr>から<wbr>入る<wbr>音を<wbr>手軽に<wbr>減らせます。</span><span class="copy"><span class="nb">ただ、厚すぎる</span><wbr>テープを<wbr><span class="nb">貼ると、窓が</span><wbr><span class="nb">閉まりきらず、鍵が</span><wbr>かかりにくく<wbr>なることが<wbr>あります。</span></p></div>
 <div><h4>他社の内窓＋断熱のペアガラス</h4><div class="cost">大きな窓で<b><span class="nb">10〜17万円</span></b><br>腰の高さの窓で<b><span class="nb">6〜10万円</span></b></div><p><span class="copy">寒さや<wbr>結露で<wbr>困って<wbr>いる方に<wbr>向いています。</span><span class="copy"><span class="nb">ペアガラスは、あいだに</span><wbr>空気を<wbr>はさんだ<wbr>2枚組の<wbr>ガラスです。</span></p><p><span class="copy">音も<wbr>下がり<wbr><span class="nb">ますが、低めの</span><wbr><span class="nb">音は、同じ</span><wbr>厚みの<wbr>1枚ガラス<wbr>より<wbr>通しやすい<wbr>ことが<wbr>あります。</span><span class="copy">あいだの<wbr>空気が<wbr>バネの<wbr>ように<wbr><span class="nb">働いて、2枚の</span><wbr>ガラスが<wbr>一緒に<wbr>揺れる<wbr>ためです。</span></p></div>
-<div><h4>内窓プラスト＋防音ガラス12.8ミリ</h4><div class="cost">大きな窓で<b><span class="nb">25〜40万円</span></b><br>腰の高さの窓で<b><span class="nb">18〜28万円</span></b></div><p><span class="copy">音を<wbr><span class="nb">下げるのが、いちばんの</span><wbr>目的の方に<wbr>向いています。</span><span class="copy">すき間を<wbr>小さく<wbr><span class="nb">して、重い</span><wbr><span class="nb">ガラスと、あいだの</span><wbr>膜で<wbr>音を<wbr>抑えます。</span></p><p><span class="copy">二重<wbr>窓に<wbr>したのに<wbr>音が<wbr><span class="nb">残って、もう一度</span><wbr>やり直す。</span><span class="copy">そういう<wbr>二度<wbr>手間を<wbr>減らせます。</span></p></div></div><small>金額には<wbr><span class="nb">工事費と税を含む、諸経費は別途</span></small><div class="vent"><svg class="ic" role="img" aria-label="壁の丸い換気口から、音が入ってくる様子" viewBox="0 0 48 48"><circle class="f" cx="18" cy="24" r="15"/><path d="M8 17h20M5.500 24h25M8 31h20"/><path stroke="var(--green)" d="M37 18q5 6 0 12M42 14q8 10 0 20"/></svg><p><span class="copy">窓を<wbr>二重に<wbr><span class="nb">しても、換気扇や</span><wbr>給気口から<wbr>回り込む<wbr>音は<wbr>残ります。</span><span class="copy">換気口の<wbr>ほうから<wbr>聞こえる<wbr><span class="nb">ときは、その</span><wbr>写真も<wbr>一緒に<wbr>送って<wbr>ください。</span></p></div>
+<div><h4>内窓プラスト＋防音ガラス12.8ミリ</h4><div class="cost">大きな窓で<b><span class="nb">25〜40万円</span></b><br>腰の高さの窓で<b><span class="nb">18〜28万円</span></b></div><p><span class="copy">音を<wbr><span class="nb">下げるのが、いちばんの</span><wbr>目的の方に<wbr>向いています。</span><span class="copy">すき間を<wbr>小さく<wbr><span class="nb">して、重い</span><wbr><span class="nb">ガラスと、あいだの</span><wbr>膜で<wbr>音を<wbr>抑えます。</span></p><p><span class="copy">二重<wbr>窓に<wbr>したのに<wbr>音が<wbr><span class="nb">残って、もう一度</span><wbr>やり直す。</span><span class="copy">そういう<wbr>二度<wbr>手間を<wbr>減らせます。</span></p></div></div><small>金額には<wbr><span class="nb">工事費と税を含む、諸経費は別途</span></small><div class="vent"><img src="images/kankiko.jpg" alt="窓の横の壁に付いている、丸い換気口" width="1000" height="750" loading="lazy"><p><span class="copy">窓を<wbr>二重に<wbr><span class="nb">しても、換気扇や</span><wbr>給気口から<wbr>回り込む<wbr>音は<wbr>残ります。</span><span class="copy">換気口の<wbr>ほうから<wbr>聞こえる<wbr><span class="nb">ときは、その</span><wbr>写真も<wbr>一緒に<wbr>送って<wbr>ください。</span></p></div>
 </div></section>
 <section class="chapter" id="oto"><div class="wrap"><h2>どんな音が気になっていますか</h2>
 <p><span class="copy">同じ内窓を<wbr><span class="nb">付けても、音の</span><wbr>種類で<wbr>結果は<wbr>変わります。</span><span class="copy">気に<wbr>なって<wbr>いる<wbr>音が<wbr>どこに<wbr><span class="nb">入るか、見てみて</span><wbr>ください。</span></p>
