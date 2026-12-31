@@ -12,7 +12,7 @@ LPを1本足すとき
 1．lp/フォルダ名/index.html を作る。track.js は lp/bouon/ から写す（lp/shade/ の物は写さない。いまの /shade/ と同じ広告と解析のタグが入っているため）
 2．head に、検索に出さない設定（noindex, nofollow）、正式なURL、track.js を入れる
 3．電話のリンクに js_gtm_tel_click、LINEのリンクに js_gtm_line_click の印（class）を付ける
-4．LINEは https://f-kenzai.com/official-line/?line_from=◯◯_lp を使う。◯◯はLPごとに変える
+4．LINEは https://f-kenzai.com/official-line/?line_from=◯◯_lp を使う。◯◯は、フォルダ名のハイフンを下線に替えた物（例 train-noise なら train_noise_lp）
 5．いまのLP・ホームページ・内窓プラスト専用サイトと、内容が重ならないかを確かめる
 6．lp/publish.json に、publish も index も false で足す
 

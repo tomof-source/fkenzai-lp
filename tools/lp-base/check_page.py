@@ -159,51 +159,56 @@ with sync_playwright() as p:
     c, g = page(390, java_script_enabled=False); g.goto(URL); off = g.evaluate(MIERU); c.close()
     for x in sorted({x for x in on if len(x) > 3} - set(off)): add(ng, f'JavaScriptが動かないと見えない文：{x[:40]}')
 
-    # 下のバーの時間外の表示（月〜土 8〜17時が受付。見る人の端末の時刻帯に引きずられないか）
+    # 下のバーの時間外の表示（月〜土 8〜17時が受付。見る人の端末の時刻帯に引きずられないか）。試す日は、祝日も会社の休みも無い6月の週
     if 'id="bar-tel-note"' in html:
         jst = dt.timezone(dt.timedelta(hours=9))
         for tz in ('Asia/Tokyo', 'America/New_York'):
-            for name, t, night in (('月7:59', (2026, 12, 28, 7, 59), 1), ('月8:00', (2026, 12, 28, 8, 0), 0), ('月16:59', (2026, 12, 28, 16, 59), 0),
-                                   ('月17:00', (2026, 12, 28, 17, 0), 1), ('土10:00', (2026, 12, 26, 10, 0), 0), ('日10:00', (2026, 12, 27, 10, 0), 1)):
+            for name, t, night in (('月7:59', (2027, 6, 7, 7, 59), 1), ('月8:00', (2027, 6, 7, 8, 0), 0), ('月16:59', (2027, 6, 7, 16, 59), 0),
+                                   ('月17:00', (2027, 6, 7, 17, 0), 1), ('土10:00', (2027, 6, 5, 10, 0), 0), ('日10:00', (2027, 6, 6, 10, 0), 1)):
                 c, g = page(390, timezone_id=tz)
                 g.clock.install(time=dt.datetime(*t, tzinfo=jst)); g.goto(URL); g.wait_for_timeout(80)
                 if ('時間外' in g.inner_text('#bar-tel-note')) != bool(night): add(ng, f'受付時間外の表示が違う：{name}（端末の時刻帯 {tz}）')
                 c.close()
+        if 'YASUMI' not in html: add(warn, '休みの日の一覧（YASUMI）が無い。祝日と年末年始に、受付中と出る。parts.md の形で足す')
     else: add(warn, '下のバーに、受付時間外の表示が無い')
     b.close()
 
 # HTMLの中身
 body = re.sub(r'<(script|style)\b[\s\S]*?</\1>|<!--[\s\S]*?-->', '', html[html.index('<body'):])
 text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', body))
-own = re.sub(r'<[^>]+>', '', re.sub(r'<blockquote[\s\S]*?</blockquote>', '', body))  # お客様の声は、原文のままなので外す
 if len(re.findall(r'<h1\b', body)) != 1: add(ng, 'h1 が1つではない')
 if html.count('name="robots"') != 1: add(ng, '検索の設定（robots）が1つではない')
 for t in re.findall(r'<img\b[^>]*>', body):
     if not re.search(r'\balt="', t): add(ng, f'写真に説明（alt）が無い：{t[:80]}')
-for x in ('無料診断', '見立て', '九州プラスト', '結論です', 'ポイントは', 'いかがでしょうか', 'いかがでしたか', 'ですね', '…', '・・・', '圧倒的'):
-    if x in own: add(ng, f'使わない言葉：{x}')
-for m in re.finditer('九州唯一', text):
-    if not re.match('九州唯一の推奨施工店', text[m.start():]) or '内窓プラスト' not in text[max(0, m.start() - 30):m.start()]: add(ng, f'九州唯一 は「内窓プラスト」の「九州唯一の推奨施工店」の形だけで使う：{text[max(0, m.start() - 12):m.end() + 8]}')
 for k, x in (('class="[^"]*pc_qr', 'パソコンの札（pc_qr）'), ('<nav\\b[^>]*sticky', '下のバー（nav.sticky）')):
     if not re.search(k, body): add(ng, f'{x}が無い')
-if re.search('なんです(?!か)', own): add(ng, '使わない言葉：なんです')
-for m in re.finditer(r'九州(?:\s*(?:No|NO|no)[.．]?\s*[1１]|ナンバー\s?(?:ワン|1)|で?の?\s*[1１一]位|(?:で|の)?(?:(?:いちばん|一番)(?![寒暑南北東西高低古雪雨早遅])|最多|随一)|一(?![円部帯律緒])|トップ)', text):
-    if '施工実績' not in text[max(0, m.start() - 8):m.start()]: add(ng, f'九州No.1 の前に、施工実績 が無い：{' '.join(text[max(0, m.start() - 12):m.end() + 4].split())}')
 import kimari
-for m, x in kimari.page(html): add(ng if m == '×' else warn, x)
-osoi = [t for t in re.findall(r'<img\b[^>]*>', body)[1:] if 'loading="lazy"' not in t]
-if osoi: add(warn, f'後から読み込む印（loading="lazy"）の無い写真が{len(osoi)}枚ある（最初の写真だけは付けない）')
+own = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', kimari.koe_nuki(body)))  # お客様の声は、原文のままなので外す
+for m, x in [*kimari.page(html), *kimari.iikiri(own, text)]: add(ng if m == '×' else warn, x)
+osoi = [t for t in re.findall(r'<img\b[^>]*>', body)[1:] if 'loading="lazy"' not in t and 'line-qr' not in t]  # 狭い幅で隠れるQRに付けると、読み込まれない
+if osoi: add(warn, f'後から読み込む印（loading="lazy"）の無い写真が{len(osoi)}枚ある（最初の写真とQRには付けない）')
+if any('line-qr' in t and 'loading="lazy"' in t for t in re.findall(r'<img\b[^>]*>', body)): add(warn, '札のQR（line-qr.png）に、後から読み込む印（loading="lazy"）がある。狭い幅で隠れていて、読み込まれないので外す')
+
+
+def yomu(raw, iro):
+    """画像の中身を読む。空か、読めない中身なら None"""
+    import cv2
+    import numpy as np
+    return cv2.imdecode(np.frombuffer(raw, np.uint8), iro) if raw else None
+
+
 if not WEB:
     try:
         import cv2
         import numpy as np
         for x in sorted(set(re.findall(r'<img\b[^>]*src="(images/[^"?]+)', body))):
             f = FILE.parent / x
-            pic = cv2.imdecode(np.frombuffer(f.read_bytes(), np.uint8), cv2.IMREAD_GRAYSCALE) if f.is_file() and 'line-qr' not in x else None
-            if pic is not None and np.bincount(pic.ravel()).max() >= pic.size * .9: add(ng, f'仮の写真（1色）のまま：{x}')
+            pic = yomu(f.read_bytes(), cv2.IMREAD_GRAYSCALE) if f.is_file() and 'line-qr' not in x else None
+            if pic is None: continue
+            kazu = np.bincount(pic.ravel(), minlength=256); hiro = kazu.max() / pic.size
+            if hiro >= .995 or hiro >= .9 and kazu.argmax() < 240: add(ng, f'仮の写真（1色）のまま：{x}')
+            elif hiro >= .9: add(warn, f'ほとんど白の画像。図ならよい。仮の写真なら替える：{x}')
     except ImportError: add(warn, '仮の写真を調べられなかった（opencv-python が無い）')
-for x in ('絶対', '最高', '必ず', '完全', '「', '全国1位', 'No.1'):
-    if n := own.count(x): add(warn, f'言い切りや決まりのある言葉：{x} が{n}か所（根拠と文脈を見る）')
 place = lambda k: [re.search(r'data-place="([^"]+)"', t) for t in re.findall(rf'<a\b[^>]*{k}[^>]*>', body)]
 for name, k in (('LINE', 'js_gtm_line_click'), ('電話', 'js_gtm_tel_click')):
     q = place(k); d = [x[1] for x in q if x]
@@ -230,14 +235,13 @@ if fuda and not qr: add(ng, 'パソコンの札に、QRの画像が無い')
 if qr:
     try:
         import cv2
-        import numpy as np
         import urllib.parse
         import urllib.request
         if not WEB and og and (o := FILE.parent / 'images' / og[1].split('/')[-1]).is_file():
-            big = cv2.imdecode(np.frombuffer(o.read_bytes(), np.uint8), cv2.IMREAD_COLOR)
+            big = yomu(o.read_bytes(), cv2.IMREAD_COLOR)
             if big is None or big.shape[:2] != (630, 1200): add(ng, f'共有の画像が、横1200・縦630ではない：{"読めない" if big is None else big.shape[1::-1]}')
         raw = urllib.request.urlopen(urllib.parse.urljoin(URL, qr[1])).read()
-        pic = cv2.imdecode(np.frombuffer(raw, np.uint8), cv2.IMREAD_COLOR)
+        pic = yomu(raw, cv2.IMREAD_COLOR)
         to = next((t for z in (1, .5, 2) if (t := cv2.QRCodeDetector().detectAndDecode(cv2.resize(pic, None, fx=z, fy=z))[0])), '') if pic is not None else ''
         mark = SLUG.replace('-', '_') + '_lp'
         print('札のQRの飛び先', to or '（読み取れない）')

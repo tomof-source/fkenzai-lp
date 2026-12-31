@@ -8,7 +8,8 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 
 - 章の並びは LP共通の作り方.md の4。ここには書かない。
 - 章の id は、中身がどの商品でも、土台の名前のまま使う。1から順に、opening、iriguchi、oto、jirei、plast、hiyo、jirei2、fit、taiken、nagare、faq、closing（opening だけは class）。見た目の指定と下のバーの動きが、この名前を見ているため。外した章の id は使わない。closing は必ず残す。
-- 淡青の .tint と、境目の .ruled は、同じ色の章が続かないように付ける。代表の言葉は白い章の中で .owner の背景を淡青にする。
+- 地の色は、章の並びが変わっても、白と淡青（.tint）を交互にする。淡青は続けない。白が続く所は、あとの章に .ruled を付けて罫線で分ける。最後の #closing は淡青。.consult は淡青の箱なので、淡青の章に置くときは箱の背景を白にする。
+- 代表の言葉は白い章の中で .owner の背景を淡青にする。
 - 文章と順番は原稿.md を正本とする。編集用の目印や指示は出さない。
 - 画像は index.html と同じ階層の images/、track.js も同じ階層に置く。
 
@@ -59,6 +60,10 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 |.limits|注意点のdl|項目と理由|dtとddの組|
 |.owner / .award|代表紹介・実績|写真と確認済みの情報|本人の言葉、受賞年|
 |.steps / .ic|工事までのol、絵|項目数・順序・自作SVG|番号と手順の一致、装飾用SVGのaria-hidden|
+|.options / .cost|ほかの対策との比べ|対策の数、名前、費用|3つまで。すすめる対策を青枠で強調し、金額は .cost に入れる。青枠は最後の箱に付く。下の文は、金額に何が入るかの1行だけ|
+|.vent|その商品では直らない別の原因|写真と文|罫線の下に写真（4:3）と文。スマホは写真、文の順、700px以上は横に並べる。写真の下に注記は付けない|
+|.plates|.feature の中の写真の並び|写真と説明の数|スマホは各1枚を本文幅いっぱいに示す。押すと .viewer で拡大する|
+|.queries|検討中の質問|質問の数|details.question を並べる|
 |.question|よくある質問|質問と回答、件数|1問ごとにdetailsとsummaryを組にする|
 |.consult|章内の相談|案内と注記|aside 直下に h3、案内の p、.actions、small。スマホはLINE、電話の順に縦積み|
 |.movie / .cover|動画の入口|動画URL、表紙、題、注記|a 内に .cover と題を置く。再生印はCSS。注記は直後の small。表紙は960×540。青枠と淡青地で最大幅760px、左端は本文にそろえる。スマホは全幅1列。表紙の alt で動画の内容を説明する|
@@ -68,9 +73,18 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 
 ## 相談、計測、写真と動画
 
-- LINEと電話は組で、原稿に書いた所だけに置く。計測の class と行き先は LP作業のルール.md の10。全部の相談リンクに data-place を付ける。名前は hero、oto、hiyo、closing、bar、footer（電話だけ）、pc_qr（LINEだけ）から選び、同じ名前を2回使わない。HTMLに直通URLやQRの行き先を書かない。
+- LINEと電話は組で、原稿に書いた所だけに置く。計測の class と行き先は、依頼文の「守ること」のとおり（決まりの正本は LP作業のルール.md の10）。全部の相談リンクに data-place を付ける。名前は hero、oto、hiyo、closing、bar、footer（電話だけ）、pc_qr（LINEだけ）から選び、同じ名前を2回使わない。HTMLに直通URLやQRの行き先を書かない。
 - nav.sticky は1つだけ。699px以下で電話とLINEを並べる。各2行で small のIDは bar-tel-note と bar-line-note。updateHours() は日本時間の日曜と17時以上・8時未満を時間外とし、初回、30秒ごと、表示復帰時に見直す。updateBar() は #closing .actions が見えたらバーを隠す。
-- .pc-line.js_gtm_line_click.pc_qr は700px以上で右下に固定。1280px以上は幅200pxの札に images/line-qr.png を164px角で載せ、本文の右の余白に収める。700〜1279pxはQRを出さず、画面の下端に付けた高さ44pxの1行の札にして、本文に重なる面を小さくする。QRは150px角より小さくすると読めないことがある。updateBar() で #closing が見えたら hidden にする。
+- 祝日と会社の休みの日も、時間外の言葉にする。日は script の YASUMI に、始まりと終わりで書く（1日だけなら1つ）。日は会社の休みを確かめて入れ、年末年始とお盆の前に足す。写した土台に YASUMI が無いときは、次の形で足す。入れるのはClaude（記事LPスキルの手順6）で、Codexは触らない。
+
+```js
+const YASUMI=[['2026-12-30','2027-01-04'],['2027-01-11']];
+// updateHours() の中。closed の式のうしろに、休みの日の判定を足す
+const day=japan.toISOString().slice(0,10);
+const closed=japan.getUTCDay()===0||hour<8||hour>=17||YASUMI.some(([from,to=from])=>from<=day&&day<=to);
+```
+
+- .pc-line.js_gtm_line_click.pc_qr は700px以上で右下に固定。1280px以上は幅200pxの札に images/line-qr.png を164px角で載せ、本文の右の余白に収める。700〜1279pxはQRを出さず、画面の下端に付けた高さ44pxの1行の札にして、本文に重なる面を小さくする。QRは150px角より小さくすると読めないことがある。line-qr.png には loading="lazy" を付けない（狭い幅で隠れていて、読み込まれないため）。updateBar() で #closing が見えたら hidden にする。
 - 費用表の直後は、金額に何が入るかの文だけを置く。#closing は .examples に「LINEの書き方の例」の見出しと2つの吹き出しを置き、すぐ下に .actions を続ける。実際の声には blockquote を使い、記入例と区別する。
 - .types は、選べる仕様を並べる。狭い画面では縦にする。
 - #nagare の1には .rei。送ってもらう写真の撮り方の例を2枚（窓の全体、窓枠の奥行き）横に並べ、奥行きは .mark の矢印で示す。補足の文は付けない。
@@ -80,6 +94,13 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 - .colors は h3、.iro（色見本と色の名前。数は商品に合わせる）の順。写真の下に注記は付けない。
 - .mark は写真と同じ座標系を持つインラインSVG。写真の切り抜きはしない。
 
+## 数や形が土台と違うとき
+
+- 縦長の写真を最初の画面に置く：土台は写真の高さに上限が無い。幅390pxで、横長（4:3）は高さ約290px、縦長（3:4）は520pxになり、LINEのボタンがその差の約230pxだけ下がる。写真は切り抜かない。縮め方と高さの上限は、デザイン担当が決める。
+- 実績の札が1つ：そのままだと左と下に線が残り、700px以上で幅が4割になる。.proof div:only-child{width:100%;border:0;padding:0} を、style のいちばん最後に足す（途中に置くと、あとに来る700px以上の指定に負ける）。
+- 費用の表が2列（見出しと金額1つ）：そのまま使える。幅はほぼ半分ずつになり、金額の列が赤と濃青の見出しになる。
+- 図：新しく作る図は、幅960px未満では1列にする。文と横に並べると図の中の字が縮む。13px以上に見えるかを check_page.py で確かめる。札の余白の数値は、デザイン担当が決める。
+
 ## 確認方法
 
 専用CSSと共通CSSは head の style にまとめる。通常の外部素材は Google Fonts のみ。動画は選択したときだけ読み込む。動きを追加する場合は prefers-reduced-motion に対応する。
@@ -88,6 +109,6 @@ CSSには要素名を使った指定もある。class と一緒に表中の要�
 
 ## 共有画像
 
-- 下絵のHTML（og.html。公開はしない）は固定の1200×630px。左に地域、題、社名、右に images/train-after.jpg を配置する。ページと同じ色変数と Montserrat、Noto Sans JP を使う。
+- 下絵のHTML（og.html。公開はしない）は固定の1200×630px。そのLPの施工後の写真に、地域、共有の題、社名を大きく重ねる。ページと同じ色変数と Montserrat、Noto Sans JP を使う。
 - 画像を書き出すときは表示倍率100%、ピクセル比1で、画像と書体の読み込み完了後に1200×630pxの範囲を切り出す。公開用の画像は images/og.jpg。下絵のHTMLと公開用JPEGを区別する。
 - head に og:image の絶対URL、og:image:width 1200、og:image:height 630、twitter:card summary_large_image を設定する。複製時はcanonicalと共有先のページ情報をそろえる。
