@@ -189,6 +189,19 @@ for k, x in (('class="[^"]*pc_qr', 'パソコンの札（pc_qr）'), ('<nav\\b[^
 if re.search('なんです(?!か)', own): add(ng, '使わない言葉：なんです')
 for m in re.finditer(r'九州(?:\s*(?:No|NO|no)[.．]?\s*[1１]|ナンバー\s?(?:ワン|1)|で?の?\s*[1１一]位|(?:で|の)?(?:(?:いちばん|一番)(?![寒暑南北東西高低古雪雨早遅])|最多|随一)|一(?![円部帯律緒])|トップ)', text):
     if '施工実績' not in text[max(0, m.start() - 8):m.start()]: add(ng, f'九州No.1 の前に、施工実績 が無い：{' '.join(text[max(0, m.start() - 12):m.end() + 4].split())}')
+import kimari
+for m, x in kimari.page(html): add(ng if m == '×' else warn, x)
+osoi = [t for t in re.findall(r'<img\b[^>]*>', body)[1:] if 'loading="lazy"' not in t]
+if osoi: add(warn, f'後から読み込む印（loading="lazy"）の無い写真が{len(osoi)}枚ある（最初の写真だけは付けない）')
+if not WEB:
+    try:
+        import cv2
+        import numpy as np
+        for x in sorted(set(re.findall(r'<img\b[^>]*src="(images/[^"?]+)', body))):
+            f = FILE.parent / x
+            pic = cv2.imdecode(np.frombuffer(f.read_bytes(), np.uint8), cv2.IMREAD_GRAYSCALE) if f.is_file() and 'line-qr' not in x else None
+            if pic is not None and np.bincount(pic.ravel()).max() >= pic.size * .9: add(ng, f'仮の写真（1色）のまま：{x}')
+    except ImportError: add(warn, '仮の写真を調べられなかった（opencv-python が無い）')
 for x in ('絶対', '最高', '必ず', '完全', '「', '全国1位', 'No.1'):
     if n := own.count(x): add(warn, f'言い切りや決まりのある言葉：{x} が{n}か所（根拠と文脈を見る）')
 place = lambda k: [re.search(r'data-place="([^"]+)"', t) for t in re.findall(rf'<a\b[^>]*{k}[^>]*>', body)]

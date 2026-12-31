@@ -1,6 +1,7 @@
 """原稿とページを、1文ずつ突き合わせる。抜けた文も、足された文も、×にする。
 
 使い方  python -X utf8 tools/lp-base/check_genko.py 原稿.md lp/フォルダ名/index.html
+        python -X utf8 tools/lp-base/check_genko.py 原稿.md　（原稿だけを見る。手順4と5）
 
 原稿の書き方（記事LPスキルのひな形と同じ）
 ・ページに載せる文だけを、そのまま書く。1行に1文
@@ -19,7 +20,7 @@ import re
 import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
-if len(sys.argv) != 3:
+if len(sys.argv) not in (2, 3):
     sys.exit(__doc__)
 MEJIRUSHI = '小見出し|見出し|題|本文|ボタン|注記|困りごと|声|お名前|その後|工事|リンク|質問|答え|写真の説明|写真の札|図の注記'
 n = lambda t: re.sub(r'[\s　／|｜（）()・]', '', t)
@@ -27,12 +28,29 @@ for f in sys.argv[1:]:
     if not pathlib.Path(f).is_file():
         sys.exit(f'ファイルが見つからない：{f}（リポジトリのいちばん上のフォルダで動かす）')
 genko = pathlib.Path(sys.argv[1]).read_text(encoding='utf-8-sig')
+nokori = [(i, l.strip()) for i, l in enumerate(genko.split('\n'), 1) if re.match(r'\s*※(?:要確認|材料なし)', l)]
+for i, l in nokori:
+    print(f'× まだ決まっていない（原稿の{i}行目）：{l}')
+if len(sys.argv) == 2:  # 原稿だけを見る（手順4と5）
+    import kimari
+    noru = [(i, l.strip()) for i, l in enumerate(genko.split('\n'), 1) if l.strip() and l.strip()[0] not in '※【']
+    naimado = any('内窓' in l for _, l in noru if l.startswith(('検索の題：', '検索の説明：')))
+    dame = [(m, i, x) for i, l in noru if not l.startswith('声：') for m, x in kimari.kotoba(l, naimado)]
+    dame += [('×', i, f'ひな形のまま埋めていない：{l[:40]}') for i, l in noru if re.search('◯◯|（　', l)]
+    for m, i, x in dame:
+        print(f'{m} {x}（原稿の{i}行目）')
+    print('\n智和さんに見てもらう、金額と約束の行')
+    for i, l in noru:
+        if not l.startswith(('ボタン：', '検索の')) and re.search(r'\d[\d,.〜]*\s*(?:万|円|件|年|か所|ヶ月|時間|分の|％|%|dB|位)|半日|無料|保証|唯一|No\.1|^\d[\d,.]*〜[\d,.]+$', l):
+            print(f'{i}　{l}')
+    print(f'\n決まっていない所{len(nokori)}件、使わない言葉{sum(m == "×" for m, _, _ in dame)}件')
+    sys.exit(bool(nokori or any(m == '×' for m, _, _ in dame)))
 page = pathlib.Path(sys.argv[2]).read_text(encoding='utf-8')
 body = re.sub(r'<(script|style)\b[\s\S]*?</\1>|<dialog\b[\s\S]*?</dialog>|<!--[\s\S]*?-->|<wbr>', '', page[page.index('<body'):])
 flat = n(H.unescape(re.sub(r'<[^>]+>', '', body)))
 HEAD = {'検索の題': r'<title>([^<]*)', '検索の説明': r'<meta name="description" content="([^"]*)', '共有の題': r'<meta property="og:title" content="([^"]*)',
         '共有の説明': r'<meta property="og:description" content="([^"]*)'}
-want, bad, head = [], 0, {}
+want, bad, head = [], len(nokori), {}
 for i, l in enumerate(genko.split('\n'), 1):
     l = l.strip()
     if not l or l[0] == '※' or (l[0] == '【' and l[-1] == '】'):
