@@ -26,6 +26,8 @@ for slug in slugs:
     fr = set(re.findall(r'official-line/\?line_from=([a-z0-9_]+)', html))
     if len(fr) != 1 or len(re.findall('official-line/', html)) != len(re.findall(r'official-line/\?line_from=', html)):
         ng(f'LINEの印（line_from）は1つに決めて全部に付ける: {sorted(fr)}')
+    want = slug.replace('-', '_') + '_lp'
+    if fr != {want}: ng(f'LINEの印がフォルダ名と合わない: {sorted(fr)}（正は {want}）')
     for x in fr:
         if x in froms: ng(f'LINEの印が {froms[x]} と同じ: {x}')
         froms[x] = slug
@@ -36,7 +38,8 @@ for slug in slugs:
     if ext := re.findall(r'<(?:img|script|link rel="stylesheet")[^>]+(?:src|href)="(https?://(?!fonts\.g)[^"]+)', html):
         ng(f'CSS・JS・画像がLPのフォルダの外にある: {ext[:3]}')
     for f in (ROOT / slug).rglob('*'):
-        if f.suffix.lower() in ('.jpg', '.jpeg') and b'Exif\x00\x00' in f.read_bytes()[:65536]:
+        sirusi = {'.jpg': b'Exif\x00\x00', '.jpeg': b'Exif\x00\x00', '.png': b'eXIf', '.webp': b'EXIF'}.get(f.suffix.lower())
+        if sirusi and sirusi in (f.read_bytes()[:65536] if f.suffix.lower() in ('.jpg', '.jpeg') else f.read_bytes()):
             ng(f'写真に撮影情報（位置など）が残っている: {f.name}')
 
 

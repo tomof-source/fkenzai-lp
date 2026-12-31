@@ -12,7 +12,7 @@ LPを1本足すとき
 1．lp/フォルダ名/index.html を作る。track.js は lp/bouon/ から写す（lp/shade/ の物は写さない。いまの /shade/ と同じ広告と解析のタグが入っているため）
 2．head に、検索に出さない設定（noindex, nofollow）、正式なURL、track.js を入れる
 3．電話のリンクに js_gtm_tel_click、LINEのリンクに js_gtm_line_click の印（class）を付ける
-4．LINEは https://f-kenzai.com/official-line/?line_from=◯◯_lp を使う。◯◯はLPごとに変える
+4．LINEは https://f-kenzai.com/official-line/?line_from=◯◯_lp を使う。◯◯は、フォルダ名のハイフンを下線に替えた物（例 train-noise なら train_noise_lp）
 5．いまのLP・ホームページ・内窓プラスト専用サイトと、内容が重ならないかを確かめる
 6．lp/publish.json に、publish も index も false で足す
 
@@ -29,6 +29,16 @@ LPを1本足すとき
 ・送ったあとに異常があれば、直しも戻しもせずに止まる。TAS ARTさんへ連絡する
 ・送る前の lp の中身は、Actions の実行結果に30日残る。このリポジトリは公開なので、見せられない物を lp に置かない
 ・はじめて送るとき、public_html に lp フォルダを1つ作る。WordPressの下書きに /lp/ のページがあるかは外から見えないので、はじめて送る前にTAS ARTさんへ確かめる
+
+下げ方（お客様から載せないでほしいと言われた、商品をやめた、など。智和さんの了承を取ってから）
+・publish を false に戻しても、サーバーのページは消えない。送る対象から外れるだけ
+・検索から外すだけなら、publish は true のまま index を false にして送る
+・ページも下げるなら、publish は true のまま、中身を、終わったことのお知らせと、電話、LINE、近いページへのリンクだけに替えて送る。そのあと田崎さんに、フォルダを消すか、近いページへ移す設定を頼む。消えたのを確かめてから publish を false にする
+・外した写真も、サーバーとGitHubの古い版に残る。サーバーの分は田崎さんに頼む
+
+中身の間違いの戻し方（金額の打ち間違いなど。智和さんの了承を取ってから）
+・間違えた変更だけをGitHubで取り消し（revert）、main に入れて前の版を送る。ほかのLPの変更まで戻さない
+・サーバーや、ほかのページがおかしいときは、戻さずに止めて、TAS ARTさんへ連絡する
 
 タップ数の見方
 GA4「公式」の tel_click と line_click を、ページのURL（/lp/フォルダ名/）で分けて見る

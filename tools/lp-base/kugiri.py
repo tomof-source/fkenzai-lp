@@ -36,7 +36,7 @@ LONG = 18  # 読点でまとめる長さの上限（文字）。これより長�
 
 def tango(t):
     """文字の間のうち、行の右端で折れてよい位置"""
-    toks = [(x.surface, x.part_of_speech.split(',')) for x in T.tokenize(t)]
+    toks = [(x.surface, [*x.part_of_speech.split(','), x.base_form]) for x in T.tokenize(t)]
     g, mae = [], None
     for w, p in toks:
         a = g[-1] if g else ''
@@ -46,7 +46,8 @@ def tango(t):
         atama = mae and mae[1][0] == '接頭詞'  # お返事、ご相談
         nobi = re.match(r'(ない|なく|たい|たく|にくく|にくい|づらく|づらい|やすく|やすい|はじめ|きら|めな|どおり)', w) and p[0] != '名詞' and len(a) + len(w) <= 8  # 届けたくない
         ato = mae and mae[1][0] in ('動詞', '形容詞', '助動詞') and p[0] in ('助動詞', '動詞', '助詞') and (p[0] != '動詞' or p[1] == '接尾') and USHIRO.match(w) and len(a) + len(w) <= 14
-        if g and p[0] != '接頭詞' and (ato or tsugu or w == a or kazu or atama or nobi or tame or re.fullmatch('[、。！？」）】]', w)
+        suru = mae and mae[1][0] in ('名詞', '動詞') and p[-1] in ('する', 'くださる') and len(a) + len(w) <= 14  # お返事します、お受けしています、ご覧ください
+        if g and p[0] != '接頭詞' and (suru or ato or tsugu or w == a or kazu or atama or nobi or tame or re.fullmatch('[、。！？」）】]', w)
                                     or (re.fullmatch('[ぁ-ん]', w) and p[0] != '動詞')):
             g[-1] += w
         else:
