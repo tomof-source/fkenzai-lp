@@ -7,14 +7,15 @@
 <link rel="canonical" href="https://f-kenzai.com/lp/piano/">
 <meta property="og:url" content="https://f-kenzai.com/lp/piano/">
 <script src="track.js" defer></script>
-<title>ピアノの音漏れを内窓で小さく｜外での聞こえ方と残る音｜熊本・福岡 フクシマ建材</title>
-<meta property="og:title" content="そのピアノ、外ではどう聞こえていますか。">
-<meta property="og:description" content="ピアノの音をスピーカーで鳴らし、家の外で聞き比べました。内窓で小さくなりやすい音と、残る音もまとめています。">
+<title>ピアノの防音は窓から｜内窓で音漏れを小さく｜熊本・福岡 フクシマ建材</title>
+<meta property="og:title" content="ピアノの防音は、まず窓から">
+<meta property="og:description" content="どの窓から付けるか、いくらくらいか。ピアノの部屋に内窓を付けたお客様の声も見られます。">
 <meta property="og:type" content="article">
-<meta name="description" content="ピアノの音をスピーカーで鳴らし、家の外での聞こえ方を動画にしました。窓を開けた時と閉めた時を聞き比べられます。内窓で小さくなりやすい音と残る音、窓だけでは足りない場合、窓1か所の費用の目安をまとめました。内窓プラストの推奨施工店、熊本県菊池市のフクシマ建材。">
+<meta name="description" content="家で弾くピアノや楽器の音が、ご近所の迷惑になっていないか気になる方へ。どの窓から内窓を付けるか、費用の目安、お客様の声をまとめました。写真なしでも、LINEかお電話で無料でご相談いただけます。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet"></noscript>
 <meta property="og:image" content="https://f-kenzai.com/lp/piano/images/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -43,26 +44,33 @@ h1,h2,h3,dt{color:var(--navy);line-height:1.45;word-break:normal}
 h3,dt{font-size:var(--fs18);font-weight:700}
 .unit{display:inline-block;max-width:100%;vertical-align:baseline}
 p,dd,blockquote,small,summary,th,.foot span{line-break:strict}
+main :is(.more,.movie span,p,dd,dt,small,blockquote,figcaption,summary,h2,h3,h4){word-break:keep-all;overflow-wrap:anywhere}
+/* 改行は句点だけ。1文ごとに行を改め、1行に入らない文は右端まで続ける。wbr は語の切れ目 */
 .copy{display:block}
+.nb{white-space:nowrap}
 /* 上部の社名と章リンク */
 header{display:flex;align-items:center;justify-content:space-between;height:58px;border-bottom:1px solid var(--sky)}
 header strong{color:var(--blue);font-size:var(--fs21);letter-spacing:.04em}
-header a{text-decoration:none}
-header a:after,.more:after{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 var(--s4) var(--s5) var(--s12)}
+.lead figcaption small:after,.mokuji a:after,.more:after{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 var(--s4) var(--s5) var(--s12)}
 
 /* 導入写真 */
 h1{font-size:clamp(var(--fs26),var(--fs7_45vw),var(--fs42));letter-spacing:.025em;line-height:1.4;word-break:normal}
 h1>span:first-child{display:flex;align-items:center;color:var(--deep);font-size:var(--fs16);letter-spacing:.045em;margin-bottom:var(--s10)}
 h1>span:first-child:before,h2:before{content:"";display:block;width:30px;height:4px;background:var(--green);margin-right:var(--s10)}
-blockquote:before{content:"";position:absolute;left:26px;top:-11px;border:12px solid transparent;border-bottom-color:var(--sky);border-top:0}
-
-.lead figcaption{position:relative;background:var(--deep);color:var(--white);margin-left:6%;padding:var(--s14) var(--s16)}
+em{font-style:normal;color:var(--blue)}
+.lead figcaption{position:relative;background:var(--deep);color:var(--white);padding:var(--s14) var(--s16)}
 .lead figcaption:before{content:"";position:absolute;top:-10px;left:26px;border:10px solid transparent;border-top:0;border-bottom-color:var(--deep)}
 .lead figcaption a{display:block;color:inherit;text-decoration:none;font-size:clamp(var(--fs16),1.8vw,19px);line-height:1.45}
 .lead figcaption small{color:inherit;text-align:right;margin-top:var(--s2)}
+.tint,aside{background:var(--sky)}
+.proof{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s10) 0;margin:var(--s26) 0;text-align:center;color:var(--navy)}
+.proof strong{color:var(--deep)}
+.proof div+div strong{display:block;font-size:var(--fs19)}
+/* 相談ボタンとアイコン */
 .actions,aside{display:grid;gap:var(--s16)}
 a.js_gtm_line_click{background:var(--line);background:color-mix(in srgb,var(--line) 76%,black);color:var(--white);font-weight:700}
 .ic{width:42px;flex:none;fill:none;stroke:var(--deep);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.f{fill:var(--sky)}.b{fill:var(--deep)}
 /* 章と見出しの二色線 */
 h2{font-size:clamp(var(--fs23),var(--fs6_2vw),var(--fs34));margin-bottom:var(--s16);letter-spacing:.025em}
 h2:before{width:48px;margin-right:0;margin-bottom:var(--s12);box-shadow:24px 0 var(--blue)}
@@ -72,19 +80,56 @@ article h3{font-size:var(--fs20);color:var(--deep)}
 aside{padding:var(--s24);margin-top:var(--s36)}
 
 .ruled{border-top:1px solid var(--gray)}
-
 /* 事例と比較写真 */
 
 .photos{display:grid;grid-template-columns:1fr 1fr;gap:var(--s20);margin:var(--s20) 0;position:relative;align-items:center}
-.photos:has(button+button):after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-left:9px solid var(--blue);border-block:7px solid transparent;pointer-events:none}
+.photos:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-left:9px solid var(--blue);border-block:7px solid transparent;pointer-events:none}
 blockquote{margin-top:var(--s16);background:var(--sky);color:var(--navy);font-weight:700;padding:var(--s16) var(--s18);position:relative}
-blockquote+p{margin-top:var(--s10)}
+.more{margin-top:var(--s10);}
 .more:after{transform:rotate(-45deg);flex:none;margin-bottom:0}
+
+/* 説明写真と工事の手順 */
+.owner{margin:var(--s20) 0;background:var(--sky);padding:var(--s14)}
+ol li,.owner h3{display:flex;align-items:center;gap:var(--s16);padding:var(--s20) 0}
+ol li+li{border-top:1px solid var(--gray)}
+ol li h3{color:var(--deep);margin-bottom:var(--s3)}
+
+/* 費用表と比較 */
+table{width:100%;table-layout:fixed;border-collapse:collapse;line-height:1.4;color:var(--navy)}
+caption{text-align:right;font-size:var(--fs14);padding:var(--s6)}
+th,td{border:1px solid var(--gray);text-align:center;padding:var(--s16) var(--s2)}
+th{background:var(--pale);font-size:var(--fs16)}
+tr:first-child th{background:var(--navy);color:var(--white)}
+tr:first-child th:nth-child(2){background:var(--deep);width:34%}
+td{font-weight:600;letter-spacing:-.035em}
+td:nth-child(2){color:var(--price);font-weight:700}
+th small{font-size:var(--fs13);line-height:1.4;margin:var(--s3) 0 0;font-weight:400}
+
+/* 注意事項 */
+dl{margin:var(--s14) 0 var(--s20)}
+dt{border-top:1px solid var(--gray);padding-top:var(--s20);color:var(--deep)}
+dd{padding:var(--s8) 0 var(--s20)}
+.limits dd:last-child{padding-bottom:0}
+
+/* 代表紹介と実績 */
+.owner h3{padding-top:0;font-size:var(--fs16)}
+.owner img{width:38%}
+.award{color:var(--navy)}
+/* 相談の流れ */
+ol li .ic{width:50px}
+.rei{margin-top:var(--s12)}
+.rei>b{color:var(--navy)}
+.rei>div{display:grid;grid-template-columns:1fr 1fr;gap:var(--s10);max-width:520px;margin-top:var(--s6)}
+.rei figcaption{font-size:var(--fs14);font-weight:700;color:var(--navy);text-align:center;margin-top:var(--s4)}
+/* よくあるご質問 */
 details{border-bottom:1px solid var(--gray)}
 summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s16);color:var(--deep);font-weight:700;cursor:pointer;padding:var(--s20) 0;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";font:600 var(--fs24) Montserrat,sans-serif}
 details[open] summary:after{content:"−"}
+
+#closing .actions{margin-top:var(--s20)}
+
 /* 会社情報 */
 footer{background:var(--navy);color:var(--white);padding:var(--s30) 0}
 footer h3,footer a{color:var(--white)}
@@ -92,18 +137,20 @@ footer h3{margin-bottom:var(--s18)}
 footer a{display:flex;width:fit-content}
 .foot .js_gtm_tel_click{flex-direction:column;align-items:flex-start;margin-top:var(--s14);text-decoration:none}
 .foot strong{font-size:var(--fs26);line-height:1.4;text-decoration:underline;text-underline-offset:4px}
-.kaisha{display:block;margin-top:var(--s8);font-size:32px;line-height:1.4}
-@media(max-width:699px){.kaisha{font-size:28px}}
+.foot .company{display:block;white-space:nowrap;font-size:28px;line-height:1.4;margin-top:var(--s8)}
 .foot p{margin-top:var(--s8)}
 .foot a,.foot h3{color:var(--white)}
 .foot a:hover{opacity:1;text-decoration:underline}
 
 /* スマートフォンの追従バー */
 nav{position:fixed;inset:auto 0 0;background:var(--white);display:grid;grid-template-columns:1fr 2.1fr;gap:var(--s6);padding:var(--s7) var(--s9) calc(var(--s7) + env(safe-area-inset-bottom));border-top:1px solid var(--gray);z-index:2}
+
+
+
 /* 写真の拡大表示 */
 button{font:inherit;min-height:var(--tap);border:0;cursor:pointer;background:none;position:relative}
 button[aria-haspopup]{display:block;width:100%}
-button[aria-haspopup]:after{content:"+";position:absolute;bottom:0;right:0;background:var(--navy);color:var(--white);font:600 var(--fs18)/var(--fs24) Montserrat,sans-serif;width:24px}
+.photos button:after,.lead button:after,#plast button:after{content:"+";position:absolute;bottom:0;right:0;background:var(--navy);color:var(--white);font:600 var(--fs18)/var(--fs24) Montserrat,sans-serif;width:24px}
 dialog{border:0;margin:auto;background:transparent;max-width:96vw;max-height:98dvh}
 dialog::backdrop{background:var(--navy)}
 dialog button{display:block;margin-left:auto;color:var(--white);font-size:var(--fs32);width:46px;height:46px}
@@ -111,12 +158,15 @@ dialog img{max-height:calc(98dvh - 46px);object-fit:contain;width:auto;max-width
 html:has(dialog[open]){overflow:hidden}
 /* 動画は表紙と題で一つのリンク */
 .movie{margin:var(--s32) 0;max-width:760px}
-.movie a{display:grid;line-height:1.45}
+.movie a{display:grid;grid-template-columns:42% 1fr;gap:var(--s12);line-height:1.45}
 .cover{position:relative}
 .cover:before,.cover:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
 .cover:before{width:66px;height:66px;border-radius:50%;background:var(--navy);opacity:.9}
 .cover:after{border-left:22px solid var(--white);border-block:15px solid transparent;margin-left:2px}
 .viewer iframe{display:block;border:0;width:min(96vw,1100px,calc((98dvh - 46px) * 16 / 9));aspect-ratio:16/9;height:auto}
+summary{min-height:var(--tap)}
+.price th:first-child{width:32%}
+#hiyo .price td{padding-inline:var(--s4);font-size:clamp(var(--fs18),5.3vw,var(--fs26));font-variant-numeric:tabular-nums;letter-spacing:normal;white-space:nowrap}
 main :is(div,article,figure,aside,.consult>*){min-width:0}
 main{font-feature-settings:"palt";letter-spacing:.01em}
 p+p{margin-top:var(--s14)}
@@ -128,8 +178,15 @@ h4{color:var(--navy);font-size:var(--fs18);}
 article{border-top:1px solid var(--gray);padding:var(--s28) 0}
 details p:last-child{padding-bottom:var(--s24)}
 summary{line-height:1.55}
-summary>span{flex:1;min-width:0}
-.jump{display:flex;gap:var(--s20);white-space:nowrap}
+summary>span{flex:1}
+.mokuji{border:1px solid var(--blue);border-radius:var(--radius);padding:var(--s16) var(--s14) var(--s8);margin-bottom:var(--s32)}
+.mokuji h3{text-align:center;margin-bottom:var(--s4)}
+.mokuji>div{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s14)}
+.mokuji a{justify-content:space-between;border-top:1px solid var(--gray);text-decoration:none;white-space:nowrap}
+.mokuji a:after{flex:none;margin:0 var(--s4) var(--s5) 0}
+.invitation{padding-block:var(--s24) var(--s32)}
+.proof div:first-child strong{display:block}
+/* 相談 */
 .actions a,nav a{flex-direction:column;justify-content:center;border-radius:var(--radius);text-decoration:none;line-height:1.45;text-align:center}
 .actions a{padding:var(--s12) var(--s4);font-size:var(--fs20)}
 .actions a>span{display:flex;align-items:center}
@@ -138,264 +195,287 @@ summary>span{flex:1;min-width:0}
 .actions .js_gtm_line_click{min-height:92px;font-size:clamp(17px,4.8vw,21px)}
 .actions .js_gtm_line_click small{font-size:var(--fs16)}
 :is(.actions,nav) .js_gtm_tel_click{background:white;border:2px solid var(--deep);color:var(--deep)}
-
 .consult h3{font-size:var(--fs21)}
 nav{padding-inline:4px;gap:4px}
 nav a{min-width:0;min-height:58px;white-space:nowrap;font-size:var(--fs16)}
 nav small{white-space:nowrap;font-size:12px;font-weight:500}
 nav .js_gtm_tel_click small{font-feature-settings:"palt";letter-spacing:-.06em}
-@media(max-width:380px){
- nav .js_gtm_tel_click small{transform:scaleX(.91)}
-}
 [hidden],.pc-line{display:none!important}
+table{margin:var(--s20) 0}
 .movie a{background:var(--sky);border:1px solid var(--blue);border-radius:var(--radius);overflow:hidden;text-decoration:none}
 .movie a>span+span{padding:var(--s16);}
 .photos button::before{content:"施工前";position:absolute;inset:0 auto auto 0;background:rgb(51 51 51 / .84);padding:4px 10px;color:white;font-weight:700;font-size:var(--fs14)}
-.photos button:last-child::before{content:"施工後";background:var(--blue)}
+.photos button+button::before{content:"施工後";background:var(--blue)}
+.mark{position:absolute;inset:0;pointer-events:none}
 .examples{margin-top:var(--s28);border:2px solid var(--deep);border-radius:var(--radius);background:white;padding:var(--s20);text-align:left}
 .examples h3{font-size:var(--fs22);text-align:center;color:var(--deep)}
 .examples h4{margin:var(--s20) 0 var(--s10);font-size:var(--fs16)}
 .examples div p{position:relative;margin-inline:4% 10px;padding:var(--s16);border-radius:16px 0 16px 16px;background:color-mix(in srgb,var(--line) 14%,white)}
 .examples div p:after{content:"";position:absolute;top:0;left:100%;border-top:14px solid color-mix(in srgb,var(--line) 14%,white);border-right:10px solid transparent}
 .examples>p{margin-top:var(--s20)}
-.examples div .copy{display:block}
 @media(max-width:699px){
  :root{--edge:4vw}
  header strong{font-size:clamp(15px,4.2vw,21px);letter-spacing:0}
- .jump{gap:10px;font-size:clamp(13px,3.65vw,16px)}
- header a:after{width:6px;height:6px;margin:0 2px 4px 5px}
- .lead figure{margin:var(--s20) calc(-1 * var(--edge)) 0}
- .lead figcaption{margin-left:var(--edge)}
+ .hero{display:contents}
+ .lead{padding-top:var(--s20)}
+ h1{font-size:min(7vw,34px);letter-spacing:0}
+ h2{font-size:min(5.3vw,30px);letter-spacing:0}
+ article h3{font-size:19px}
+ blockquote{font-size:clamp(15px,4.1vw,16px);padding-inline:var(--s14)}
+ ol li{gap:var(--s10)}
+ ol li .ic{width:40px}
+ .lead figure{margin:var(--s20) calc(-1 * var(--edge))}
+ .photos,.consult,.owner{margin-inline:calc(-1 * var(--edge))}
+ .consult,.owner{padding-inline:var(--edge)}
+ .movie a{grid-template-columns:1fr;gap:0}
+ .story img{margin-bottom:var(--s20)}
+ .price th{font-size:var(--fs14)}
  .foot{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 }
 @media(min-width:700px){
  nav{display:none}
+ header{height:76px}
+ header strong{font-size:var(--fs26)}
+ .hero{display:grid;grid-template-columns:50% 46%;gap:var(--s20) 4%;padding:var(--s44) 0}
+ .lead{display:contents}
+ .lead figure{grid-area:1/2/3/3;align-self:center}
+ .hero h1{align-self:end}
+ .intro{align-self:start;font-size:clamp(16px,1.32vw,18px)}
+ h1{font-size:min(4.4vw,42px);letter-spacing:.01em}
+ .hero .intro{grid-area:2/1/3/2;align-self:center}
+ .hero .invitation{grid-column:1/-1;width:100%;padding:0}
+ .invitation .actions{grid-template-columns:1fr 1fr;container-type:inline-size}
+ .invitation .actions a.js_gtm_line_click{font-size:clamp(16px,2.5cqw,21px)}
+ .owner,.story{display:grid;grid-template-columns:1fr 1fr;gap:var(--s26);align-items:center}
+ .proof{flex-wrap:nowrap;align-items:center}
+ .proof div+div{border-left:1px solid var(--gray)}
  .chapter,.chapter.ruled{padding:var(--s58) 0}
+ .consult .actions,#closing .actions,.photos{display:grid;grid-template-columns:1fr 1fr}
+ .story img{grid-area:1/2/3/3;margin:auto}
+ .story img{grid-row:1}
+ .owner{grid-template-columns:30% 1fr}
+ .owner h3{display:block}
+ .owner img{width:100%;margin-bottom:var(--s12)}
  .examples{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s20)}
  .examples h3,.examples>p{grid-column:1/-1;text-align:center}
+ #closing{text-align:center}
+ #closing h2:before{margin-inline:auto}
+ .movie a{font-size:var(--fs19)}
+ td{font-size:var(--fs22)}
+}
+@media(min-width:960px){
+ #jirei .case{display:grid;grid-template-columns:54% 1fr;gap:var(--s20);align-items:center}
+ #jirei h3{grid-column:1/-1;font-size:var(--fs24)}
 }
 /* 右下のLINEの札。1280px以上は両わきの余白に置き、それより狭い幅は小さな札にする */
 @media(min-width:700px){
  .pc-line:not([hidden]){display:flex!important;position:fixed;right:0;bottom:0;padding:0 var(--s16);min-height:44px;flex-direction:row;gap:var(--s10);align-items:center;justify-content:center;text-decoration:none;font-size:14px;border-radius:var(--radius) 0 0 0;box-shadow:0 0 0 2px var(--white);z-index:2}
  .pc-line img,.pc-line small,.pc-line .wide{display:none}
 }
+@media(min-width:900px){.mokuji>div{grid-template-columns:repeat(5,1fr)}}
 @media(min-width:1280px){
- header.wrap,main .wrap,footer .wrap{width:min(100% - 452px,900px);max-width:none}
+ header.wrap,main .wrap:not(.lead,.invitation),footer .wrap{width:min(100% - 452px,900px);max-width:none}
+ h1{font-size:min((100vw - 452px)*.0455,42px)}
+ .lead figcaption a{font-size:min((100vw - 452px)*.0205,19px)}
  .pc-line:not([hidden]){right:12px;bottom:16px;flex-direction:column;font-size:15px;border-radius:var(--radius);width:200px;padding:14px 8px;gap:8px;text-align:center}
  .pc-line img,.pc-line small{display:block}
  .pc-line .wide{display:inline}
  .pc-line img{width:164px;height:164px}
  .pc-line small{font-size:13px;color:var(--white);margin:0;line-height:1.5}
 }
-/* 導入と相談 */
-.tint,.consult,.estimate{background:var(--sky)}
-[id]{scroll-margin-top:var(--s58)}
-.opening{padding:var(--s28) 0 var(--s36)}
-.lead{display:contents}
-.lead figure .photos{margin:0}
-.photos:has(button:only-child){grid-template-columns:1fr}
-.specs{margin-bottom:var(--s24)}
-.spec{margin-top:var(--s4)}
-.intro p:first-child,.pledge{font-weight:700;color:var(--navy)}
-.estimate{align-self:start;padding:var(--s20);margin-block:var(--s32);border-left:4px solid var(--green)}
-.estimate h3{margin-bottom:var(--s8)}
-.estimate b{display:inline-block;color:var(--price);font-size:var(--fs23);margin-left:var(--s8)}
-.estimate .copy b{margin:0 var(--s4)}
-.estimate p+p{margin-top:var(--s8)}
-.invitation,.fork,.story{display:grid;gap:var(--s16);align-items:center}
-.proof{margin-top:var(--s24);padding-block:var(--s16);border-block:1px solid var(--sky);color:var(--deep);font-weight:700}
-.fork{gap:0;margin-top:var(--s12)}
-.fork a{justify-content:space-between;text-decoration:none;border-bottom:1px solid var(--gray);min-height:58px}
-.fork a:after,.more[href^="#"]:after{transform:rotate(45deg)}
-.more{margin-top:var(--s8)}
-.chapter .wrap>h3:not(:first-child){margin-top:var(--s36)}
-.chapter .wrap>h3{font-size:var(--fs21);margin-bottom:var(--s12)}
-#kiku aside,.movie a,.conditions{background:var(--white)}
-.sample,.pledge,.reading{border-left:4px solid var(--green);padding-left:var(--s16)}
-/* 動画と同じ位置で比べる */
-.movie{margin-bottom:var(--s24)}
-.movie small{color:var(--navy);font-weight:700}
-.compare{display:grid;gap:var(--s12);max-width:760px}
+.zoom{display:block;position:relative;width:fit-content;margin:auto}
+:focus-visible{outline-color:var(--deep)}
+.foot :focus-visible,dialog :focus-visible{outline-color:var(--white)}
+dialog button:focus-visible{outline-offset:-3px}
+.actions .js_gtm_tel_click small{font-size:15px}
+/* ピアノ室と窓 */
+.lead figure{background:var(--sky)}
+.lead button[aria-haspopup]{width:min(100%,260px);margin:auto}
+.intro p:first-child{color:var(--navy);font-weight:700}
+.proof{margin-bottom:var(--s36)}
+.proof div+div{width:100%}
+.proof div:first-child strong{font-size:var(--fs16)}
+.tint .consult,.movie a,#jirei blockquote{background:var(--white)}
+.consult{border-top:4px solid var(--green)}
+.consult small{margin:0}
+.movie p{margin-top:var(--s8)}
+.drawing{margin:var(--s24) auto;max-width:510px;background:var(--white);border-radius:var(--radius);font-weight:700;text-anchor:middle;letter-spacing:0;font-feature-settings:normal}
+.grille{max-width:320px}
+.layouts>div{padding-block:var(--s16) var(--s28)}
+.layouts>div+div{border-top:1px solid var(--gray)}
+.plan{background:var(--sky);margin:0 auto var(--s20);max-width:410px}
+.layouts>div:first-child svg{max-width:540px}
+.layouts>div:last-child svg{width:93%;max-width:366px}
+.layouts h3,#plast h3,#iriguchi h3{color:var(--deep);margin-bottom:var(--s10);font-size:var(--fs21)}
+.layouts>div:first-child h3,.focus h3{font-size:var(--fs24)}
+.short{border-left:3px solid var(--green);margin-top:var(--s20);padding-left:var(--s14)}
+.short blockquote,.account blockquote{padding:0;background:none;margin-top:var(--s8)}
+#jirei blockquote:before{border-bottom-color:var(--white)}
+#jirei article:first-of-type,#jirei2 article{border:0;padding-top:0}
+.case:last-child{padding-bottom:0}
+.account{background:var(--sky);padding:var(--s16)}
+.account p{margin-block:var(--s16)}
+.account blockquote:first-child{margin:0}
+#plast h3{margin-top:var(--s36)}
+#plast .focus h3{padding-top:var(--s20);border-top:2px solid var(--green)}
+.glass,.bars{outline:1px solid var(--sky)}
+.meter{max-width:300px;margin:var(--s20) auto}
+.meter button:before{content:"施工後";position:absolute;top:0;left:0;background:var(--blue);color:white;padding:4px 10px;font-size:var(--fs14);font-weight:700}
+.steps li>div{flex:1}
+.owner h3 span{letter-spacing:0}
+.question .more{margin-bottom:var(--s16)}
 @media(max-width:699px){
-.compare figure{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:var(--s10);align-items:center;margin:0}
-.compare figcaption{padding:0;font-size:var(--fs13)}
-.compare figcaption>span{min-height:0;white-space:nowrap;letter-spacing:-.03em}
-}
-@media(min-width:700px){.compare{grid-template-columns:1fr 1fr}}
-.compare figcaption{font-weight:700;color:var(--navy);font-size:var(--fs14);line-height:1.5;padding-top:var(--s8)}
-.compare figcaption>span{display:flex;align-items:center;min-height:3em}
-.compare strong{display:block;color:var(--deep);white-space:nowrap;font-size:var(--fs13)}
-.compare b{font-size:clamp(22px,6.5vw,40px);letter-spacing:-.045em}
-@media(max-width:699px){.compare b{font-size:clamp(22px,7.2vw,32px)}}
-.conditions{max-width:760px;margin:var(--s16) 0 var(--s24);padding:var(--s16);border:1px solid var(--gray)}
-.conditions p:last-child{color:var(--navy);font-weight:700;border-top:1px solid var(--sky);padding-top:var(--s14)}
-dt{color:var(--deep);margin:var(--s24) 0 var(--s8);padding-top:var(--s16);border-top:1px solid var(--gray)}
-.pitch{max-width:560px;margin-block:var(--s32)}
-.pitch svg{font-size:var(--fs14);font-weight:700}
-.pledge{margin-top:var(--s24)}
-/* 施工例 */
-.case h3{grid-column:1/-1}
-.by,.reading,.by+p{margin-top:var(--s20)}
-.by small{margin-top:var(--s4)}
-.teacher{background:var(--sky);text-align:center;padding-inline:var(--s12);border:0}
-.teacher blockquote,.sax blockquote{background:none;padding:0}
-.teacher blockquote:before,.sax blockquote:before{display:none}
-.teacher blockquote{font-size:var(--fs18)}
-.sax{border:0}
-.sax blockquote{border-left:4px solid var(--green);padding-left:var(--s16)}
-.story{margin:var(--s24) 0}
-.story figcaption{font-size:var(--fs14);margin-top:var(--s8)}
-.price{width:100%;border-collapse:collapse;margin-bottom:var(--s20)}
-caption,th{text-align:left}
-caption{padding-bottom:var(--s20)}
-td,th{padding:var(--s16) var(--s8);border:1px solid var(--gray)}
-th{background:var(--pale);color:var(--navy)}
-td{font-size:var(--fs18);color:var(--price);text-align:center;font-weight:700;white-space:nowrap}
-.steps{list-style:none;margin-top:var(--s36)}
-.steps li{padding:0 0 var(--s32) var(--s44);position:relative}
-.steps li:not(:last-child):before{content:"";position:absolute;inset:0 auto 0 15px;width:2px;background:var(--sky)}
-.steps h3{margin-bottom:var(--s10);line-height:32px}
-.steps b{position:absolute;left:0;width:32px;text-align:center;background:var(--deep);color:var(--white);border-radius:50%}
-#closing .actions{margin:var(--s24) 0}
-.foot strong{display:block}
-.pc-line small span{white-space:nowrap}
-@media(max-width:699px){
-.case .photos{margin-inline:calc(-1 * var(--edge))}
-.consult{margin-inline:calc(-1 * var(--edge));padding:var(--s24) var(--edge)}
-.actions .js_gtm_line_click{min-height:78px}
-.hero h1{font-size:5.3vw;letter-spacing:0}
-.hero h1>span:first-child{font-size:var(--fs14)}
-.hero h1 .unit{letter-spacing:-.02em}
+ .lead button[aria-haspopup]{width:clamp(168px,33svh,245px)}
+ .lead figcaption{padding:var(--s12) var(--edge)}
+ .lead figcaption a{line-height:1.6}
+ .mokuji a{font-size:var(--fs16)}
+ .layouts>div:last-child h3,dt{letter-spacing:-.02em}
+ nav{grid-template-columns:37% 1fr}
+ nav small{letter-spacing:-.035em}
+ nav a{font-size:min(4.5vw,16px)}
 }
 @media(min-width:700px){
-.hero{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s32);align-items:start}
-.hero h1,.proof,.fork{grid-column:1/-1}
-.hero h1{margin-bottom:var(--s24)}
-.hero{grid-template-rows:auto auto auto 1fr}
-.intro{grid-column:1;grid-row:2}
-.invitation{grid-column:1;grid-row:3;margin-top:var(--s24)}
-.estimate{grid-column:1;grid-row:4;margin-bottom:0}
-.portrait{grid-column:2;grid-row:2/5}
-.hero .proof{margin-top:var(--s28)}
-.specs{margin-bottom:0}
-.intro p:first-child{font-size:var(--fs18)}
-.fork,.actions,.story{grid-template-columns:1fr 1fr;gap:var(--s24)}
-.hero .invitation .actions{grid-template-columns:1fr;gap:var(--s12)}
-.guide{text-align:center}
-.compare figcaption,.compare strong{font-size:var(--fs18)}
-.compare figcaption>span{min-height:2em}
-
-.conditions{padding:var(--s24)}
-.chapter .wrap>h3{font-size:var(--fs24)}
-.case{display:grid;grid-template-columns:1.1fr 1fr;gap:var(--s24);align-items:start}
-.case .photos{margin:0;gap:var(--s16)}
-.case .photos:has(button:only-child){max-width:360px}
-.price td{font-size:var(--fs24)}
-th{padding-left:var(--s24)}
-.foot{padding-bottom:var(--s58)}
+ .foot .company{font-size:var(--fs32)}
+ .proof div:first-child{width:60%;border:0;padding:0}
+ .proof div+div{width:40%}
+ .hero .lead figure{grid-area:1/2/3/3}
+ .hero h1{grid-area:1/1}
+ .hero .intro{align-self:start}
+ .hero{grid-template-rows:auto auto auto}
+ .layouts>div{margin:auto}
+ .layouts h3{font-size:var(--fs24)}
+ .actions .js_gtm_line_click{font-size:clamp(16px,2.2vw,21px)}
+}
+@media(min-width:960px){
+ .reading{display:grid;grid-template-columns:32% 1fr;gap:var(--s32);align-items:center}
+ .meter{margin:0}
+ .layouts{display:grid;grid-template-columns:1fr 1fr;gap:var(--s28)}
+ .layouts>div{margin:0}
+ .layouts>div:first-child{grid-column:1/-1;width:100%;margin:auto}
+ .layouts>div:nth-child(2) svg{margin-block:4px 24px}
 }
 
-@media(min-width:700px) and (max-width:950px){
-.portrait{max-width:272px;justify-self:center}
+/* 語の区切りが未設定の文も行末まで使う */
+main .copy:not(:has(wbr)),main .more:not(:has(wbr)),.movie a>span:last-child:not(:has(wbr)){word-break:normal}
+.lead figcaption small .copy{display:inline}
+.lead figcaption:before{display:none}
+.lead button[aria-haspopup]:after{top:0;bottom:auto}
+.case .photos.yoko{grid-template-columns:1.4fr 1fr}
+.photos.yoko:after{left:calc((100% - var(--s20))*.5833 + var(--s10))}
+#jirei-demado{scroll-margin-top:var(--s12)}
+summary>span{min-width:0;transform-origin:left center}
+summary{gap:var(--s6)}
+@media(max-width:699px){
+ .layouts>div:nth-child(2) svg{width:94%}
+ .layouts>div:last-child svg{width:91%}
+ .lead button[aria-haspopup]{width:clamp(168px,26svh,225px)}
+ .owner h3{gap:var(--s8)}
+}
 
-.actions .js_gtm_line_click{font-size:var(--fs18)}
-}
-@media(min-width:700px) and (max-width:1279px){
-.pc-line:not([hidden])::before{content:"";position:absolute;right:100%;width:100vw;height:100%;background:var(--white);border-top:1px solid var(--sky);pointer-events:none}
-}
-/* 語の途中で折らない。折る所は <wbr> と .nb で決める */
-main :is(p,dd,dt,small,blockquote,figcaption,caption,summary,td,th,li,h2,h3,h4,.more,.fork span,.movie span,.by,.guide,.steps strong,.proof){word-break:keep-all;overflow-wrap:anywhere}
-.nb{white-space:nowrap}
-.shut{color:var(--deep);white-space:nowrap}
-details .more{margin-bottom:var(--s24)}
-@media(max-width:699px){#kiku{padding-bottom:0}#nokoru{border-top:1px solid var(--gray)}}
-@media(min-width:700px){.movie,.compare,.conditions{max-width:none}.case:has(.photos button:only-child){grid-template-columns:360px 1fr}}
-@media(max-width:340px){nav{grid-template-columns:1fr 1.8fr}}
-</style></head><body>
-<header class="wrap mast"><strong>フクシマ建材</strong><div class="jump"><a href="#kiku"><span>外で聞いてみる</span></a><a href="#hiyo"><span>費用の目安</span></a></div></header>
+</style></head>
+<body>
+<header class="wrap mast"><strong><span class="nb">フクシマ建材</span></strong></header>
 <main>
-<section class="opening"><div class="wrap hero">
-<div class="lead">
-<h1><span>熊本・福岡の窓の防音リフォーム</span><span class="unit">そのピアノ、外ではどう聞こえていますか。</span></h1>
-<div class="portrait"><figure><div class="photos"><button type="button" aria-haspopup="dialog"><span><img src="images/s-after.jpg" width="768" height="863" alt="S様のお部屋の施工後"></span></button></div><figcaption><a href="#jirei"><span><span class="copy">防音<wbr>に関して<wbr><span class="nb">いえば、音が</span><wbr>全く<wbr>もれなく<wbr><span class="nb">なるわけではないですが、外へ</span><wbr><span class="nb">出ると、中で</span><wbr>弾いて<wbr>いる<wbr>ピアノの<wbr><span class="nb">音が、まるで</span><wbr>遠くから<wbr>聞こえて<wbr>いるように<wbr>感じます。</span></span><small><span class="copy">熊本市<wbr>東区 S様</span></small></a></figcaption></figure><div class="specs"><small><span class="copy">内窓プラスト<wbr>＋<wbr>8ミリの<wbr>1枚ガラス</span></small></div></div>
-<div class="intro"><p><span class="copy">苦情を<wbr>言われた<wbr><span class="nb">わけではなくても、お隣に</span><wbr>聞こえて<wbr>いないかは<wbr>気に<wbr>なるものです。</span></p><p><span class="copy"><span class="nb">内窓は、今の</span><wbr>窓の<wbr>内側に<wbr>もう<wbr>1つ<wbr>付ける<wbr>窓です。</span><span class="copy"><span class="nb">付けると、窓から</span><wbr>外へ<wbr>出る<wbr>音は<wbr>小さく<wbr>なりやすいです。</span></p><p><span class="copy"><span class="nb">ただ、全部は</span><wbr>消えません。</span><span class="copy">残る<wbr><span class="nb">音のことも、この</span><wbr>ページに<wbr>書きました。</span></p></div></div>
-<div class="estimate"><h3>窓1か所の費用の目安</h3><p><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr>12.8ミリ</span></p><p>腰の高さの窓 <b>18〜28万円</b></p><p><span class="copy">工事費と<wbr>税を<wbr>含みます。</span><span class="copy"><span class="nb">ほかに、配送料</span><wbr>などの<wbr>諸経費が<wbr>1件<b><wbr>2万〜4万円</b>ほど<wbr>かかります。</span></p></div>
-<div class="invitation"><div class="actions"><a class="js_gtm_line_click" data-place="hero" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEでピアノの音を相談する</span><small><span>（写真なし・無料）</span></small></a><a class="js_gtm_tel_click" data-place="hero" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00）</span></small></a></div><div class="guide"><p><span class="copy">写真も<wbr>寸法もなくて<wbr>大丈夫です。</span></p><small><span class="copy">タップ<wbr><span class="nb">すると、LINEの</span><wbr>ご案内の<wbr>画面が<wbr>開きます。</span></small></div></div>
-<div class="proof"><span class="copy">内窓プラスト<wbr> <wbr>施工<wbr>実績<wbr><span class="nb">九州No.1、九州唯一の</span><wbr>推奨施工店</span><span class="copy">窓と<wbr>玄関の<wbr>工事 <wbr>5,000件以上</span></div><div class="fork"><a class="more" href="#kiku"><span>家の外で、音を聞いてみる</span></a><a class="more" href="#nokoru"><span>内窓を付けても残る音を見る</span></a></div>
+<div class="opening">
+<div class="hero wrap"><div class="lead wrap"><h1><span>熊本・福岡の窓の防音リフォーム</span><span class="unit">ピアノの防音は、<em>まず窓から</em></span></h1>
+<figure><button type="button" aria-haspopup="dialog"><img fetchpriority="high" src="images/kanoya-after.jpg" alt="鹿児島県鹿屋市のお宅のピアノの部屋の施工後。手前にグランドピアノ、奥に内窓プラストを付けた窓" width="600" height="800"></button><figcaption><a href="#jirei"><span class="copy">プラストを<wbr>取付けた<wbr>後<wbr>すぐに<wbr>ピアノの<wbr>音を<wbr>試してみました。</span><span class="copy">外に<wbr>漏れる<wbr>ピアノの<wbr>音は<wbr>60％<wbr>から<wbr>70％は<wbr>減った<wbr>感覚です。</span><small><span class="copy">鹿児島県<wbr>鹿屋市 U様</span></small></a></figcaption></figure>
+<div class="intro"><p><span class="copy"><span class="nb">弾くたびに、お隣に</span><wbr>迷惑を<wbr>かけていないか<wbr>気になる。</span><span class="copy">新しい<wbr>家に<wbr>ピアノを<wbr>置く<wbr><span class="nb">前に、できる</span><wbr>ことを<wbr>しておきたい。</span></p><p><span class="copy">今の<wbr>窓の<wbr>内側に<wbr>もう<wbr>1つ<wbr>窓を<wbr>付けて<wbr>二重<wbr>窓に<wbr><span class="nb">し、外へ</span><wbr>漏れる<wbr>音を<wbr>小さく<wbr>する<wbr>工事です。</span><span class="copy">サックス<wbr><span class="nb">など、ほかの</span><wbr>楽器の<wbr>ご相談も<wbr>お受けして<wbr>います。</span></p></div></div>
+<div class="invitation wrap"><div class="actions"><a class="js_gtm_line_click" data-place="hero" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEでピアノの音を相談する</span><small><span>写真なし・無料</span></small></a><a class="js_gtm_tel_click" data-place="hero" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00）</span></small></a></div></div></div>
+<div class="wrap"><div class="mokuji"><h3>目次</h3><div><a href="#iriguchi"><span>音が出る所</span></a><a href="#oto"><span>どの窓から</span></a><a href="#jirei"><span>お客様の事例</span></a><a href="#plast"><span>おすすめの窓</span></a><a href="#hiyo"><span>費用の目安</span></a><a href="#jirei2"><span>サックスの例</span></a><a href="#fit"><span>難しい場合</span></a><a href="#taiken"><span>実物を見る</span></a><a href="#nagare"><span>工事の流れ</span></a><a href="#faq"><span>よくある質問</span></a></div></div><div class="proof"><div>内窓プラスト <strong>施工実績<wbr><span class="nb">九州No.1、九州唯一の</span><wbr><span class="nb">推奨施工店</span></strong></div><div>窓と玄関の工事 <strong>5,000件以上</strong></div></div></div></div>
+
+<section class="chapter tint" id="iriguchi"><div class="wrap">
+<h2>ピアノの音は、窓から外へ出ます</h2>
+<p><span class="copy">部屋の<wbr><span class="nb">音は、窓の</span><wbr>すき間と<wbr>薄い<wbr>ガラスを<wbr><span class="nb">通って、外へ</span><wbr>出ていきます。</span><span class="copy">木造の<wbr><span class="nb">家では、壁より</span><wbr>窓のほうが<wbr>音を<wbr><span class="nb">通しやすいので、まず</span><wbr>窓から<wbr>手を<wbr>入れるのが<wbr>効果的です。</span></p><svg class="drawing comparison" viewBox="0 0 320 232" role="img" aria-label="上から見た部屋。窓のすき間とガラスから外に出る音は、内窓を付けても少し残ります。">
+<defs><g id="grand"><path d="M0 65V15C0 -5 29 -5 31 13C34 39 53 24 53 49V65Z" stroke="var(--navy)" stroke-width="2" fill="var(--navy)"/><path d="M5 39V15Q5 6 13 6" stroke="var(--sky)" stroke-width="1" fill="none"/><rect x="3" y="50" width="47" height="13" rx="0" fill="var(--white)" /><rect x="6.33" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="5.53" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="9.66" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="8.86" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="12.99" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="16.32" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="15.52" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="19.65" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="18.849999999999998" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="22.98" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="22.18" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="26.310000000000002" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="29.64" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="28.84" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="32.97" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="32.17" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="36.3" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="39.63" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="38.830000000000005" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="42.96" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="42.160000000000004" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /><rect x="46.29" y="50" width="0.6" height="13" rx="0" fill="var(--navy)" /><rect x="45.49" y="50" width="2.2" height="7" rx="0" fill="var(--navy)" /></g><g id="pane"><rect x="-5" y="-31" width="10" height="62" rx="0" fill="var(--white)" /><path d="M-3 -31V3M3 -3V31" stroke="var(--blue)" stroke-width="3" fill="none"/><path d="M-6 -31H6M-6 31H6M-6 3H0M0 -3H6" stroke="var(--deep)" stroke-width="2" fill="none"/></g><g id="ripples"><path d="M0 -5Q5 0 0 5M5 -9Q14 0 5 9M10 -13Q23 0 10 13" stroke="var(--blue)" stroke-width="2.3" fill="none"/></g></defs><g transform="translate(0 0)"><text x="80" y="25" font-size="17" fill="var(--navy)">今の窓だけ</text><path d="M114 94V62H13V198H114V156" stroke="var(--navy)" stroke-width="7" fill="var(--sky)"/><use href="#pane" transform="translate(114 125)"/><use href="#grand" transform="translate(26 94) scale(.86)"/><text x="50" y="180" font-size="15" fill="var(--navy)">ピアノ</text><text x="139" y="79" font-size="16" fill="var(--navy)">外</text><use href="#ripples" transform="translate(78 125)"/><use href="#ripples" transform="translate(125 115) scale(1.65)"/><use href="#ripples" transform="translate(124 146)"/><path d="M115 125L134 180V204H111" stroke="var(--sub)" stroke-width="1.2" fill="none"/><text x="88" y="221" font-size="15" fill="var(--navy)">すき間</text></g><g transform="translate(160 0)"><text x="80" y="25" font-size="17" fill="var(--navy)">内窓を付けると</text><path d="M114 94V62H13V198H114V156" stroke="var(--navy)" stroke-width="7" fill="var(--sky)"/><use href="#pane" transform="translate(114 125)"/><use href="#grand" transform="translate(26 94) scale(.86)"/><text x="50" y="180" font-size="15" fill="var(--navy)">ピアノ</text><text x="139" y="79" font-size="16" fill="var(--navy)">外</text><use href="#ripples" transform="translate(78 125)"/><path d="M100 89V161M94 89H106M94 161H106" stroke="var(--green)" stroke-width="4" fill="none"/><use href="#ripples" transform="translate(124 125) scale(.68)"/><path d="M100 165L87 208H75" stroke="var(--green)" stroke-width="2" fill="none"/><text x="56" y="220" font-size="16" fill="var(--navy)">内窓</text></g>
+</svg><p><span class="copy"><span class="nb">当社で、部屋の中の</span><wbr>スピーカー<wbr>から<wbr>ピアノの<wbr>音を<wbr><span class="nb">鳴らし、建物の</span><wbr>外で<wbr>聞きました。</span></p><div class="movie"><a href="https://www.youtube.com/watch?v=_Z7d5OHY5uM&amp;t=130s" target="_blank" rel="noopener"><span class="cover"><img loading="lazy" decoding="async" src="images/movie-piano.jpg" width="960" height="540" alt="家の外から、窓と騒音計を写した場面"></span><span>【22秒の動画】<wbr>窓を<wbr><span class="nb">閉めると、外で</span><wbr>聞く<wbr>ピアノの<wbr>音は<wbr><span class="nb">どう変わるか</span><wbr><span class="nb">（音が出ます）</span></span></a><small><span class="copy">大きな<wbr>音が<wbr><span class="nb">出るので、音量を</span><wbr>下げて<wbr>から<wbr>ご覧ください。</span></small><p><span class="copy">動画に<wbr>出る<wbr><span class="nb">数字は、今の</span><wbr>窓と<wbr>内窓プラストを<wbr>両方<wbr><span class="nb">開けた時と、両方</span><wbr>閉めた時の<wbr>ちがいです。</span><span class="copy">内窓だけの<wbr>差では<wbr>ありません。</span></p></div><h3>換気口から聞こえることもあります</h3><svg class="drawing grille" viewBox="0 0 320 152" role="img" aria-label="外壁の窓の右上にある丸い換気口からも音が出ます。">
+<rect x="0" y="0" width="320" height="152" rx="6" fill="var(--white)" /><path d="M5 19h310" stroke="var(--pale)" stroke-width="1.5" fill="none"/><path d="M5 38h310" stroke="var(--pale)" stroke-width="1.5" fill="none"/><path d="M5 57h310" stroke="var(--pale)" stroke-width="1.5" fill="none"/><path d="M5 76h310" stroke="var(--pale)" stroke-width="1.5" fill="none"/><path d="M5 95h310" stroke="var(--pale)" stroke-width="1.5" fill="none"/><path d="M5 114h310" stroke="var(--pale)" stroke-width="1.5" fill="none"/><path d="M5 133h310" stroke="var(--pale)" stroke-width="1.5" fill="none"/><rect x="36" y="43" width="132" height="86" rx="0" fill="var(--navy)" /><rect x="41" y="48" width="58" height="76" rx="0" fill="var(--sky)" /><rect x="105" y="48" width="58" height="76" rx="0" fill="var(--sky)" /><path d="M49 82L75 56M50 98L71 77M115 82L141 56" stroke="var(--white)" stroke-width="4" fill="none"/><text x="101" y="146" font-size="16" fill="var(--navy)">窓</text><circle cx="232" cy="52" r="32" fill="white" stroke="var(--green)" stroke-width="3"/><circle cx="232" cy="52" r="21" fill="var(--pale)" stroke="var(--navy)" stroke-width="2"/><path d="M212 57H252M218 63H246" stroke="var(--navy)" stroke-width="2" fill="none"/><text x="232" y="108" font-size="16" fill="var(--navy)">換気口</text><use href="#ripples" transform="translate(273 52)"/>
+</svg><p><span class="copy">外の<wbr>壁に<wbr>ある<wbr>換気口<wbr>から<wbr>出る<wbr><span class="nb">音は、内窓を</span><wbr>付けても<wbr>残ります。</span><span class="copy">ご家族に<wbr>弾いて<wbr><span class="nb">もらい、外の</span><wbr>換気口の<wbr>そばで<wbr>聞いてみて<wbr>ください。</span><span class="copy">そこから<wbr>聞こえる<wbr><span class="nb">ときは、ご相談の</span><wbr>ときに<wbr>教えて<wbr>ください。</span></p>
 </div></section>
-<section class="chapter tint" id="kiku"><div class="wrap"><h2>家の外で、聞いてみてください</h2>
-<p><span class="copy">弾いて<wbr>いる<wbr><span class="nb">ご本人には、外での</span><wbr>聞こえ方が<wbr>分かりません。</span><span class="copy"><span class="nb">そこで、部屋の中の</span><wbr>スピーカーで<wbr>ピアノの<wbr>音を<wbr><span class="nb">鳴らし、代表の</span><wbr>福嶋が<wbr>家の<wbr>外で<wbr>窓を<wbr>開け閉め<wbr>しました。</span></p>
-<div class="movie"><a href="https://www.youtube.com/watch?v=_Z7d5OHY5uM&amp;t=129s" target="_blank" rel="noopener"><span class="cover"><img src="images/kiku-open.jpg" width="960" height="540" alt="今の窓と内窓を開け、家の外でピアノの音を測る場面"></span><span>【約30秒の<wbr>動画】<wbr>家の外で<wbr><span class="nb">聞く、ピアノの</span><wbr>音<span class="nb">（音が出ます）</span></span></a><small><span class="copy">大きな<wbr>音が<wbr><span class="nb">出るので、音量を</span><wbr>下げて<wbr>から<wbr>ご覧<wbr>ください。</span></small></div>
-<div class="compare"><figure><img src="images/kiku-open.jpg" width="960" height="540" alt="今の窓と内窓を開け、家の外でピアノの音を測る場面"><figcaption><span><span>今の窓と内窓を、両方開けた時</span></span><strong>約<b>62〜73</b>デシベル</strong></figcaption></figure><figure><img src="images/kiku-closed.jpg" width="960" height="540" alt="両方閉めて家の外で測る場面"><figcaption><span><span>両方閉めた時</span></span><strong>約<b>32〜38</b>デシベル</strong></figcaption></figure></div>
-<div class="conditions"><p><span class="copy">部屋の中の<wbr>スピーカーで<wbr>ピアノの<wbr>音を<wbr><span class="nb">鳴らし、家の</span><wbr>外で<wbr>測りました。</span><span class="copy">動画に<wbr><span class="nb">映った、おもな</span><wbr>数字です。</span><span class="copy">デシベルは<wbr>音の<wbr>大きさの<wbr><span class="nb">単位で、数字が</span><wbr>小さい<wbr>ほど<wbr>静かです。</span></p><p><span class="copy">先に<wbr>内窓プラストを<wbr><span class="nb">閉め、次に</span><wbr>今の<wbr>窓を<wbr>閉めています。</span><span class="copy">内窓の<wbr><span class="nb">ガラスは、防音ガラス</span><wbr>12.8ミリです。</span></p><p><span class="copy">開けた時と<wbr>閉めた時の<wbr><span class="nb">差には、今の</span><wbr>窓を<wbr>閉めた分も<wbr>入っています。</span><span class="copy"><span class="nb">内窓だけで、ここまで</span><wbr>下がる<wbr>わけでは<wbr>ありません。</span><span class="copy">スピーカーの<wbr><span class="nb">音なので、ご自宅の</span><wbr>ピアノとは<wbr>聞こえ方が<wbr>違います。</span></p></div>
-<p><span class="copy">今の<wbr>窓は<wbr>閉めた<wbr><span class="nb">まま、内窓だけを</span><wbr>開け閉め<wbr>して<wbr>測った<wbr>お宅も<wbr>あります。</span></p><a class="more" href="#m-sama"><span>内窓だけを開け閉めした数字を見る</span></a>
-<h3>ご自宅では、どう弾いていますか</h3><dl><dt>窓を<wbr>開けて<wbr>弾いている</dt><dd><span class="copy">まずは<wbr>窓を<wbr>閉めて<wbr><span class="nb">弾き、ご家族に</span><wbr>外で<wbr>聞いて<wbr>もらって<wbr>ください。</span></dd>
-<dt>閉めて<wbr>弾いても<wbr>気になる</dt><dd><span class="copy">お隣に<wbr>近い<wbr><span class="nb">窓から、ご相談</span><wbr>ください。</span><span class="copy">窓から<wbr>外へ<wbr>出る<wbr><span class="nb">音は、内窓で</span><wbr>小さく<wbr>なりやすいです。</span></dd>
-<dt>マンションで<wbr>弾いている</dt><dd><span class="copy">壁や<wbr>床を<wbr><span class="nb">伝わって、お隣や</span><wbr>上下の<wbr>部屋へ<wbr>届く<wbr><span class="nb">音は、内窓では</span><wbr>止まりません。</span><span class="copy">内窓で<wbr>小さく<wbr><span class="nb">なりやすいのは、窓から</span><wbr>外を<wbr>回って<wbr>届く<wbr>音です。</span></dd>
-<dt><span class="nb">夜に、ピアノや</span><wbr>サックスを<wbr>思いきり<wbr>鳴らしたい</dt><dd><span class="copy">窓だけでは<wbr>足りません。</span><span class="copy">壁や<wbr>床や<wbr>天井も<wbr>合わせた<wbr><span class="nb">工事か、組み立て</span><wbr>式の<wbr>防音室を<wbr>考える<wbr>ことに<wbr>なります。</span></dd></dl><a class="more" href="#hoka"><span>窓のほかの方法を見る</span></a>
-<h3>アップライトピアノの置き方</h3><p><span class="copy"><span class="nb">アップライトピアノは、弾く</span><wbr>人の<wbr><span class="nb">側より、ピアノの</span><wbr>背中の<wbr>側から<wbr>大きな<wbr>音が<wbr>出ます。</span><span class="copy">これから<wbr><span class="nb">置く方は、ピアノの</span><wbr><span class="nb">背中が、外の</span><wbr>壁や<wbr>お隣の<wbr>側へ<wbr>向かない<wbr>場所を<wbr>選んでみて<wbr>ください。</span></p><p><span class="copy">もう<wbr>置いて<wbr><span class="nb">ある方は、そのままで</span><wbr>ご相談<wbr>ください。</span></p>
-<aside class="consult"><h3>1行だけ、送ってください</h3><p><span class="copy">気に<wbr><span class="nb">なる方は、どの</span><wbr><span class="nb">部屋で、いつごろ</span><wbr>弾いて<wbr>いるかを<wbr>教えて<wbr>ください。</span></p><p class="sample"><span class="copy">例：<wbr>1階の<wbr><span class="nb">居間で、平日の</span><wbr>夕方に<wbr>弾いています。</span></p><div class="actions"><a class="js_gtm_line_click" data-place="kiku" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEでピアノの音を相談する</span><small><span>（写真なし・無料）</span></small></a><a class="js_gtm_tel_click" data-place="kiku" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00）</span></small></a></div></aside>
+
+<section class="chapter" id="oto"><div class="wrap">
+<h2>ピアノの部屋に、窓はいくつありますか</h2>
+<div class="layouts"><div><svg class="drawing plan" viewBox="0 0 320 239" role="img" aria-label="右のお隣に近い窓が①、反対側が②">
+<defs><g id="next"><path d="M245 114V183H304V114" stroke="var(--sub)" stroke-width="2" fill="var(--white)"/><path d="M236 116L274 80L313 116Z" stroke="var(--navy)" stroke-width="2" fill="var(--navy)"/><rect x="254" y="127" width="16" height="21" rx="0" fill="var(--sky)" /><rect x="280" y="127" width="16" height="21" rx="0" fill="var(--sky)" /><path d="M262 127V148M288 127V148M246 163H304" stroke="var(--gray)" stroke-width="1" fill="none"/><path d="M239 184H310" stroke="var(--sub)" stroke-width="2" fill="none"/></g></defs><text x="160" y="28" font-size="19" fill="var(--navy)">窓が2つ以上</text><rect x="29" y="54" width="173" height="158" rx="0" fill="var(--white)" /><path d="M202 104V54H29V212H202V166" stroke="var(--navy)" stroke-width="8" fill="none"/><use href="#pane" transform="translate(202 135)"/><use href="#grand" transform="translate(84 82)"/><text x="111" y="173" font-size="16" fill="var(--navy)">ピアノ</text><use href="#next" transform="translate(0 0)"/><text x="275" y="208" font-size="17" fill="var(--navy)">お隣</text><rect x="188" y="95" width="28" height="80" rx="9" fill="var(--green)" /><rect x="192" y="99" width="20" height="72" rx="6" fill="var(--white)" /><use href="#pane" transform="translate(202 135)"/><path d="M172 135H188" stroke="var(--green)" stroke-width="3" fill="none"/><text x="161" y="146" font-size="30" fill="var(--deep)">①</text><use href="#pane" transform="translate(29 135)"/><text x="55" y="145" font-size="28" fill="var(--sub)">②</text>
+</svg><h3>窓が2つ以上あるとき</h3><p><span class="copy">お隣に<wbr>いちばん<wbr>近い<wbr>窓から<wbr>始めるのが<wbr>おすすめです。</span><span class="copy">付けた<wbr>あとに<wbr>外で<wbr><span class="nb">聞いてみて、残りの</span><wbr>窓を<wbr>どう<wbr>するかを<wbr>決められます。</span></p><a class="more" href="#jirei-demado"><span>お隣に近い窓から試したお宅を見る</span></a><div class="short"><p><span class="copy">2か所に<wbr>付けた方の<wbr>声です。</span></p><blockquote><span class="copy">部屋からの<wbr>ピアノの<wbr>音漏れが<wbr>少なく<wbr>なりました。</span></blockquote><small><span class="copy">熊本市<wbr>中央区 T様</span><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、2か所</span></span></small></div></div><div><svg class="drawing plan" viewBox="0 0 320 239" role="img" aria-label="右のお隣に面した窓が①">
+<text x="160" y="28" font-size="19" fill="var(--navy)">窓が1つ</text><rect x="29" y="54" width="173" height="158" rx="0" fill="var(--white)" /><path d="M202 104V54H29V212H202V166" stroke="var(--navy)" stroke-width="8" fill="none"/><use href="#pane" transform="translate(202 135)"/><use href="#grand" transform="translate(84 82)"/><text x="111" y="173" font-size="16" fill="var(--navy)">ピアノ</text><use href="#next" transform="translate(0 0)"/><text x="275" y="208" font-size="17" fill="var(--navy)">お隣</text><rect x="188" y="95" width="28" height="80" rx="9" fill="var(--green)" /><rect x="192" y="99" width="20" height="72" rx="6" fill="var(--white)" /><use href="#pane" transform="translate(202 135)"/><path d="M172 135H188" stroke="var(--green)" stroke-width="3" fill="none"/><text x="161" y="146" font-size="30" fill="var(--deep)">①</text>
+</svg><h3>窓が1つのとき</h3><p><span class="copy">その<wbr>窓に<wbr>付けます。</span></p><a class="more" href="#hiyo"><span>窓1つ分の費用の目安を見る</span></a></div><div><svg class="drawing plan" viewBox="0 0 320 274" role="img" aria-label="窓のほかに、勝手口と外へ出るドアからも音が出ます">
+<text x="160" y="28" font-size="19" fill="var(--navy)">勝手口やドアもある</text><rect x="29" y="54" width="173" height="158" rx="0" fill="var(--white)" /><path d="M202 104V54H29V212H202V166" stroke="var(--navy)" stroke-width="8" fill="none"/><use href="#pane" transform="translate(202 135)"/><use href="#grand" transform="translate(84 82)"/><text x="111" y="173" font-size="16" fill="var(--navy)">ピアノ</text><use href="#next" transform="translate(0 0)"/><rect x="24" y="99" width="10" height="42" rx="0" fill="var(--sky)" /><path d="M30 141H71M71 141A41 41 0 0 0 30 100" stroke="var(--sub)" stroke-width="1.5" fill="none"/><use href="#ripples" transform="translate(21 118) rotate(180) scale(.9)"/><text x="60" y="76" font-size="15" fill="var(--navy)">勝手口</text><rect x="119" y="207" width="43" height="10" rx="0" fill="var(--sky)" /><path d="M162 212V170M162 170A42 42 0 0 0 120 212" stroke="var(--sub)" stroke-width="1.6" fill="none"/><use href="#ripples" transform="translate(140 221) rotate(90)"/><text x="140" y="257" font-size="16" fill="var(--navy)">外へ出るドア</text>
+</svg><h3>窓のほかに、勝手口やドアもあるとき</h3><p><span class="copy"><span class="nb">勝手口や、外へ</span><wbr>出る<wbr>ドアから<wbr>出る<wbr><span class="nb">音は、窓に</span><wbr>内窓を<wbr>付けても<wbr>残ります。</span><span class="copy">ご相談の<wbr><span class="nb">ときに、どこに</span><wbr>あるかも<wbr>教えて<wbr>ください。</span></p></div></div><aside class="consult"><h3>どの窓から付けるか、迷ったとき</h3><p><span class="copy">ピアノの<wbr>ある<wbr><span class="nb">部屋と、お隣の</span><wbr>家が<wbr>どちら側に<wbr><span class="nb">あるかを、1行</span><wbr>書いて<wbr>送って<wbr>ください。</span><span class="copy">写真は<wbr>無くても<wbr>かまいません。</span></p><div class="actions"><a class="js_gtm_line_click" data-place="oto" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEでピアノの音を相談する</span><small><span>写真なし・無料</span></small></a><a class="js_gtm_tel_click" data-place="oto" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00）</span></small></a></div><small><span class="copy">営業<wbr>時間内<wbr>なら<wbr><span class="nb">当日中、時間</span><wbr>外なら<wbr>翌営業日<wbr>以降に<wbr>お返事します。</span></small></aside>
 </div></section>
-<section class="chapter " id="nokoru"><div class="wrap"><h2>内窓を付けても、残る音があります</h2><p><span class="copy">付けて<wbr>から<wbr>がっかり<wbr>されるのが<wbr>いちばん<wbr><span class="nb">つらいので、先に</span><wbr>書いて<wbr>おきます。</span></p>
-<figure class="pitch"><svg role="img" aria-label="低い音　残りやすい　高い音　小さくなりやすい" viewBox="0 0 320 174">
-<g fill="var(--deep)"><text x="5" y="20">残りやすい</text><text x="315" y="20" text-anchor="end">小さくなりやすい</text></g>
-<path d="M85 15H188m-6-5 6 5-6 5" fill="none" stroke="var(--green)" stroke-width="2"/>
-<g stroke="var(--blue)" stroke-width="3" stroke-linecap="round"><path d="M10 32.0v44.0"/><path d="M16 34.3v39.5"/><path d="M22 39.7v28.6"/><path d="M28 43.3v21.5"/><path d="M34 37.4v33.3"/><path d="M40 34.0v39.9"/><path d="M46 34.3v39.4"/><path d="M52 38.0v32.0"/><path d="M58 43.9v20.2"/><path d="M64 41.3v25.4"/><path d="M70 36.9v34.2"/><path d="M76 35.4v37.2"/><path d="M82 37.3v33.4"/><path d="M88 41.9v24.3"/><path d="M94 45.1v17.7"/><path d="M100 40.2v27.6"/><path d="M106 37.4v33.2"/><path d="M112 37.6v32.8"/><path d="M118 40.7v26.7"/><path d="M124 45.6v16.9"/><path d="M130 43.7v20.7"/><path d="M136 40.0v27.9"/><path d="M142 38.8v30.4"/><path d="M148 40.4v27.3"/><path d="M154 44.1v19.8"/><path d="M160 47.0v14.1"/><path d="M166 43.0v22.0"/><path d="M172 40.8v26.5"/><path d="M178 40.9v26.2"/><path d="M184 43.4v21.3"/><path d="M190 47.3v13.5"/><path d="M196 46.0v16.0"/><path d="M202 43.2v21.7"/><path d="M208 42.2v23.5"/><path d="M214 43.4v21.1"/><path d="M220 46.3v15.3"/><path d="M226 48.7v10.6"/><path d="M232 45.7v16.5"/><path d="M238 44.1v19.8"/><path d="M244 44.3v19.5"/><path d="M250 46.1v15.8"/><path d="M256 49.0v10.0"/><path d="M262 48.2v11.5"/><path d="M268 46.3v15.5"/><path d="M274 45.6v16.7"/><path d="M280 46.6v14.9"/><path d="M286 48.6v10.8"/><path d="M292 50.4v7.1"/><path d="M298 48.5v11.1"/><path d="M304 47.4v13.2"/><path d="M310 47.6v12.8"/></g>
-<defs><g id="octave"><rect width="105" height="60" fill="var(--white)" stroke="var(--navy)"/><path d="M15 0v60M30 0v60M45 0v60M60 0v60M75 0v60M90 0v60" stroke="var(--navy)"/><path fill="var(--navy)" d="M10 0h9v37h-9zM26 0h9v37h-9zM54 0h9v37h-9zM70 0h9v37h-9zM86 0h9v37h-9z"/></g></defs>
-<use href="#octave" x="2" y="81"/><use href="#octave" x="107" y="81"/><use href="#octave" x="212" y="81"/>
-<g text-anchor="middle" fill="var(--navy)"><text x="54" y="166">低い音</text><text x="160" y="166">真ん中の音</text><text x="265" y="166">高い音</text></g></svg><figcaption><small><span class="copy">音の<wbr>高さと<wbr>下がり<wbr>やすさの<wbr>目安です。</span><span class="copy">測った<wbr>大きさの<wbr>図では<wbr>ありません。</span></small></figcaption></figure>
-<h3>低い音は残りやすいです</h3><p><span class="copy">ピアノの<wbr><span class="nb">音は、高い</span><wbr>音ほど<wbr>内窓で<wbr>よく<wbr><span class="nb">下がり、低い</span><wbr>音ほど<wbr>残りやすく<wbr>なります。</span><span class="copy">真ん中<wbr>あたりの<wbr>高さの<wbr><span class="nb">音も、小さく</span><wbr><span class="nb">なっても、全部は</span><wbr>消えずに<wbr>残ることが<wbr>あります。</span></p><h3>窓のほかから出る音</h3><p><span class="copy">部屋の<wbr><span class="nb">ドア、勝手口、換気口</span><wbr>から<wbr>出る<wbr><span class="nb">音は、窓を</span><wbr>直しても<wbr>残ります。</span><span class="copy">弾いて<wbr>いる<wbr><span class="nb">間に、ご家族に</span><wbr>外の<wbr>換気口の<wbr>そばで<wbr>聞いて<wbr>もらって<wbr>ください。</span><span class="copy">そこから<wbr>聞こえる<wbr><span class="nb">ときは、そのことも</span><wbr>教えて<wbr>ください。</span></p><h3>床へ伝わる振動</h3><p><span class="copy">ピアノの<wbr>脚から<wbr>床へ<wbr>伝わる<wbr><span class="nb">振動は、窓の</span><wbr>工事では<wbr>止まりません。</span><span class="copy">マンションの<wbr>下の<wbr>階が<wbr>気に<wbr><span class="nb">なる方は、先に</span><wbr>教えて<wbr>ください。</span></p><p class="pledge"><span class="copy">残りそうな<wbr><span class="nb">音は、ご契約の</span><wbr>前に<wbr>お伝え<wbr>します。</span></p>
+
+<section class="chapter tint" id="jirei"><div class="wrap">
+<h2>お客様のお宅では、こう変わりました</h2>
+<article class="case"><h3>新築の家で、グランドピアノを弾くお宅</h3><div class="photos yoko"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/kanoya-before.jpg" alt="鹿児島県鹿屋市のお宅の施工前。ピアノの部屋の左右に動く窓" width="800" height="450"></button><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/kanoya-after.jpg" alt="鹿児島県鹿屋市のお宅の施工後。同じ窓の内側に、内窓プラストを付けた形。手前にグランドピアノ" width="600" height="800"></button></div><div><p><span class="copy">外に<wbr>音が<wbr><span class="nb">漏れて、ご近所の</span><wbr>迷惑に<wbr>ならない<wbr><span class="nb">ようにと、お問い合わせを</span><wbr>いただきました。</span></p><blockquote><span class="copy">プラストを<wbr>取付けた<wbr>後<wbr>すぐに<wbr>ピアノの<wbr>音を<wbr>試してみました。</span><span class="copy">外に<wbr>漏れる<wbr>ピアノの<wbr>音は<wbr>60％<wbr>から<wbr>70％は<wbr>減った<wbr>感覚です。</span></blockquote><small><span class="copy">鹿児島県<wbr>鹿屋市 U様</span><span class="copy">ピアノの<wbr>部屋の<wbr>1か所に<wbr>内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、ほかの</span><wbr>部屋の<wbr>3か所に<wbr>YKKの<wbr>内窓<wbr>プラマードU</span></small><a class="more" href="https://f-kenzai.com/2019/06/28/in-21/"><span>U様の事例を、ブログで読む</span></a></div></article>
+<article class="case" id="jirei-demado"><h3>お隣に近い出窓から試したお宅</h3><div class="photos"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/demado-before.jpg" alt="福岡市中央区のお宅の施工前。リビングの出窓" width="600" height="800"></button><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/demado-after.jpg" alt="福岡市中央区のお宅の施工後。同じ出窓に、内窓プラストを付けた形" width="600" height="800"></button></div><div><p><span class="copy">リビングの<wbr>ピアノの<wbr><span class="nb">音が、お隣の</span><wbr>迷惑に<wbr>なっていないかを<wbr>心配されて<wbr>いました。</span><span class="copy">窓は<wbr>複数<wbr><span class="nb">ありましたが、まず</span><wbr>お隣に<wbr>いちばん<wbr>近い<wbr>出窓に<wbr>付けました。</span></p><blockquote><span class="copy">内窓プラストの<wbr><span class="nb">おかげで、外に</span><wbr>聞こえる<wbr>ピアノの<wbr>音が<wbr>柔らかく<wbr>聞こえる<wbr>感じです。</span><span class="copy">勝手口<wbr>からは<wbr>音漏れは<wbr>してると<wbr>思います。</span><span class="copy">内窓<wbr>設置には<wbr>満足してます。</span></blockquote><small><span class="copy">福岡市<wbr>中央区 N様</span><span class="copy">内窓プラスト<wbr>＋<wbr>12ミリの<wbr><span class="nb">1枚ガラス、1か所</span></span></small></div></article>
+<article class="case"><h3>ピアノ室とリビングに付けたお宅</h3><div class="photos"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/koga-before.jpg" alt="福岡県古賀市のお宅の施工前の窓" width="1200" height="900"></button><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/koga-after.jpg" alt="福岡県古賀市のお宅の施工後。同じ窓に、内窓プラストを付けた形。右の壁ぎわに、穴の並んだ白い板がある" width="1200" height="900"></button></div><div><p><span class="copy">ピアノの<wbr>音が<wbr>外に<wbr>漏れるのを<wbr><span class="nb">抑えたい、という</span><wbr>ご依頼でした。</span></p><blockquote><span class="copy">外への<wbr>音漏れが<wbr>かなり<wbr>小さく<wbr>なりました</span></blockquote><small><span class="copy">福岡県<wbr>古賀市 S様</span><span class="copy">ピアノ室と<wbr>リビングに<wbr>内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、3か所</span></span></small></div></article>
 </div></section>
-<section class="chapter ruled" id="jirei"><div class="wrap"><h2>音を漏らしたくなくて、内窓を付けたお宅</h2>
-<article class="case"><h3>電子ピアノから、生のピアノへ</h3><div class="photos"><button type="button" aria-haspopup="dialog"><span><img src="images/s-after.jpg" width="768" height="863" alt="S様のお部屋の施工後"></span></button></div><div><p><span class="copy">以前は<wbr><span class="nb">電子ピアノで、音を</span><wbr>しぼって<wbr>練習<wbr>されていました。</span><span class="copy">生の<wbr>ピアノを<wbr>購入<wbr>することに<wbr><span class="nb">なり、お隣に</span><wbr>なるだけ<wbr>迷惑を<wbr>かけない<wbr><span class="nb">ようにと、内窓を</span><wbr>考え始めた<wbr>そうです。</span></p><blockquote><span class="copy">防音<wbr>に関して<wbr><span class="nb">いえば、音が</span><wbr>全く<wbr>もれなく<wbr><span class="nb">なるわけではないですが、外へ</span><wbr><span class="nb">出ると、中で</span><wbr>弾いて<wbr>いる<wbr>ピアノの<wbr><span class="nb">音が、まるで</span><wbr>遠くから<wbr>聞こえて<wbr>いるように<wbr>感じます。</span></blockquote><p><span class="copy">冬の<wbr>寒さの<wbr><span class="nb">ことも、教えて</span><wbr>くださいました。</span></p><blockquote><span class="copy">プラストが<wbr>ついて<wbr><span class="nb">から、底冷え</span><wbr>しない<wbr>ように<wbr><span class="nb">なり、暖房</span><wbr>器具を<wbr>何<wbr>種類も<wbr>使わなくて<wbr>済むように<wbr>なりました。</span></blockquote><div class="by"><b>熊本市<wbr>東区 S様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>8ミリの<wbr>1枚ガラス</span></small></div><a class="more" href="https://f-kenzai.com/2016/02/05/4110/"><span>S様の感想の全文を読む</span></a></div></article>
-<article class="case"><h3 id="m-sama">グランドピアノの部屋</h3><div class="photos"><button type="button" aria-haspopup="dialog"><span><img src="images/m-before.jpg" width="595" height="809" alt="M様の施工前"></span></button><button type="button" aria-haspopup="dialog"><span><img src="images/m-after.jpg" width="595" height="809" alt="M様の施工後"></span></button></div><div><p><span class="copy">グランドピアノの<wbr>音が<wbr>まわりへ<wbr><span class="nb">漏れるのを、何とか</span><wbr>したい<wbr>という<wbr>ご相談でした。</span><span class="copy">工事の<wbr><span class="nb">あと、ピアノを</span><wbr>弾いて<wbr>いる<wbr><span class="nb">間に、家の</span><wbr>外で<wbr>測りました。</span></p><div class="reading"><p><span class="copy">外の<wbr>窓は<wbr>閉めた<wbr><span class="nb">まま、内窓だけを</span><wbr>開け閉め<wbr>しています。</span><span class="copy">内窓を<wbr>開けた時が<wbr><span class="nb">約55〜58デシベル、<b class="shut">閉めた時が</b></span><b class="shut"><wbr><span class="nb">約38〜43デシベル</span></b>です。</span></p><small><span class="copy">まわりの<wbr>音も<wbr><span class="nb">入った、この</span><wbr>お宅での<wbr>値です。</span><span class="copy">工事の<wbr>前と後を<wbr>比べた<wbr>ものでは<wbr>ありません。</span></small></div><div class="by"><b>福岡県<wbr>北九州市 M様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、2か所</span></span></small></div><a class="more" href="https://kyushu-plast.jp/archives/result/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82-m%E6%A7%98"><span>M様の施工事例を見る</span></a></div></article>
-<article class="case"><h3>お隣にいちばん近い、出窓1か所から</h3><div class="photos"><button type="button" aria-haspopup="dialog"><span><img src="images/demado-before.jpg" width="600" height="800" alt="N様の出窓の施工前"></span></button><button type="button" aria-haspopup="dialog"><span><img src="images/demado-after.jpg" width="600" height="800" alt="N様の出窓の施工後"></span></button></div><div><p><span class="copy">お隣に<wbr>いちばん<wbr><span class="nb">近い、リビングの</span><wbr>出窓だけを<wbr>先に<wbr>工事<wbr>されました。</span></p><blockquote><span class="copy">内窓プラストの<wbr><span class="nb">おかげで、外に</span><wbr>聞こえる<wbr>ピアノの<wbr>音が<wbr>柔らかく<wbr>聞こえる<wbr>感じです。</span><span class="copy">勝手口<wbr>からは<wbr>音漏れは<wbr>してると<wbr>思います。</span><span class="copy">内窓<wbr>設置には<wbr>満足<wbr>してます。</span></blockquote><div class="by"><b>福岡市<wbr>中央区 N様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>12ミリの<wbr><span class="nb">1枚ガラス、1か所</span></span></small></div><a class="more" href="https://kyushu-plast.jp/archives/result/%e7%a6%8f%e5%b2%a1%e5%b8%82%e4%b8%ad%e5%a4%ae%e5%8c%ba%e3%80%80n%e6%a7%98"><span>N様の施工事例を見る</span></a></div></article>
-<article class="minor"><h3>ピアノの音漏れと、外の車の音</h3><blockquote><span class="copy">部屋からの<wbr>ピアノの<wbr>音漏れが<wbr>少なく<wbr>なりました。</span><span class="copy"><span class="nb">また、外の</span><wbr>自動車の<wbr>騒音が<wbr>全然<wbr>聞こえなく<wbr><span class="nb">なって、そちらの</span><wbr>効果が<wbr>想像以上に<wbr>大きくて<wbr>驚きました。</span></blockquote><div class="by"><b>熊本市<wbr>中央区 T様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリ、2か所</span></span></small></div><a class="more" href="https://kyushu-plast.jp/archives/result/kumamoto_t_202207"><span>T様の施工事例を見る</span></a></article>
-<article class="teacher"><h3>ピアノ教室の先生</h3><blockquote><span class="copy">ピアノ<wbr>教室で<wbr><span class="nb">教えていますが、ご近所</span><wbr>さまへ<wbr>気を<wbr>使ってました。</span><span class="copy">これ<wbr>ぐらい<wbr>静かに<wbr>なれば<wbr>気に<wbr>しなくても<wbr>いいですね。</span></blockquote><div class="by"><b>熊本市 K様</b><small><span class="copy">内窓プラスト<wbr>＋<wbr>8ミリの<wbr><span class="nb">1枚ガラス、1か所</span></span></small></div><a class="more" href="https://kyushu-plast.jp/archives/result/%e7%86%8a%e6%9c%ac%e5%b8%82%e3%80%80k%e6%a7%98"><span>K様の施工事例を見る</span></a></article>
-<article class="sax"><h3>サックスの練習</h3><blockquote><span class="copy"><span class="nb">長時間、毎日の</span><wbr>サックス<wbr><span class="nb">練習で、ご近所への</span><wbr>騒音が<wbr>大変<wbr>気に<wbr>なっていた<wbr>ことから<wbr>各社の<wbr>防音用<wbr>サッシを<wbr>検討<wbr>して<wbr>PLASTを<wbr>選択<wbr>しました。</span></blockquote><div class="by"><b>福岡市<wbr>東区 I様</b><small><span class="copy">内窓プラストと<wbr>インプラスを<wbr>1か所<wbr><span class="nb">ずつ、どちらも</span><wbr>12ミリの<wbr>1枚ガラス</span></small></div><p><span class="copy">工事の<wbr><span class="nb">あと、ステレオの</span><wbr>音量を<wbr>上げて<wbr>外で<wbr><span class="nb">確かめ、防音</span><wbr>効果に<wbr>驚いた<wbr>という<wbr>感想を<wbr>いただきました。</span><span class="copy">サックスの<wbr>音を<wbr>外で<wbr>測った<wbr>数字は<wbr>ありません。</span></p><a class="more" href="https://f-kenzai.com/2020/03/28/in-48/"><span>I様の感想の全文を読む</span></a></article>
+
+<section class="chapter" id="plast"><div class="wrap">
+<h2>楽器の音には、重いガラスが効きます</h2>
+<p><span class="copy">ピアノや<wbr>楽器を<wbr><span class="nb">弾く方には、内窓プラスト</span><wbr>＋<wbr>防音ガラス<wbr>12.8ミリを<wbr>おすすめして<wbr>います。</span></p><div class="focus"><h3>いちばん効くのは、12.8ミリです</h3><p><span class="copy">音を<wbr><span class="nb">減らすには、厚みと</span><wbr>重さが<wbr>要ります。</span><span class="copy">内窓プラストに<wbr>入れる<wbr>ガラスで<wbr>重さを<wbr><span class="nb">出すなら、12.8ミリが</span><wbr>いちばんです。</span></p><p><span class="copy">6ミリの<wbr>ガラス<wbr><span class="nb">2枚を、防音の</span><wbr>膜を<wbr>はさんで<wbr>貼り<wbr>合わせて<wbr>います。</span><span class="copy">この<wbr>膜が<wbr>振動を<wbr><span class="nb">吸収して、通り抜ける</span><wbr>音を<wbr>減らします。</span><span class="copy">12ミリの<wbr><span class="nb">1枚ガラスには、この</span><wbr>膜が<wbr>ありません。</span></p><svg class="drawing glass" viewBox="0 0 320 254" role="img" aria-label="左は6ミリのガラス2枚の間に0.8ミリの膜。右は12ミリの1枚ガラス。">
+<text x="90" y="30" font-size="17" fill="var(--deep)">防音ガラス12.8ミリ</text><text x="246" y="30" font-size="14" fill="var(--navy)">12ミリの1枚ガラス</text><rect x="52" y="79" width="36" height="130" rx="0" fill="var(--sky)" /><rect x="88" y="79" width="4.8" height="130" rx="0" fill="var(--green)" /><rect x="92.8" y="79" width="36" height="130" rx="0" fill="var(--sky)" /><rect x="210" y="79" width="72" height="130" rx="0" fill="var(--sky)" /><path d="M52 79H128.8V209H52ZM210 79H282V209H210Z" stroke="var(--blue)" stroke-width="1" fill="none"/><path d="M62 133L78 117M62 144L78 128M102 133L118 117M102 144L118 128M224 144L264 104M224 156L264 116" stroke="var(--white)" stroke-width="3" fill="none"/><text x="64" y="62" font-size="15" fill="var(--navy)">6ミリのガラス</text><path d="M70 66V95M111 192V224H125" stroke="var(--navy)" stroke-width="1.3" fill="none"/><text x="111" y="243" font-size="15" fill="var(--navy)">6ミリのガラス</text><path d="M90 166L149 107H165" stroke="var(--green)" stroke-width="2" fill="none"/><text x="168" y="97" font-size="16" fill="var(--navy)">防音の膜</text>
+</svg><h3>外へ漏れる音を、測ったお宅</h3><div class="reading"><div class="meter"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/m-after.jpg" alt="北九州市のお宅の施工後。グランドピアノの部屋に内窓プラストを付けた窓の外に、騒音計を立てた所" width="595" height="809"></button></div><div><p><span class="copy">福岡県<wbr>北九州市<wbr> <wbr><span class="nb">M様は、グランドピアノの</span><wbr>部屋の<wbr><span class="nb">2か所に、内窓プラスト</span><wbr>＋<wbr>防音ガラス<wbr>12.8ミリを<wbr>付けました。</span><span class="copy">工事の<wbr><span class="nb">あと、窓の</span><wbr>外に<wbr>騒音計を<wbr>立てました。</span><span class="copy">今の<wbr>窓は<wbr>閉めた<wbr><span class="nb">まま、内窓を</span><wbr><span class="nb">開け閉めして、家の</span><wbr>外へ<wbr>漏れる<wbr>音を<wbr>測りました。</span></p><svg class="drawing bars" viewBox="0 0 320 174" role="img" aria-label="今の窓のみで55〜58デシベル程度、内窓も閉めると38〜43デシベル程度。棒は各範囲の中央の値。">
+<g transform="translate(0 0)"><text x="89" y="29" font-size="16" fill="var(--navy)">今の窓だけを閉めた時</text><rect x="10" y="43" width="135.6" height="26" rx="0" fill="var(--blue)" /><text textLength="67" lengthAdjust="spacingAndGlyphs" x="184" y="64" font-size="21" fill="var(--navy)">55〜58</text><text x="263" y="63" font-size="14" fill="var(--navy)">デシベル程度</text></g><g transform="translate(0 82)"><text x="65" y="29" font-size="16" fill="var(--navy)">内窓も閉めた時</text><rect x="10" y="43" width="97.2" height="26" rx="0" fill="var(--green)" /><text textLength="67" lengthAdjust="spacingAndGlyphs" x="145" y="64" font-size="21" fill="var(--navy)">38〜43</text><text x="224" y="63" font-size="14" fill="var(--navy)">デシベル程度</text></g>
+</svg><p><span class="copy">音は<wbr>10<wbr>デシベル<wbr><span class="nb">下がると、耳には</span><wbr>およそ<wbr>半分の<wbr>大きさに<wbr>感じると<wbr>言われて<wbr>います。</span><span class="copy">まわりの<wbr>音も<wbr><span class="nb">入るので、38まで</span><wbr><span class="nb">下がったのは、外も</span><wbr>静かだった<wbr>時です。</span></p><a class="more" href="https://kyushu-plast.jp/archives/result/%e5%8c%97%e4%b9%9d%e5%b7%9e%e5%b8%82-m%e6%a7%98"><span>M様の施工事例を見る</span></a></div></div></div><h3>すき間の小さい、内窓プラスト</h3><p><span class="copy">ガラスを<wbr>重く<wbr><span class="nb">しても、枠に</span><wbr>すき間が<wbr><span class="nb">あれば、そこから</span><wbr>音が<wbr>出ます。</span><span class="copy">大信工業の<wbr><span class="nb">内窓プラストは、左右と</span><wbr>上の<wbr>枠を<wbr>二重に<wbr><span class="nb">して、すき間を</span><wbr>小さく<wbr>しています。</span></p><a class="more" href="https://f-kenzai.com/lp/bouon/#tsukuri"><span>内窓プラストのつくりを、くわしく見る</span></a><h3>カーテンと、弱く弾く工夫</h3><p><span class="copy">厚手の<wbr>カーテンは<wbr>部屋の<wbr>響きを<wbr><span class="nb">落ち着かせますが、外へ</span><wbr>漏れる<wbr>音を<wbr>下げる<wbr><span class="nb">力は、あまり</span><wbr>大きく<wbr>ありません。</span><span class="copy">弱く<wbr><span class="nb">弾いても、下がる</span><wbr>量は<wbr>大きく<wbr>ありません。</span><span class="copy"><span class="nb">内窓なら、いつもの</span><wbr>弾き方の<wbr><span class="nb">まま、外へ</span><wbr>漏れる<wbr>音を<wbr>小さく<wbr>できます。</span></p><h3>フクシマ建材に頼むわけ</h3><p><span class="copy"><span class="nb">フクシマ建材は、内窓プラストの</span><wbr>施工<wbr>実績<wbr><span class="nb">九州No.1、九州唯一の</span><wbr>推奨施工店です。</span><span class="copy">グランドピアノの<wbr><span class="nb">部屋にも、サックスを</span><wbr>練習する<wbr><span class="nb">部屋にも、内窓プラストを</span><wbr>付けてきました。</span><span class="copy">幅と<wbr>高さを<wbr><span class="nb">3か所ずつ、1ミリ単位で</span><wbr>測って<wbr><span class="nb">から、窓を</span><wbr>注文します。</span></p>
 </div></section>
-<section class="chapter tint" id="wake"><div class="wrap"><h2>内窓プラストをおすすめするわけ</h2><p><span class="copy">窓の<wbr>防音<wbr><span class="nb">対策では、内窓プラストが</span><wbr>ベストだと<wbr>考えています。</span><span class="copy"><span class="nb">内窓プラストは、大信工業</span><wbr>という<wbr>会社が<wbr>作って<wbr>いる内窓です。</span></p>
-<div class="story"><p><span class="copy"><span class="nb">音は、窓の</span><wbr>すき間<wbr>からも<wbr>外へ<wbr>出ていきます。</span><span class="copy">内窓プラストは<wbr>左右と<wbr>上の<wbr>枠が<wbr><span class="nb">二重で、気密材も</span><wbr><span class="nb">多く、すき間を</span><wbr>小さく<wbr>できます。</span></p><button type="button" aria-haspopup="dialog"><span><img src="images/plast-uewaku.jpg" width="1000" height="750" alt="内窓プラストの上枠"></span></button></div>
-<div class="story"><p><span class="copy">ピアノの<wbr>音で<wbr>お困りの<wbr><span class="nb">方には、防音ガラス</span><wbr>12.8ミリを<wbr>おすすめ<wbr>しています。</span><span class="copy">6ミリの<wbr>ガラス<wbr><span class="nb">2枚を、膜を</span><wbr>はさんで<wbr>貼り<wbr>合わせた<wbr>ものです。</span><span class="copy">重い<wbr><span class="nb">ガラスは、ピアノで</span><wbr>残りやすい<wbr>低い<wbr><span class="nb">音にも、揺れにくく</span><wbr>なります。</span></p><figure><button type="button" aria-haspopup="dialog"><span><img src="images/glass-128.jpg" width="560" height="420" alt="防音ガラス12.8ミリの厚み"></span></button><figcaption><span class="copy">防音ガラス<wbr>12.8ミリの厚み</span></figcaption></figure></div><a class="more" href="https://f-kenzai.com/lp/bouon/#tsukuri"><span>内窓プラストのつくりをくわしく見る</span></a>
+
+<section class="chapter tint" id="hiyo"><div class="wrap">
+<h2>費用の目安</h2>
+<p><span class="copy"><span class="nb">内窓プラストは、ほかの</span><wbr>内窓より<wbr>高めです。</span><span class="copy">その<wbr><span class="nb">ぶん、重い</span><wbr><span class="nb">ガラスと、すき間の</span><wbr>小さい<wbr><span class="nb">枠で、音を</span><wbr>小さく<wbr>します。</span></p><p><span class="copy">寒さや<wbr>結露の<wbr><span class="nb">対策なら、インプラスや</span><wbr>ウチリモで<wbr>十分です。</span><span class="copy">防音ガラス<wbr><span class="nb">12.8ミリは、この</span><wbr>2つには<wbr>使えません。</span></p><p><span class="copy">鹿屋市 <wbr><span class="nb">U様は、ピアノの</span><wbr>部屋だけを<wbr>内窓プラストに<wbr>しました。</span><span class="copy">ほかの<wbr><span class="nb">部屋は、犬の</span><wbr>鳴き声を<wbr>抑えたいとの<wbr><span class="nb">ことで、手ごろな</span><wbr>内窓に<wbr>しました。</span></p><table class="price"><caption>（万円）</caption><tr><th scope="col">窓の大きさ</th><th scope="col">プラスト＋<br>防音ガラス<br>12.8ミリ</th><th scope="col">インプラス<br>ウチリモ<br>＋断熱の<br>ペアガラス</th></tr><tr><th scope="row">大きな窓<small>（ベランダ）</small></th><td>25〜40</td><td>10〜17</td></tr><tr><th scope="row">中くらいの窓<small>（腰の高さ）</small></th><td>18〜28</td><td>6〜10</td></tr><tr><th scope="row">小さな窓<small>（トイレなど）</small></th><td>12〜18</td><td>4〜6</td></tr></table><p><span class="copy">商品＋<wbr>工賃（税込）の<wbr>価格です。</span><span class="copy"><span class="nb">別途、配送料</span><wbr>などの<wbr>諸経費が<wbr>1件<wbr>あたり<wbr>2万〜4万円を<wbr>いただきます。</span></p><aside class="consult"><h3>気軽にご質問ください。<br>概算のお見積りをお作りします。</h3><p><span class="copy">ピアノの<wbr>部屋の<wbr>窓の<wbr><span class="nb">数と、だいたいの</span><wbr>大きさを<wbr>書いて<wbr>送って<wbr>ください。</span><span class="copy">腰の<wbr>高さの<wbr>窓が<wbr><span class="nb">1つ、と</span><wbr>書くだけで<wbr>大丈夫です。</span><span class="copy">お電話でも<wbr>お受けして<wbr>います。</span></p><div class="actions"><a class="js_gtm_line_click" data-place="hiyo" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEでピアノの音を相談する</span><small><span>写真なし・無料</span></small></a><a class="js_gtm_tel_click" data-place="hiyo" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00）</span></small></a></div><small><span class="copy">正確な<wbr>ご提案と<wbr><span class="nb">お見積りは、現地</span><wbr>確認の<wbr>あとに<wbr>なります。</span></small></aside>
 </div></section>
-<section class="chapter " id="hiyo"><div class="wrap"><h2>費用の目安</h2>
-<table class="price"><caption><span class="copy">内窓プラスト<wbr>＋<wbr>防音ガラス<wbr><span class="nb">12.8ミリの、窓1か所分です。</span></span><span class="copy">工事費と<wbr>税を<wbr>含みます。</span></caption><tbody><tr><th scope="row">大きな<wbr>窓（ベランダ）</th><td>25〜40万円</td></tr><tr><th scope="row">中くらいの<wbr>窓（腰の高さ）</th><td>18〜28万円</td></tr><tr><th scope="row">小さな<wbr>窓（トイレなど）</th><td>12〜18万円</td></tr></tbody></table>
-<p><span class="copy"><span class="nb">ほかに、配送料</span><wbr>などの<wbr>諸経費が<wbr>1件<wbr><span class="nb">2万〜4万円</span>ほど<wbr>かかります。</span><span class="copy">特に<wbr>大きな<wbr><span class="nb">窓は、別に</span><wbr>お見積り<wbr>します。</span></p><p><span class="copy"><span class="nb">内窓プラストは、他社の</span><wbr>内窓より<wbr>高めです。</span><span class="copy"><span class="nb">ただ、防音ガラス</span><wbr><span class="nb">12.8ミリは、他社の</span><wbr>内窓の<wbr>インプラスと<wbr>ウチリモには<wbr>入りません。</span></p><h3>1か所から始められます</h3><p><span class="copy">ピアノの<wbr><span class="nb">部屋の、お隣に</span><wbr>いちばん<wbr>近い<wbr>窓から<wbr>始める方も<wbr>いらっしゃいます。</span><span class="copy"><span class="nb">ただ、同じ</span><wbr>部屋に<wbr>ほかの<wbr>窓が<wbr><span class="nb">あると、そこからも</span><wbr>音が<wbr>出ていきます。</span><span class="copy">どの<wbr>窓から<wbr><span class="nb">始めるかは、現地で</span><wbr>一緒に<wbr>決めます。</span></p><h3 id="hoka">窓のほかの方法</h3><p><span class="copy">窓だけでは<wbr>足りない<wbr><span class="nb">方には、次のような</span><wbr>方法が<wbr>あります。</span></p><dl><dt>組み立て<wbr>式の防音室</dt><dd><span class="copy"><span class="nb">部屋の中に、もう</span><wbr>1つ<wbr>小さな<wbr>部屋を<wbr>組み立てます。</span></dd>
-<dt>部屋ごとの<wbr>防音工事</dt><dd><span class="copy"><span class="nb">窓だけでなく、壁や</span><wbr>床や<wbr>天井も<wbr>合わせて<wbr>工事<wbr>します。</span></dd>
-<dt>消音ユニット</dt><dd><span class="copy">今の<wbr>ピアノに<wbr><span class="nb">付けて、ヘッドホンで</span><wbr>弾ける<wbr>ように<wbr>する<wbr>機械です。</span><span class="copy">鍵盤を<wbr>たたく<wbr>音は<wbr>残ります。</span><span class="copy">夜は<wbr>ヘッドホンで<wbr>よい方に<wbr>向いています。</span></dd></dl><p class="pledge"><span class="copy">内窓が<wbr>向いて<wbr><span class="nb">いるのは、いつもの</span><wbr><span class="nb">部屋で、生の</span><wbr>音のまま<wbr>弾きたい<wbr>方です。</span></p>
-<aside class="consult"><h3>概算だけでも大丈夫です</h3><div><p><span class="copy">窓の<wbr>だいたいの<wbr>幅と<wbr>高さを<wbr>書いて<wbr>送って<wbr>ください。</span><span class="copy">目安の<wbr>金額を<wbr>お返事<wbr>します。</span></p><p><span class="copy"><span class="nb">測っていなければ、ピアノの</span><wbr>横の<wbr>腰の<wbr>高さの<wbr><span class="nb">窓、のような</span><wbr>書き方で<wbr>かまいません。</span><span class="copy">お電話でも<wbr>お受け<wbr>しています。</span></p></div><div class="actions"><a class="js_gtm_line_click" data-place="hiyo" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEで音と概算を相談する</span><small><span>（写真なし・無料）</span></small></a><a class="js_gtm_tel_click" data-place="hiyo" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00）</span></small></a></div><small><span class="copy">正確な<wbr>ご提案と<wbr><span class="nb">お見積りは、現地</span><wbr>確認の<wbr>あとに<wbr>なります。</span></small></aside>
+
+<section class="chapter" id="jirei2"><div class="wrap">
+<h2>サックスの音漏れが心配だったお宅</h2>
+<article class="case"><div class="photos"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/sax-before.jpg" alt="福岡市東区のお宅の施工前。楽器を練習する部屋の大きな窓" width="1000" height="1000"></button><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/sax-after.jpg" alt="福岡市東区のお宅の施工後。同じ窓の内側に、内窓プラストを付けた形" width="1000" height="1000"></button></div><div class="account"><blockquote><span class="copy"><span class="nb">長時間、毎日の</span><wbr>サックス<wbr><span class="nb">練習で、ご近所への</span><wbr>騒音が<wbr>大変<wbr>気に<wbr>なっていた<wbr>ことから<wbr>各社の<wbr>防音用<wbr>サッシを<wbr>検討して<wbr>PLASTを<wbr>選択しました。</span></blockquote><p><span class="copy">付けた<wbr><span class="nb">あと、ステレオの</span><wbr>音量を<wbr><span class="nb">上げて、音の</span><wbr>漏れ方を<wbr>確かめられた<wbr>そうです。</span></p><blockquote><span class="copy">お蔭様で<wbr>心<wbr>おきなく<wbr>練習に<wbr>励めます。</span></blockquote><small><span class="copy">福岡市<wbr>東区 I様</span><span class="copy">1か所に<wbr>内窓プラスト<wbr>＋<wbr>12ミリの<wbr><span class="nb">1枚ガラス、もう</span><wbr>1か所に<wbr>インプラスの<wbr><span class="nb">内開き窓</span><span class="nb">＋12ミリの</span><wbr>1枚ガラス</span></small></div><a class="more" href="https://f-kenzai.com/2020/03/28/in-48/"><span>I様の事例を、ブログで読む</span></a></article>
 </div></section>
-<section class="chapter ruled" id="nagare"><div class="wrap"><h2>ご相談から工事まで</h2><h3>付ける前に、内窓の音を聞けます</h3><div class="story"><div><p><span class="copy"><span class="nb">熊本の方は、菊池市の</span><wbr>ショールーム<wbr> <wbr><span class="nb">マドラボ®で</span><wbr>聞き比べが<wbr>できます。</span><span class="copy">見学は<wbr><span class="nb">無料で、ご予約制です。</span></span><span class="copy">LINEか<wbr>お電話で<wbr>ご予約<wbr>ください。</span></p><p><span class="copy">マドラボ®に<wbr>ピアノは<wbr><span class="nb">置いていないので、ピアノの</span><wbr>音は<wbr>お試し<wbr>いただけません。</span></p></div><button type="button" aria-haspopup="dialog"><span><img src="images/madolabo.jpg" width="900" height="719" alt="マドラボ®の外観"></span></button></div>
-<ol class="steps"><li><h3><b>1</b> LINEかお電話でご相談</h3><p><span class="copy">弾いて<wbr>いる<wbr><span class="nb">楽器と、いつもの</span><wbr>時間帯を<wbr>教えて<wbr>ください。</span></p></li>
-<li><h3><b>2</b> 現地確認</h3><p><span class="copy">窓の<wbr><span class="nb">寸法と、音の</span><wbr>出ていき<wbr>そうな所を<wbr>確かめます。</span></p></li>
-<li><h3><b>3</b> お見積り</h3><p><span class="copy">どの<wbr>音が<wbr>残りそう<wbr><span class="nb">かも、一緒に</span><wbr>お伝え<wbr>します。</span><span class="copy">お見積り<wbr>までは<wbr>無料で<wbr><span class="nb">対応しますので、お気軽に</span><wbr>お問い合わせ<wbr>ください。</span><span class="copy">しつこい<wbr>営業は<wbr>しません。</span></p></li>
-<li><h3><b>4</b> ご契約、発注</h3><p><span class="copy">窓は<wbr>お宅の<wbr>寸法に<wbr>合わせて<wbr><span class="nb">作るので、工事までに</span><wbr>日にちが<wbr>かかります。</span><span class="copy">ピアノが<wbr>届く日が<wbr>決まって<wbr><span class="nb">いる方は、最初の</span><wbr>ご相談の<wbr>ときに<wbr>教えて<wbr>ください。</span></p></li>
-<li><h3><b>5</b> 工事</h3><p><span class="copy">工事は<wbr><span class="nb">半日〜1日</span>で<wbr>完了します。</span><span class="copy">壁は<wbr><span class="nb">壊さないので、住み</span><wbr>ながら<wbr>できます。</span></p></li></ol>
+
+<section class="chapter tint" id="fit"><div class="wrap">
+<h2>内窓プラストでも、難しいことがあります</h2>
+<p><span class="copy">これまでの<wbr><span class="nb">経験上、カタログや</span><wbr>資料だけでは<wbr>わかりにくい<wbr>事も<wbr>お伝えします。</span></p><dl class="limits"><dt>音を<wbr>まったく<wbr>聞こえなくしたい</dt><dd><span class="copy">外へ<wbr>漏れる<wbr>音は<wbr>小さく<wbr><span class="nb">なりますが、無音には</span><wbr>なりません。</span><span class="copy">高い<wbr>音ほど<wbr><span class="nb">下がりやすく、低い</span><wbr>音ほど<wbr>残りやすいです。</span><span class="copy">ピアノの<wbr>低い<wbr><span class="nb">音や、ドラムの</span><wbr>太鼓の<wbr>低い<wbr>音が<wbr>そうです。</span></dd><dt><span class="nb">夜に、楽器を</span><wbr>思いきり<wbr>鳴らしたい</dt><dd><span class="copy">窓だけでは<wbr>足りません。</span><span class="copy">壁や<wbr>床や<wbr>天井も<wbr>合わせた<wbr><span class="nb">工事か、組み立て</span><wbr>式の<wbr>防音室を<wbr>考える<wbr>ことに<wbr>なります。</span></dd><dt>マンションの<wbr>上下や<wbr><span class="nb">お隣に、響かせたくない</span></dt><dd><span class="copy">壁や<wbr>床を<wbr><span class="nb">伝わって、お隣や</span><wbr>上下の<wbr>部屋へ<wbr>届く<wbr><span class="nb">音は、内窓では</span><wbr>止まりません。</span><span class="copy">内窓で<wbr>小さく<wbr><span class="nb">なりやすいのは、窓から</span><wbr>外を<wbr>回って<wbr>届く<wbr>音です。</span></dd></dl>
 </div></section>
-<section class="chapter ruled" id="faq"><div class="wrap"><h2>よくあるご質問</h2>
-<details class="question" open><summary><span>電子ピアノでは、だめですか</span></summary><p><span class="copy">音を<wbr><span class="nb">しぼったり、ヘッドホンで</span><wbr>弾いたり<wbr><span class="nb">できるのは、電子ピアノの</span><wbr>良い所です。</span><span class="copy"><span class="nb">ただ、鍵盤を</span><wbr>たたく<wbr>コトコト<wbr>という<wbr><span class="nb">音と、床への</span><wbr>振動は<wbr>残ります。</span><span class="copy">床への<wbr><span class="nb">振動は、生の</span><wbr>ピアノでも<wbr><span class="nb">残り、窓の</span><wbr>工事では<wbr>止まりません。</span><span class="copy">生の<wbr>ピアノで<wbr>弾きたい<wbr><span class="nb">方には、内窓を</span><wbr>おすすめ<wbr>します。</span></p></details>
-<details class="question" open><summary><span>弱く弾けば、音は小さくなりますか</span></summary><p><span class="copy">少しは<wbr>小さく<wbr><span class="nb">なりますが、大きくは</span><wbr>変わりにくいです。</span><span class="copy">1981年の<wbr><span class="nb">学会誌に、グランドピアノの</span><wbr>すぐ<wbr>近くで<wbr>測った<wbr>数字が<wbr>載っています。</span><span class="copy">わざと<wbr>弱く<wbr><span class="nb">弾いても、下がったのは</span><wbr>3〜5<wbr>デシベル<wbr>ほどでした。</span></p></details>
-<details class="question" open><summary><span>厚手のカーテンでは、だめですか</span></summary><p><span class="copy">部屋の<wbr>響きは<wbr>落ち着きます。</span><span class="copy">外へ<wbr>漏れる<wbr><span class="nb">音は、大きくは</span><wbr>下がりにくいです。</span></p></details>
-<details class="question" open><summary><span>ピアノは動かさないといけませんか</span></summary><p><span class="copy">窓の<wbr><span class="nb">まわりに、作業を</span><wbr>する<wbr>場所が<wbr>要ります。</span><span class="copy">ピアノが<wbr>窓の<wbr>すぐ<wbr>前に<wbr><span class="nb">あっても、工事は</span><wbr>できます。</span><span class="copy">動かして<wbr>いただく<wbr>物が<wbr><span class="nb">あるかは、現地</span><wbr>確認の<wbr>ときに<wbr>お伝え<wbr>します。</span></p></details>
-<details class="question" open><summary><span>ピアノ教室は、何日休むことになりますか</span></summary><p><span class="copy">工事は<wbr><span class="nb">半日〜1日</span>で<wbr>完了します。</span><span class="copy">教室のない<wbr>曜日や<wbr><span class="nb">時間を、先に</span><wbr>教えて<wbr>ください。</span><span class="copy">土曜日も<wbr>工事できます。</span><span class="copy">日曜と<wbr>祝日は<wbr>お休みを<wbr>いただいて<wbr>います。</span></p></details>
-<details class="question" open><summary><span>家の中に響く音も、小さくなりますか</span></summary><p><span class="copy">外に<wbr>面した<wbr>窓に<wbr>内窓を<wbr><span class="nb">付けても、家の中へ</span><wbr>響く<wbr>音は<wbr>止まりません。</span><span class="copy">部屋と<wbr>部屋の<wbr>間の<wbr>引き戸や<wbr>ふすまの<wbr><span class="nb">所に、内窓プラストを</span><wbr>付けた<wbr>お宅も<wbr>あります。</span></p></details>
-<details class="question" open><summary><span>ドラムやほかの楽器でも、相談できますか</span></summary><p><span class="copy">できます。</span><span class="copy">ドラムの<wbr>太鼓のような<wbr>低い<wbr><span class="nb">音は、窓だけでは</span><wbr>取り切れません。</span></p><a class="more" href="https://f-kenzai.com/lp/bouon/#jirei2"><span>ドラムの音漏れの事例を見る</span></a></details>
-<details class="question" open><summary><span>マンションでも付けられますか</span></summary><p><span class="copy">部屋の<wbr>内側に<wbr><span class="nb">付けるので、多くの</span><wbr>マンションで<wbr>工事できます。</span><span class="copy">管理<wbr>組合への<wbr>申請が<wbr>必要な<wbr>ことが<wbr><span class="nb">多いので、先に</span><wbr>管理規約を<wbr>見ておいて<wbr>ください。</span><span class="copy">楽器を<wbr>弾いて<wbr>よい<wbr>時間が<wbr>決まって<wbr>いる<wbr>マンションも<wbr>あります。</span></p></details>
-<details class="question" open><summary><span>賃貸でも付けられますか</span></summary><p><span class="copy">枠に<wbr>ビスと<wbr>建築用の<wbr>ホッチキスで<wbr><span class="nb">留めるので、大家さんか</span><wbr>管理会社の<wbr>許可が<wbr>必要です。</span></p></details>
-<details class="question" open><summary><span>補助金は使えますか</span></summary><p><span class="copy">使える<wbr>場合が<wbr>ございます。</span><span class="copy">条件<wbr>により<wbr><span class="nb">異なりますので、調査の際に</span><wbr>ご提案<wbr>します。</span></p></details>
+
+<section class="chapter" id="taiken"><div class="wrap">
+<h2>実物の内窓を、開け閉めできます</h2>
+<div class="story"><img loading="lazy" decoding="async" src="images/madolabo.jpg" alt="菊池市のショールーム マドラボ®の外観" width="900" height="719"><div><p><span class="copy">菊池市の<wbr>ショールーム<wbr> <wbr><span class="nb">マドラボ®で、内窓プラストの</span><wbr><span class="nb">つくりを、手で</span><wbr>確かめて<wbr>いただけます。</span><span class="copy">見学は<wbr><span class="nb">無料で、ご予約制です。</span></span><span class="copy">LINEか<wbr>お電話で<wbr>ご予約ください。</span></p></div></div><div class="owner"><h3><img loading="lazy" decoding="async" src="images/fukushima.jpg" alt="代表取締役 福嶋智和" width="480" height="320"><span>代表取締役 福嶋智和</span></h3><div><p><span class="copy">1996年<wbr><span class="nb">創業、熊本県菊池市</span></span></p><p class="award"><span class="copy">LIXIL<wbr> <wbr>秋の<wbr>リフォーム<wbr>コンテスト</span><span class="copy">マドリフォーム賞 <wbr>全国1位</span><span class="copy">（2022年<wbr>・<wbr>2023年）</span></p></div></div>
 </div></section>
-<section class="chapter tint" id="closing"><div class="wrap"><h2>だれが、いつごろ弾いていますか</h2><p><span class="copy">音を<wbr>出して<wbr>いる<wbr>側の<wbr><span class="nb">悩みは、なかなか</span><wbr>人に<wbr>話せません。</span><span class="copy">うまく<wbr>説明<wbr>できなくても<wbr>かまいません。</span><span class="copy">気に<wbr>なって<wbr><span class="nb">いることを、1行だけ</span><wbr>送って<wbr>ください。</span></p>
-<div class="examples"><h3>LINEの書き方の例</h3><div><h4>お子さんが練習しているとき</h4><p><span class="copy"><span class="nb">戸建てで、娘が</span><wbr>夕方に<wbr>ピアノを<wbr>練習<wbr>しています。</span><span class="copy">お隣に<wbr>聞こえて<wbr>いないか<wbr>気に<wbr>なります。</span><span class="copy">窓<wbr><span class="nb">1か所で、いくら</span><wbr>くらい<wbr>ですか。</span></p></div><div><h4>これからピアノを置くとき</h4><p><span class="copy"><span class="nb">春に、アップライトピアノを</span><wbr>置く<wbr>予定です。</span><span class="copy"><span class="nb">窓は、腰の</span><wbr>高さの<wbr>窓が<wbr>2つ<wbr>あります。</span><span class="copy">どちらの<wbr>窓から<wbr>考えたら<wbr>いいですか。</span></p></div><p><span class="copy"><span class="nb">このまま、まね</span><wbr>して<wbr>送って<wbr>いただいて<wbr>大丈夫です。</span></p></div>
-<div class="actions"><a class="js_gtm_line_click" data-place="closing" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEでピアノの音を相談する</span><small><span>（写真なし・無料）</span></small></a><a class="js_gtm_tel_click" data-place="closing" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00、日・祝休み）</span></small></a></div><small><span class="copy">LINEは<wbr>24時間<wbr>受け付けて<wbr>います。</span><span class="copy">営業<wbr>時間内<wbr>なら<wbr><span class="nb">当日中、夜間や</span><wbr>お休みの<wbr>日は<wbr>翌営業日<wbr>以降に<wbr>お返事<wbr>します。</span></small><small><span class="copy">お名前や<wbr>番地は<wbr>要りません。</span><span class="copy">お住まいは<wbr>市町村<wbr>までで<wbr>大丈夫です。</span></small><small><span class="copy">写真で<wbr>確認は<wbr>無料です。</span><span class="copy">正確な<wbr><span class="nb">ご提案は、現地</span><wbr>確認の<wbr>あとに<wbr>なります。</span></small>
-</div></section></main>
-<footer class="foot"><div class="wrap"><h3>窓を替えて、暮らしを変える。</h3><b class="kaisha">フクシマ建材<wbr>株式会社</b><p><span class="copy">熊本<wbr>オフィス<wbr>（本社）・<wbr>マドラボ®</span><span class="copy">熊本県<wbr>菊池市<wbr>泗水町<wbr>南田島<wbr>1099</span><span class="copy">福岡オフィス</span><span class="copy">福岡市<wbr>中央区<wbr>天神<wbr>2-3-10</span><span class="copy">天神パインクレスト719</span></p><a class="js_gtm_tel_click" data-place="footer" href="tel:0120914180"><span>フリーダイヤル <strong>0120-914-180</strong>（月〜土 8:00〜17:00、日・祝休み）</span></a><a class="more" href="https://f-kenzai.com/"><span>公式サイト</span></a></div></footer>
+
+<section class="chapter ruled" id="nagare"><div class="wrap">
+<h2>ご相談から工事まで</h2>
+<ol class="steps"><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M4 14h10l4-6h12l4 6h10v26H4z"/><circle cx="24" cy="26" r="8.500" fill="var(--white)"/><circle class="b" cx="24" cy="26" r="3.500"/></svg><div><h3>1 LINEかお電話でご相談</h3><p><span class="copy">弾いて<wbr>いる<wbr>楽器と<wbr><span class="nb">時間、気に</span><wbr>なって<wbr>いることを<wbr>書いて<wbr>送って<wbr>ください。</span><span class="copy">窓の<wbr><span class="nb">全体と、窓枠の</span><wbr>奥行きが<wbr>分かる<wbr>写真が<wbr><span class="nb">あると、話が</span><wbr>早く<wbr>進みます。</span></p><div class="rei"><b>写真の<wbr>撮り方の例</b><div><figure><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/rei-zentai.jpg" alt="窓の全体を写した撮り方の例" width="1000" height="750"></button><figcaption>窓の全体</figcaption></figure><figure><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/rei-okuyuki.jpg" alt="窓枠の奥行きを写した撮り方の例" width="1000" height="750"><svg class="mark" viewBox="0 0 1000 750" role="img" aria-label="窓枠の手前から、サッシまでの奥行き"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="white" stroke-width="34" d="M480 503L607 371M560 380L607 371L602 418M527 494L480 503L485 456"/><path stroke="var(--blue)" stroke-width="18" d="M480 503L607 371M560 380L607 371L602 418M527 494L480 503L485 456"/></g></svg></button><figcaption>窓枠の奥行き</figcaption></figure></div></div></div></li>
+<li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M5 7h38v25H23l-9 9v-9H5z"/><path d="M13 16h22M13 23h14"/></svg><div><h3>2 お返事</h3><p><span class="copy">下がり<wbr>そうな<wbr>音か<wbr><span class="nb">どうかと、費用の</span><wbr>目安を<wbr>お伝えします。</span></p></div></li>
+<li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M12 20a12 12 0 1 1 22 7c-4 4-5 6-6 10a6.500 6.500 0 0 1-12 1"/><path d="M18 20a6 6 0 1 1 10 5c-3 2-4 4-4 6"/></svg><div><h3>3 現地確認</h3><p><span class="copy">窓の<wbr><span class="nb">寸法と、気に</span><wbr>なる<wbr>音を<wbr>確かめます。</span></p></div></li>
+<li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M10 4h20l9 9v31H10z"/><path d="M30 4v9h9M18 20l6.500 8 6.500-8M24.500 28v10M19 30h11M19 34h11"/></svg><div><h3>4 お見積り</h3><p><span class="copy">ここまでは<wbr>無料です。</span></p></div></li>
+<li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="f" d="M8 4h26v39H8z"/><path d="M14 12h14M14 18h9M14 36h8"/><path fill="var(--white)" d="M21 32l2-7L39 9l5 5-16 16z"/></svg><div><h3>5 ご契約、発注</h3><p><span class="copy">窓は<wbr>お宅の<wbr>寸法に<wbr>合わせて<wbr>作ります。</span><span class="copy">納期は<wbr>約1ヶ月です。</span></p></div></li>
+<li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect class="f" x="5" y="6" width="38" height="36"/><rect x="10" y="11" width="28" height="26" fill="var(--white)"/><path d="M24 11v26M21 22v5"/></svg><div><h3>6 工事</h3><p><span class="copy">工事は<wbr>半日〜1日で<wbr>完了します。</span></p></div></li></ol>
+</div></section>
+
+<section class="chapter ruled" id="faq"><div class="wrap">
+<h2>よくあるご質問</h2>
+<details class="question"><summary><span>まだ迷っています。<br>聞くだけでもいいですか</span></summary><p><span class="copy">まずは<wbr>概算の<wbr>お見積り<wbr>だけでも<wbr>お作りします。</span><span class="copy">必ず<wbr>契約<wbr>いただく<wbr>必要は<wbr>ありません。</span><span class="copy">弾いて<wbr>いる<wbr>楽器の<wbr>名前だけ<wbr><span class="nb">でも、ご相談</span><wbr>いただけます。</span></p></details>
+<details class="question"><summary><span>工事は、ピアノが届く前と後の、どちらがいいですか</span></summary><p><span class="copy">どちら<wbr>でも<wbr>大丈夫です。</span><span class="copy">鹿屋市 <wbr>U様の<wbr><span class="nb">お宅は、調査の時は</span><wbr>まだ<wbr>ピアノが<wbr><span class="nb">無く、工事の時には</span><wbr>置かれて<wbr>いました。</span><span class="copy">納期は<wbr><span class="nb">約1ヶ月なので、届く日が</span><wbr>決まって<wbr><span class="nb">いる方は、その日も</span><wbr>教えて<wbr>ください。</span></p></details>
+<details class="question"><summary><span>ピアノが窓のすぐ前にあっても、工事できますか</span></summary><p><span class="copy">できます。</span><span class="copy">動かして<wbr>いただく<wbr>物が<wbr><span class="nb">あるかは、現地</span><wbr>確認の<wbr>ときに<wbr>お伝えします。</span></p></details>
+<details class="question"><summary><span>電子ピアノなら、音の心配はありませんか</span></summary><p><span class="copy">ヘッドホンを<wbr><span class="nb">使っても、鍵盤を</span><wbr>たたく<wbr><span class="nb">音と、床へ</span><wbr>伝わる<wbr>振動は<wbr>残ります。</span><span class="copy">生の<wbr>ピアノの<wbr>音で<wbr>弾きたい<wbr><span class="nb">方は、内窓を</span><wbr>ご相談ください。</span></p></details>
+<details class="question"><summary><span>ピアノ以外の楽器でも、相談できますか</span></summary><p><span class="copy">できます。</span><span class="copy">サックスや<wbr>ドラムの<wbr><span class="nb">音漏れで、内窓を</span><wbr>付けた<wbr>お宅も<wbr>あります。</span></p><a class="more" href="https://f-kenzai.com/lp/bouon/#jirei2"><span>ドラムのお宅の声を見る</span></a></details>
+<details class="question"><summary><span>部屋のあいだの戸にも、内窓を付けられますか</span></summary><p><span class="copy">付けた<wbr>お宅が<wbr>あります。</span><span class="copy">熊本市<wbr>東区 <wbr><span class="nb">A様は、ピアノの</span><wbr>部屋の<wbr>窓に<wbr>付けた<wbr><span class="nb">あとで、ほかの</span><wbr>部屋へ<wbr>漏れる<wbr>音も<wbr><span class="nb">防ぎたいと、もう一度</span><wbr>ご依頼くださいました。</span><span class="copy">毎日<wbr>開け閉めする<wbr><span class="nb">所なので、重さも</span><wbr>考えて<wbr>ガラスを<wbr>選びます。</span></p></details>
+<details class="question"><summary><span>ピアノ教室は、何日休むことになりますか</span></summary><p><span class="copy">工事は<wbr>半日〜1日で<wbr>完了します。</span><span class="copy">教室のない<wbr>日に<wbr>工事を<wbr><span class="nb">すれば、休まずに</span><wbr>済みます。</span><span class="copy">土曜日も<wbr>工事できます。</span></p></details>
+<details class="question"><summary><span>マンションでも付けられますか</span></summary><p><span class="copy">部屋の<wbr>内側に<wbr><span class="nb">付けるので、多くの</span><wbr>マンションで<wbr>工事できます。</span><span class="copy">工事を<wbr><span class="nb">する際には、管理人</span><wbr>さんへの<wbr>お届けは<wbr>必要です。</span></p></details>
+<details class="question"><summary><span>賃貸でも付けられますか</span></summary><p><span class="copy">枠に<wbr>ビスと<wbr>建築用の<wbr>ホッチキスで<wbr><span class="nb">留めるので、大家さんか</span><wbr>管理会社の<wbr>許可が<wbr>必要です。</span><span class="copy">基本的に<wbr>設置は<wbr>難しい<wbr>場合が<wbr>多いです。</span><span class="copy">退去の際には<wbr>取り外しを<wbr>求められる<wbr>ことが<wbr>多いです。</span><span class="copy"><span class="nb">ただし、窓の</span><wbr>性能が<wbr>上がる<wbr>という<wbr>理由で<wbr>管理会社さんや<wbr>大家さんの<wbr>了承を<wbr>頂いて<wbr>設置した<wbr>お客様も<wbr>いらっしゃいます。</span></p></details>
+<details class="question"><summary><span>補助金は使えますか</span></summary><p><span class="copy">使える<wbr>場合が<wbr>ございます。</span><span class="copy">条件<wbr>により<wbr><span class="nb">異なりますので、調査の際に</span><wbr>ご提案します。</span></p></details>
+</div></section>
+
+<section class="chapter tint" id="closing"><div class="wrap">
+<h2>だれが、どの部屋で弾いていますか</h2>
+<p><span class="copy">音を<wbr>出して<wbr>いる<wbr>側の<wbr><span class="nb">悩みは、なかなか</span><wbr>人に<wbr>話しにくい<wbr>ものです。</span><span class="copy">分かる<wbr>ことを<wbr><span class="nb">1行だけ、書いて</span><wbr>送って<wbr>ください。</span></p><div class="examples"><h3>LINEの書き方の例</h3><div><h4>お子さんが練習しているとき</h4><p><span class="copy">戸建ての<wbr><span class="nb">1階で、娘が</span><wbr>夕方に<wbr>ピアノを<wbr>弾いています。</span><span class="copy">部屋に<wbr>窓が<wbr>2つ<wbr><span class="nb">あり、1つは</span><wbr>お隣の側です。</span><span class="copy">内窓を<wbr><span class="nb">付けると、いくら</span><wbr>くらい<wbr>ですか。</span></p></div><div><h4>これからピアノを置くとき</h4><p><span class="copy"><span class="nb">春に、ピアノが</span><wbr>届きます。</span><span class="copy">部屋の<wbr><span class="nb">窓は、腰の</span><wbr>高さの<wbr>窓が<wbr>1つです。</span><span class="copy">先に<wbr>何を<wbr>しておけば<wbr>いいですか。</span></p></div><p><span class="copy"><span class="nb">このまま、まねして</span><wbr>送って<wbr>いただいて<wbr>大丈夫です。</span></p></div><div class="actions"><a class="js_gtm_line_click" data-place="closing" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4 21a20 16 0 1 1 24 16l-12 7 2-7Q4 34 4 21Z"/><path stroke="var(--line)" stroke-width="4" d="M15 21h1m8 0h1m8 0h1"/></svg>LINEでピアノの音を相談する</span><small><span>写真なし・無料</span></small></a><a class="js_gtm_tel_click" data-place="closing" href="tel:0120914180"><span><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M9 6l8-2 5 12-6 4q3 8 12 12l4-6 12 5-2 8q-2 6-13 2Q10 34 6 16 4 9 9 6Z"/></svg>0120-914-180</span><small><span>（月〜土 8:00〜17:00、日・祝休み）</span></small></a></div><small><span class="copy">LINEは<wbr>24時間<wbr>受け付けて<wbr>います。</span><span class="copy">営業<wbr>時間内<wbr>なら<wbr><span class="nb">当日中、夜間や</span><wbr>お休みの<wbr>日は<wbr>翌営業日<wbr>以降に<wbr>お返事します。</span></small><small><span class="copy">お名前や<wbr>番地は<wbr>要りません。</span><span class="copy">お住まいは<wbr>市町村<wbr>までで<wbr>大丈夫です。</span></small><small><span class="copy">写真で<wbr>確認は<wbr>無料です。</span><span class="copy">正確な<wbr><span class="nb">ご提案は、現地</span><wbr>確認の<wbr>あとに<wbr>なります。</span></small>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><h3>窓を替えて、暮らしを変える。</h3><b class="company"><span class="nb">フクシマ建材</span>株式会社</b><p>熊本オフィス（本社）・<span class="nb">マドラボ®</span><br>熊本県菊池市泗水町南田島1099<br>福岡オフィス<br>福岡市中央区天神2-3-10<br>天神パインクレスト719</p><a class="js_gtm_tel_click" data-place="footer" href="tel:0120914180"><span>フリーダイヤル </span><strong>0120-914-180</strong><span>（月〜土 8:00〜17:00、日・祝休み）</span></a><a class="more" href="https://f-kenzai.com/"><span>公式サイト</span></a></div>
+</footer>
 <nav class="sticky"><a class="js_gtm_tel_click" data-place="bar" href="tel:0120914180"><span>電話相談</span><small id="bar-tel-note">8〜17時<wbr>（日祝休）</small></a><a class="js_gtm_line_click" data-place="bar" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><span>LINEで音の相談・概算</span><small id="bar-line-note">写真<wbr>なし<wbr>OK・<wbr>24時間受付</small></a>
 </nav>
-<a class="pc-line js_gtm_line_click pc_qr" data-place="pc_qr" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><b><span class="wide">スマホで</span><span>LINE防音相談</span></b><img src="images/line-qr.png" alt="LINE相談用QRコード"><small><span>写真なしOK</span>・<span>お名前や番地は不要</span></small><strong><span>24時間受付</span></strong></a>
+<a class="pc-line js_gtm_line_click pc_qr" data-place="pc_qr" href="https://f-kenzai.com/official-line/?line_from=piano_lp"><b><span class="wide">スマホで</span><span>LINE防音相談</span></b><img src="images/line-qr.png" alt="LINE相談用QRコード"><small><span class="nb">写真なしOK</span>・<wbr><span class="nb">お名前や番地は不要</span></small><strong>24時間受付</strong></a>
 <dialog class="viewer" aria-label="写真・動画"><button type="button" aria-label="閉じる"><span>×</span></button>
 </dialog>
 <script>
-document.querySelectorAll('details').forEach(item=>item.open=false);
 const viewer=document.querySelector('dialog');
 if(typeof viewer.showModal==='function'){
   const closeButton=viewer.querySelector('button');
@@ -406,8 +486,9 @@ if(typeof viewer.showModal==='function'){
   }
   document.querySelectorAll('button[aria-haspopup]').forEach(button=>{
     button.addEventListener('click',()=>{
-      const photo=button.querySelector('img').cloneNode();
-      display(photo,photo.alt);
+      const box=document.createElement('span'),photo=button.querySelector('img').cloneNode(),mark=button.querySelector('svg.mark');
+      box.className='zoom';box.append(photo);if(mark)box.append(mark.cloneNode(true));
+      display(box,photo.alt);
     });
   });
   document.querySelectorAll('.movie a').forEach(link=>{
@@ -418,7 +499,7 @@ if(typeof viewer.showModal==='function'){
       frame.title=link.textContent.trim();
       frame.allow='autoplay; fullscreen; picture-in-picture';
       frame.referrerPolicy='strict-origin-when-cross-origin';
-      frame.src='https://www.youtube-nocookie.com/embed/'+new URL(link.href).searchParams.get('v')+'?autoplay=1&rel=0&start=129&end=157';
+      frame.src='https://www.youtube-nocookie.com/embed/'+new URL(link.href).searchParams.get('v')+'?autoplay=1&rel=0&start=130&end=152';
       display(frame,frame.title);
       event.preventDefault();
     });
@@ -429,16 +510,17 @@ if(typeof viewer.showModal==='function'){
 const titles=document.querySelectorAll('main :is(h1 .unit,h2,h3,h4,dt,summary>span)');
 function fitTitles(){
   titles.forEach(title=>{
-    title.style.fontSize='';
+    title.style.fontSize=''; title.style.transform='';
     title.style.whiteSpace='nowrap';
     const box=title.matches('.unit')?title.parentElement:title;
     const range=document.createRange();
-    range.selectNodeContents(title);
+    range.selectNodeContents(title.querySelector('img + span') || title);
     const style=getComputedStyle(box);
     const room=box.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight)-6;
     const wide=range.getBoundingClientRect().width;
     if(!room||wide<=room)return;
     const size=parseFloat(getComputedStyle(title).fontSize)*room/wide*.99;
+    if(title.matches('summary>span') && size<16){title.style.transform='scaleX('+(size/16)+')';return;}
     if(size>=14)title.style.fontSize=size+'px';
     else title.style.whiteSpace='';
   });
@@ -456,10 +538,13 @@ addEventListener('scroll',updateBar,{passive:true});
 addEventListener('resize',updateBar);
 new ResizeObserver(updateBar).observe(document.body);
 updateBar();
+/* 祝日と会社の休み。始まりと終わりの日。年末年始とお盆の前に足す */
+const YASUMI=[['2026-12-30','2027-01-04'],['2027-01-01'],['2027-01-11'],['2027-02-11'],['2027-02-23'],['2027-03-22'],['2027-04-29'],['2027-05-03'],['2027-05-04'],['2027-05-05'],['2027-07-19'],['2027-08-11'],['2027-09-20'],['2027-09-23'],['2027-10-11'],['2027-11-03'],['2027-11-23']];
 function updateHours(now=Date.now()){
   const japan=new Date(now+9*3600000);
   const hour=japan.getUTCHours();
-  const closed=japan.getUTCDay()===0||hour<8||hour>=17;
+  const day=japan.toISOString().slice(0,10);
+  const closed=japan.getUTCDay()===0||hour<8||hour>=17||YASUMI.some(([from,to=from])=>from<=day&&day<=to);
   document.getElementById('bar-tel-note').textContent=closed?'時間外（月〜土8時〜）':'8〜17時（日祝休）';
   document.getElementById('bar-line-note').textContent=closed?'夜も送信OK・返信は翌営業日以降':'写真なしOK・24時間受付';
 }
