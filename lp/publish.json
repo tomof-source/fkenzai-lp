@@ -5,7 +5,7 @@
   "solidflow-cat": { "publish": false, "index": false },
   "shade": { "publish": false, "index": false },
   "truck-noise": { "publish": false, "index": false },
-  "piano": { "publish": false, "index": false },
+  "piano": { "publish": true, "index": true },
   "demado": { "publish": false, "index": false },
   "train-noise": { "publish": false, "index": false },
   "park-school": { "publish": false, "index": false },
