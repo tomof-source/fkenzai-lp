@@ -7,7 +7,7 @@
   "truck-noise": { "publish": false, "index": false },
   "piano": { "publish": true, "index": true },
   "demado": { "publish": false, "index": false },
-  "train-noise": { "publish": false, "index": false },
+  "train-noise": { "publish": true, "index": true },
   "park-school": { "publish": true, "index": true },
   "ketsuro": { "publish": false, "index": false }
 }
