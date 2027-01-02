@@ -206,7 +206,7 @@ table{margin:var(--s20) 0}
 .movie a{background:var(--sky);border:1px solid var(--blue);border-radius:var(--radius);overflow:hidden;text-decoration:none}
 .movie a>span+span{padding:var(--s16);}
 .photos button::before{content:"施工前";position:absolute;inset:0 auto auto 0;background:rgb(51 51 51 / .84);padding:4px 10px;color:white;font-weight:700;font-size:var(--fs14)}
-.photos button+button::before,.kari+.kari button::before{content:"施工後";background:var(--blue)}
+.photos button+button::before{content:"施工後";background:var(--blue)}
 .mark{position:absolute;inset:0;pointer-events:none}
 .examples{margin-top:var(--s28);border:2px solid var(--deep);border-radius:var(--radius);background:white;padding:var(--s20);text-align:left}
 .examples h3{font-size:var(--fs22);text-align:center;color:var(--deep)}
@@ -314,13 +314,9 @@ blockquote+p small{margin:0}
 .comparison .diagram{margin:var(--s10) auto;max-width:260px;width:79%}
 .comparison figure:first-child svg{max-width:346px;width:100%}
 .comparison figcaption{font-weight:700}
-.products,.rooms{display:grid;gap:var(--s24);margin:var(--s28) auto}
+.products{display:grid;gap:var(--s24);margin:var(--s28) auto}
 .products svg{margin:0 auto var(--s16)}
 .products h3{margin-bottom:var(--s8);color:var(--deep)}
-.rooms figure,.kari{position:relative}
-.rooms figcaption{position:absolute;top:0;left:0;padding:4px 10px;color:white;font-weight:700;background:var(--deep);pointer-events:none;font-size:var(--fs14)}
-.kari button{padding-top:33px;background:var(--pale)}
-.kari::after{content:"仮の写真（あとで差し替えます）";display:block;text-align:center;color:white;background:var(--navy);font-size:var(--fs13);padding:4px 0}
 .case:first-of-type{border:0;padding-top:var(--s10)}
 .case:last-of-type{padding-bottom:0}
 .showroom img{margin-bottom:var(--s20)}
@@ -347,7 +343,7 @@ blockquote+p small{margin:0}
  .hero{padding:var(--s20) 0 var(--s28);gap:var(--s16) 4%}
  .lead>figure{grid-template-columns:48% 52%}
 
- .showroom,.rooms{display:grid;grid-template-columns:1fr 1fr;gap:var(--s24);align-items:center}
+ .showroom{display:grid;grid-template-columns:1fr 1fr;gap:var(--s24);align-items:center}
  .showroom img{grid-area:1/2;margin:0}
  .comparison{grid-template-columns:1.28fr 1fr 1fr;align-items:center}
  .comparison .diagram{width:100%}
@@ -410,7 +406,7 @@ blockquote+p small{margin:0}
 <section class="chapter" id="jirei"><div class="wrap">
 <h2>お客様のお宅では、こう変わりました</h2>
 <article class="case"><h3>毎朝、窓を拭いていたお宅</h3>
-<div class="photos"><figure class="kari"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/chuo-before.jpg" width="600" height="600" alt="熊本市中央区のお宅の施工前の窓"></button></figure><figure class="kari"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/chuo-after.jpg" width="600" height="600" alt="熊本市中央区のお宅の施工後。内窓インプラスを付けた窓"></button></figure></div><div><p><span class="copy">窓の<wbr>結露と<wbr>寒さに<wbr>困って<wbr>いらっしゃいました。</span></p>
+<div class="photos"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/chuo-before.jpg" width="936" height="900" alt="熊本市中央区のお宅の施工前の窓"></button><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/chuo-after.jpg" width="936" height="900" alt="熊本市中央区のお宅の施工後。内窓インプラスを付けた窓"></button></div><div><p><span class="copy">窓の<wbr>結露と<wbr>寒さに<wbr>困って<wbr>いらっしゃいました。</span></p>
 <blockquote><span class="copy">毎朝の<wbr>窓を<wbr>拭く<wbr>ルーティンが<wbr>なくなり<wbr>快適に<wbr>過ごして<wbr>います。</span></blockquote><p><b>熊本市<wbr>中央区 S様</b><small><span class="copy">インプラス＋<wbr>Low-Eの<wbr><span class="nb">ペアガラス、奥行きを</span><wbr>足す<wbr><span class="nb">枠、2か所</span></span></small></p></div></article>
 <article class="case minor"><h3>冬の寒さと夏の暑さに困っていたお宅</h3>
 <div class="photos"><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/fukuoka-mado-before.jpg" width="872" height="1600" alt="福岡市のお宅の施工前。黒い格子の入った窓"></button><button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="images/fukuoka-mado-after.jpg" width="900" height="1600" alt="福岡市のお宅の施工後。同じ窓の内側に、木目の内窓インプラスを付けた形"></button></div><div><p><span class="copy">リビングや<wbr><span class="nb">寝室、和室、トイレ</span><wbr>などに<wbr>付けました。</span></p>
