@@ -374,7 +374,7 @@ nav .js_gtm_line_click small{letter-spacing:-.035em}
  .hero{padding-block:var(--s24);grid-template-rows:auto 1fr auto}
  .hero h1{grid-column:1/-1}
  .hero .lead figure{grid-area:2/2/4/3}
- .hero .intro{grid-area:2/1;align-self:center}
+ .hero .intro{grid-area:2/1;align-self:start}
  .hero .invitation{grid-area:3/1;width:100%;padding:0}
  .hero .actions{grid-template-columns:1fr;gap:var(--s10)}
  .hero .actions a{min-height:74px}
@@ -402,6 +402,8 @@ nav .js_gtm_line_click small{letter-spacing:-.035em}
 @media(max-width:699px){.story>img{margin-bottom:var(--s16)}}
 .question p+p{margin-top:var(--s4)}
 .tint .steps .f{fill:var(--white)}
+@media(min-width:700px){.story{align-items:start}}
+@media(min-width:960px){.hero .intro,.hero .intro p{font-size:20px;line-height:1.9}}
 @media(max-width:699px){.choices .truck strong{font-size:max(16px,4.2vw);letter-spacing:-.01em}}
 @media(min-width:700px){#iriguchi .drawing,#oto .drawing{max-width:520px}}
 @media(max-width:380px){
