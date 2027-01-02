@@ -9,5 +9,5 @@
   "demado": { "publish": false, "index": false },
   "train-noise": { "publish": true, "index": true },
   "park-school": { "publish": true, "index": true },
-  "ketsuro": { "publish": false, "index": false }
+  "ketsuro": { "publish": true, "index": false }
 }
