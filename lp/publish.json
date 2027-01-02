@@ -8,6 +8,6 @@
   "piano": { "publish": true, "index": true },
   "demado": { "publish": false, "index": false },
   "train-noise": { "publish": false, "index": false },
-  "park-school": { "publish": true, "index": false },
+  "park-school": { "publish": true, "index": true },
   "ketsuro": { "publish": false, "index": false }
 }
